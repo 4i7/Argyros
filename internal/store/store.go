@@ -20,6 +20,7 @@ type Status struct {
 	NextAllowedAt time.Time `json:"next_allowed_at"`
 	Outcome string `json:"outcome"`
 	HTTPStatus int `json:"http_status,omitempty"`
+	ConsecutiveFailures int `json:"consecutive_failures"`
 	Error string `json:"error,omitempty"`
 	LatestObservedAt *time.Time `json:"latest_observed_at"`
 }

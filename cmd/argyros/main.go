@@ -30,6 +30,12 @@ func run(root string,now func() time.Time,client *http.Client,endpoint string)er
 	if fetchErr!=nil{
 		status.Outcome="fetch_failed"
 		status.Error=fetchErr.Error()
+		status.ConsecutiveFailures=prior.ConsecutiveFailures+1
+		// Respect upstream limits and avoid recurring failed probes every hour.
+		backoff:=2*time.Hour
+		if f.StatusCode==403 || f.StatusCode==429 || status.ConsecutiveFailures>=2 {backoff=6*time.Hour}
+		if status.ConsecutiveFailures>=4 {backoff=24*time.Hour}
+		if t:=start.Add(backoff);t.After(status.NextAllowedAt){status.NextAllowedAt=t}
 	}else{
 		status.Outcome,e=store.Save(root,f.Snapshot)
 		if e!=nil{status.Outcome="storage_failed";status.Error=e.Error()
@@ -37,7 +43,9 @@ func run(root string,now func() time.Time,client *http.Client,endpoint string)er
 			s,readErr:=store.Latest(root)
 			if readErr!=nil{return readErr}
 			status.LatestObservedAt=&s.ObservedAt
-			if e=store.Write(filepath.Join(root,"report.json"),analysis.Build(s,now()));e!=nil{status.Outcome="analysis_failed";status.Error=e.Error()}
+			if e=store.Write(filepath.Join(root,"report.json"),analysis.Build(s,now()));e!=nil{status.Outcome="analysis_failed";status.Error=e.Error()
+			}else if history,err:=analysis.BuildHistory(root,s);err!=nil{status.Outcome="analysis_failed";status.Error=err.Error()
+			}else if e=store.Write(filepath.Join(root,"history-summary.json"),history);e!=nil{status.Outcome="analysis_failed";status.Error=e.Error()}
 		}
 	}
 	if e=store.SaveStatus(root,status);e!=nil{return e}
