@@ -1,0 +1,48 @@
+name: Collect market
+on:
+  schedule:
+    - cron: '30 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/collect.yml'
+permissions:
+  contents: write
+concurrency:
+  group: market-collector
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.x'
+          cache: false
+      - name: Validate collector
+        run: go test ./...
+      - name: Collect one snapshot
+        id: collect
+        run: go run ./cmd/argyros
+        continue-on-error: true
+      - name: Persist observations and attempt status
+        if: always() && steps.collect.outcome != 'skipped' && steps.collect.outcome != ''
+        run: |
+          if [ -d data/asia-marchutan-asmodian ]; then
+            git add -- data/asia-marchutan-asmodian
+            if ! git diff --cached --quiet; then
+              git config user.name 'github-actions[bot]'
+              git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+              git commit -m 'data: record market collection attempt'
+              git push origin HEAD:main
+            fi
+          fi
+      - name: Expose collector failure
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
