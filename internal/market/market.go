@@ -20,14 +20,14 @@ const MaxBody = 8 << 20
 type Item struct {
 	Key int64 `json:"item_key"`
 	Name string `json:"name"`
-	Price *int64 `json:"price"`
+	Price *float64 `json:"price"`
 	Listings *int64 `json:"listings"`
 	CapturedAt *time.Time `json:"captured_at"`
 	Listed *bool `json:"listed"`
 	ChangePct *float64 `json:"change_pct"`
 	ChangeBasisSeconds *int64 `json:"change_basis_seconds"`
 	UnitsSold *int64 `json:"units_sold"`
-	SoldAvgPrice *int64 `json:"sold_avg_price"`
+	SoldAvgPrice *float64 `json:"sold_avg_price"`
 	StatsFetchedAt *time.Time `json:"stats_fetched_at"`
 }
 

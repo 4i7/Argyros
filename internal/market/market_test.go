@@ -16,6 +16,17 @@ func TestDecode(t *testing.T){
 		if _,e:=Decode([]byte(bad),now);e==nil{t.Errorf("accepted %s",bad)}
 	}
 }
+func TestDecimalUnitPrice(t *testing.T) {
+	now:=time.Date(2026,12,2,12,30,0,0,time.UTC)
+	for _,price:=range []string{"146666.0","146666.25","146666"} {
+		body:=strings.Replace(sample,"780000",price,1)
+		body=strings.Replace(body,`"units_sold":null`,`"units_sold":20,"sold_avg_price":146667.5`,1)
+		s,err:=Decode([]byte(body),now)
+		if err!=nil{t.Fatal(err)}
+		if *s.Items[0].SoldAvgPrice!=146667.5 || *s.Items[0].Price<146666 || *s.Items[0].Price>146666.25{t.Fatalf("%+v",s.Items[0])}
+		if price=="146666.25" && *s.Items[0].Price!=146666.25{t.Fatal("fractional price lost")}
+	}
+}
 func TestOneRequest(t *testing.T){
 	n:=0
 	s:=httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter,r *http.Request){n++;w.Header().Set("Retry-After","7200");w.WriteHeader(429)}))
