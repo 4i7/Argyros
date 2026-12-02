@@ -2,6 +2,7 @@
 package analysis
 
 import (
+	"math"
 	"sort"
 	"time"
 
@@ -10,7 +11,7 @@ import (
 type Signal struct {
 	ItemKey int64 `json:"item_key"`
 	Name string `json:"name"`
-	Ask int64 `json:"ask"`
+	Ask float64 `json:"ask"`
 	Listings int64 `json:"listings"`
 	ChangePct *float64 `json:"change_pct"`
 	ChangeBasisSeconds *int64 `json:"change_basis_seconds"`
@@ -36,9 +37,11 @@ type Report struct {
 
 // ROI=(0.88*S-B)/(B+0.02*S)>=0.10 implies S>=1.1*B/0.878.
 // Use integer arithmetic; game-specific rounding and caps remain unknown.
-func TargetSell(b int64) int64 {
-	if b<=0 || b>8_000_000_000_000_000{return 0}
-	return (1100*b+877)/878
+func TargetSell(b float64) int64 {
+	if math.IsNaN(b) || math.IsInf(b,0) || b<=0 || b>8_000_000_000_000_000{return 0}
+	// Round fractional unit acquisition cost up before computing the target.
+	cost:=int64(math.Ceil(b))
+	return (1100*cost+877)/878
 }
 func Build(s market.Snapshot,now time.Time)Report{
 	r:=Report{Schema:1,Source:s.Source,ServerID:s.ServerID,ObservedAt:s.ObservedAt,GeneratedAt:now.UTC(),Freshness:"fresh",Total:len(s.Items),Signals:[]Signal{},Limitations:[]string{"Asks, not transactions; listings are not units.","World market, depth, tradeability and recipe inputs not verified.","Registration fee of 2% is an assumption; target is not a trading recommendation.","No personal inventory or automated orders."}}

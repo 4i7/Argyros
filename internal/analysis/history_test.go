@@ -12,3 +12,9 @@ func TestHistoryWindow(t *testing.T){
 	w=Summarize(nil,end,"1h",time.Hour)
 	if w.Samples!=0 || w.Median!=nil || w.ChangePct!=nil{t.Fatalf("%+v",w)}
 }
+
+func TestFractionalHistory(t *testing.T){
+	end:=time.Now()
+	w:=Summarize([]Point{{end,146666.25,5}},end,"1h",time.Hour)
+	if w.Min==nil || *w.Min!=146666.25 || *w.Median!=146666.25{t.Fatalf("%+v",w)}
+}

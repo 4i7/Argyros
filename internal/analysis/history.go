@@ -13,7 +13,7 @@ import (
 
 type Point struct {
 	At time.Time
-	Ask int64
+	Ask float64
 	Listings int64
 }
 
@@ -22,13 +22,13 @@ type Window struct {
 	Samples int `json:"samples"`
 	FirstAt *time.Time `json:"first_at"`
 	LastAt *time.Time `json:"last_at"`
-	Min *int64 `json:"min"`
-	P25 *int64 `json:"p25"`
+	Min *float64 `json:"min"`
+	P25 *float64 `json:"p25"`
 	Median *float64 `json:"median"`
-	P75 *int64 `json:"p75"`
-	Max *int64 `json:"max"`
-	FirstAsk *int64 `json:"first_ask"`
-	LastAsk *int64 `json:"last_ask"`
+	P75 *float64 `json:"p75"`
+	Max *float64 `json:"max"`
+	FirstAsk *float64 `json:"first_ask"`
+	LastAsk *float64 `json:"last_ask"`
 	ChangePct *float64 `json:"change_pct"`
 	FirstListings *int64 `json:"first_listings"`
 	LastListings *int64 `json:"last_listings"`
@@ -75,16 +75,16 @@ func Summarize(points []Point, end time.Time, label string, duration time.Durati
 	w.FirstAsk,w.LastAsk=&first.Ask,&last.Ask
 	w.FirstListings,w.LastListings=&first.Listings,&last.Listings
 	if w.Samples>=2 && first.Ask>0 {
-		change := (float64(last.Ask)/float64(first.Ask)-1)*100
+		change := (last.Ask/first.Ask-1)*100
 		w.ChangePct=&change
 	}
-	prices:=make([]int64,0,w.Samples)
+	prices:=make([]float64,0,w.Samples)
 	for _,p:=range selected{prices=append(prices,p.Ask)}
 	sort.Slice(prices,func(i,j int)bool{return prices[i]<prices[j]})
 	n:=len(prices)
 	w.Min,w.P25,w.P75,w.Max=&prices[0],&prices[(n+3)/4-1],&prices[(3*n+3)/4-1],&prices[n-1]
-	median:=float64(prices[n/2])
-	if n%2==0 {median=(float64(prices[n/2-1])+median)/2}
+	median:=prices[n/2]
+	if n%2==0 {median=(prices[n/2-1]+median)/2}
 	w.Median=&median
 	return w
 }

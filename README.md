@@ -23,7 +23,7 @@ The Collect market workflow runs at minute 30 UTC of every hour, manually on mai
 ## Durable contract for readers
 
 - data/asia-marchutan-asmodian/status.json: last attempt, outcome, HTTP status, next allowed time, and last known observation; a failed attempt does not imply unchanged market prices.
-- data/asia-marchutan-asmodian/latest.json: last accepted market observation, observed_at and fetched_at in UTC; convert to JST for display. Each item retains its own captured_at. Missing values remain null.
+- data/asia-marchutan-asmodian/latest.json: last accepted market observation, observed_at and fetched_at in UTC; convert to JST for display. Each item retains its own captured_at. Missing values remain null. Unit and average prices accept decimal numbers, including fractional per-unit asks; quantity counts remain integers.
 - data/asia-marchutan-asmodian/history/YYYY-MM-DD/*.json: immutable observation files keyed by actual UTC capture time; no synthetic backfill.
 - data/asia-marchutan-asmodian/report.json: deterministic watch signals derived from latest accepted snapshot. Recompute freshness from observed_at and current time when reading; report generation time does not refresh prices.
 
