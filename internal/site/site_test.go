@@ -15,7 +15,7 @@ func TestEmptySite(t *testing.T){
 	if e:=Build(root,out,"");e!=nil{t.Fatal(e)}
 	for _,name:=range []string{"index.html","materials.html","analysis.html","guide.html","item-610610016.html","style.css","app.js","build.json"}{if _,e:=os.Stat(filepath.Join(out,name));e!=nil{t.Fatal(e)}}
 	b,_:=os.ReadFile(filepath.Join(out,"index.html"))
-	if !strings.Contains(string(b),"未公開")||!strings.Contains(string(b),"正常な価格保存を待っています"){t.Fatal("empty state missing")}
+	if !strings.Contains(string(b),"未公開")||!strings.Contains(string(b),"API観測が未保存です"){t.Fatal("empty state missing")}
 }
 func TestObservedAndAI(t *testing.T){
 	root,out:=t.TempDir(),t.TempDir()
@@ -29,4 +29,21 @@ func TestObservedAndAI(t *testing.T){
 	b,_=os.ReadFile(filepath.Join(out,r.Slug()));if strings.Contains(string(b),"<script>alert(2)")||!strings.Contains(string(b),"板未取得"){t.Fatal("unsafe or missing analysis")}
 	r.Outcome="unknown";if e=store.Write(filepath.Join(root,"intelligence","2026-12-03","01.json"),r);e!=nil{t.Fatal(e)}
 	if e=Build(root,out,"");e==nil{t.Fatal("accepted invalid analysis")}
+}
+
+func TestSupplementalAndQuietReport(t *testing.T){
+	root,out:=t.TempDir(),t.TempDir()
+	at:=time.Date(2026,12,3,0,15,0,0,time.UTC)
+	r:=Reference{Schema:1,Source:referenceSource,ServerID:12505,ObservedAt:at,UpdatedAt:at.Add(time.Hour),Items:[]ReferenceItem{{610610016,"850.0K","+15%"}}}
+	if e:=store.Write(filepath.Join(root,"data","reference","kinah-ledger.json"),r);e!=nil{t.Fatal(e)}
+	old:=AIReport{Schema:1,SourceCommit:strings.Repeat("a",40),AnalyzedAt:at.Add(time.Hour),ObservedAt:&at,Outcome:"market_analysis",Summary:"実質分析"}
+	quiet:=old;quiet.AnalyzedAt=at.Add(2*time.Hour);quiet.Outcome="no_update";quiet.Summary="新規観測なし";quiet.Reference=&r
+	for _,report:=range []AIReport{old,quiet}{if e:=store.Write(filepath.Join(root,"intelligence",report.AnalyzedAt.UTC().Format("2006-01-02/15")+".json"),report);e!=nil{t.Fatal(e)}}
+	if e:=Build(root,out,"");e!=nil{t.Fatal(e)}
+	for _,name:=range []string{"index.html","materials.html","item-610610016.html"}{
+		b,e:=os.ReadFile(filepath.Join(out,name));if e!=nil||!strings.Contains(string(b),"850.0K")||!strings.Contains(string(b),"補助情報源の参考価格"){t.Fatalf("missing reference %s %v",name,e)}
+	}
+	b,_:=os.ReadFile(filepath.Join(out,"index.html"));if !strings.Contains(string(b),"実質分析")||!strings.Contains(string(b),"API観測が未保存です"){t.Fatal("quiet report hid analysis or fabricated API data")}
+	r.ServerID=1;if e:=store.Write(filepath.Join(root,"data","reference","kinah-ledger.json"),r);e!=nil{t.Fatal(e)}
+	if e:=Build(root,out,"");e==nil{t.Fatal("accepted wrong reference market")}
 }

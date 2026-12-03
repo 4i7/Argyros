@@ -35,6 +35,36 @@ type Finding struct {
 	Detail string `json:"detail"`
 	ItemID *int64 `json:"item_id"`
 }
+// Reference is an explicitly separate, possibly rounded HTML observation.
+// It never enters the API snapshot or its price/history calculations.
+type ReferenceItem struct {
+	ItemID int64 `json:"item_id"`
+	DisplayedAsk string `json:"displayed_ask"`
+	Change24h string `json:"change_24h"`
+}
+type Reference struct {
+	Schema int `json:"schema_version"`
+	Source string `json:"source"`
+	ServerID int `json:"server_id"`
+	ObservedAt time.Time `json:"observed_at"`
+	UpdatedAt time.Time `json:"updated_at"`
+	Items []ReferenceItem `json:"items"`
+}
+const referenceSource = "https://kinahledger.com/servers/asia-marchutan-asmodian"
+var askPattern=regexp.MustCompile("^[0-9][0-9,]*(\\.[0-9]+)?[KM]?$")
+var changePattern=regexp.MustCompile("^[+-]?[0-9]+(\\.[0-9]+)?%$")
+
+func validateReference(r Reference)error{
+	if r.Schema!=1||r.Source!=referenceSource||r.ServerID!=12505||r.ObservedAt.IsZero()||r.UpdatedAt.Before(r.ObservedAt)||len(r.Items)==0||len(r.Items)>len(focusKeys){return fmt.Errorf("invalid supplemental observation")}
+	seen:=map[int64]bool{}
+	for _,x:=range r.Items{
+		if _,ok:=focusNames[x.ItemID];!ok||seen[x.ItemID]||!askPattern.MatchString(x.DisplayedAsk)||(x.Change24h!=""&&!changePattern.MatchString(x.Change24h)){return fmt.Errorf("invalid supplemental item")}
+		seen[x.ItemID]=true
+	}
+	return nil
+}
+func(r ReferenceItem) Label()string{return focusNames[r.ItemID]}
+func(r ReferenceItem) Link()string{return fmt.Sprintf("item-%d.html",r.ItemID)}
 type AIReport struct {
 	Schema int `json:"schema_version"`
 	SourceCommit string `json:"source_commit"`
@@ -44,6 +74,7 @@ type AIReport struct {
 	Summary string `json:"summary"`
 	Findings []Finding `json:"findings"`
 	Limitations []string `json:"limitations"`
+	Reference *Reference `json:"reference,omitempty"`
 }
 func (r AIReport) Slug() string { return "analysis-"+r.AnalyzedAt.UTC().Format("20060102-15")+".html" }
 func (r AIReport) SourceURL() string { return repoURL+"/tree/"+r.SourceCommit }
@@ -56,6 +87,7 @@ func (r AIReport) Label() string {
 	}
 }
 func validateReport(r AIReport, path string) error {
+	if r.Reference!=nil{if e:=validateReference(*r.Reference);e!=nil{return e};if r.Reference.ObservedAt.After(r.AnalyzedAt.Add(2*time.Minute))||r.Reference.UpdatedAt.After(r.AnalyzedAt.Add(2*time.Minute)){return fmt.Errorf("supplemental observation is in the future: %s",path)}}
 	if r.Schema!=1 || !shaPattern.MatchString(r.SourceCommit) || r.AnalyzedAt.IsZero() ||
 		r.AnalyzedAt.UTC().Format("2006-01-02/15")+".json"!=path {
 		return fmt.Errorf("invalid analysis identity: %s",path)
@@ -106,7 +138,9 @@ type Page struct{
 	History *analysis.HistoryReport
 	Rows,Focus []Row
 	Reports []AIReport
-	LatestAI,Article *AIReport
+	LatestAI,LatestMarketAI,Article *AIReport
+	Reference *Reference
+	ItemReference *ReferenceItem
 	Item *Row
 	Windows []analysis.Window
 	Signals []analysis.Signal
@@ -151,6 +185,14 @@ func Load(root,ref string)(Page,error){
 	}
 	if p.Reports,e=Reports(root);e!=nil{return p,e}
 	if len(p.Reports)>0{p.LatestAI=&p.Reports[0]}
+	// Keep the last substantive analysis visible even when subsequent checks are quiet.
+	for i:=range p.Reports{if p.Reports[i].Outcome=="market_analysis"{p.LatestMarketAI=&p.Reports[i];break}}
+	seed,e:=store.Read[Reference](filepath.Join(root,"data","reference","kinah-ledger.json"))
+	if e==nil{if e=validateReference(seed);e!=nil{return p,e};p.Reference=&seed}else if !errors.Is(e,os.ErrNotExist){return p,e}
+	for i:=range p.Reports{
+		r:=p.Reports[i].Reference
+		if r!=nil&&(p.Reference==nil||r.ObservedAt.After(p.Reference.ObservedAt)||(r.ObservedAt.Equal(p.Reference.ObservedAt)&&r.UpdatedAt.After(p.Reference.UpdatedAt))){p.Reference=r}
+	}
 	return p,nil
 }
 func timeText(t time.Time)string{if t.IsZero(){return "未取得"};return t.In(jst).Format("2006/01/02 15:04:05")}
@@ -171,7 +213,7 @@ func outcome(s string)string{switch s{case "new_snapshot":return "新規観測�
 func classification(s string)string{switch s{case "thin_listing_risk":return "少数出品・価格不安定";case "ask_drop_watch":return "値下がり監視";case "ask_rise_watch":return "値上がり監視";default:return "その他"}}
 func Build(root,out,ref string)error{
 	p,e:=Load(root,ref);if e!=nil{return e}
-	t,e:=template.New("page.html").Funcs(template.FuncMap{"jst":timeText,"pt":ptrTime,"iso":iso,"price":price,"count":count,"pct":pct,"ask":currentPrice,"listings":currentCount,"change":currentPct,"basis":currentBasis,"isoPtr":func(t *time.Time)string{if t==nil{return ""};return iso(*t)},"askNumber":func(v float64)string{return price(&v)},"outcome":outcome,"classify":classification}).ParseFS(assets,"page.html");if e!=nil{return e}
+	t,e:=template.New("page.html").Funcs(template.FuncMap{"jst":timeText,"pt":ptrTime,"iso":iso,"price":price,"count":count,"pct":pct,"ask":currentPrice,"listings":currentCount,"change":currentPct,"basis":currentBasis,"refAsk":func(s string)string{return s+" ギーナ"},"sameReport":func(a,b *AIReport)bool{return a!=nil&&b!=nil&&a.AnalyzedAt.Equal(b.AnalyzedAt)},"isoPtr":func(t *time.Time)string{if t==nil{return ""};return iso(*t)},"askNumber":func(v float64)string{return price(&v)},"outcome":outcome,"classify":classification}).ParseFS(assets,"page.html");if e!=nil{return e}
 	if e=os.MkdirAll(out,0755);e!=nil{return e}
 	render:=func(name string,v Page)error{
 		f,e:=os.Create(filepath.Join(out,name));if e!=nil{return e}
@@ -183,6 +225,7 @@ func Build(root,out,ref string)error{
 	items:=map[int64]Row{};for _,r:=range p.Rows{items[r.Item.Key]=r};for _,r:=range p.Focus{items[r.Item.Key]=r}
 	for _,r:=range items{
 		v:=p;v.Kind="item";v.Title=r.Label;v.Item=&r
+		if p.Reference!=nil{for i:=range p.Reference.Items{if p.Reference.Items[i].ItemID==r.Item.Key{v.ItemReference=&p.Reference.Items[i];break}}}
 		if p.History!=nil{for _,h:=range p.History.Items{if h.Key==r.Item.Key{v.Windows=h.Windows;break}}}
 		if e=render(r.Link(),v);e!=nil{return e}
 	}

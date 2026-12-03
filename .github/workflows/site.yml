@@ -2,6 +2,8 @@ name: Public market site
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'intelligence/**'
   workflow_run:
     workflows: ["Collect market"]
     types: [completed]

@@ -7,7 +7,15 @@ function refreshAge(){
     el.textContent=state==="invalid"?"観測日時を確認できません":state==="expired"?"3時間以上経過・即時判断不可":state==="stale"?"1時間以上経過・参考値":"観測から1時間未満";
   });
 }
-refreshAge();setInterval(refreshAge,60000);
+function refreshCollector(){
+ const el=document.getElementById("collector-delay");
+ if(!el)return;
+ const now=Date.now(),next=Date.parse(el.dataset.next),attempt=Date.parse(el.dataset.attempt);
+ const overdue=Number.isFinite(next)&&Number.isFinite(attempt)&&now>=next+60*60000;
+ el.hidden=!overdue;
+ if(overdue)el.textContent="収集遅延：次回取得許可から1時間以上、新しい試行記録がありません。市場の価格変動とは無関係です。";
+}
+refreshAge();refreshCollector();setInterval(()=>{refreshAge();refreshCollector();},60000);
 const theme=document.getElementById("theme");
 try{const saved=localStorage.getItem("argyros-theme");if(saved==="light"||saved==="dark")document.documentElement.dataset.theme=saved;}catch{}
 theme?.addEventListener("click",()=>{
