@@ -1,0 +1,32 @@
+package site
+
+import (
+	"os"
+	"path/filepath"
+	"strings"
+	"testing"
+	"time"
+
+	"github.com/4i7/Argyros/internal/market"
+	"github.com/4i7/Argyros/internal/store"
+)
+func TestEmptySite(t *testing.T){
+	root,out:=t.TempDir(),t.TempDir()
+	if e:=Build(root,out,"");e!=nil{t.Fatal(e)}
+	for _,name:=range []string{"index.html","materials.html","analysis.html","guide.html","item-610610016.html","style.css","app.js","build.json"}{if _,e:=os.Stat(filepath.Join(out,name));e!=nil{t.Fatal(e)}}
+	b,_:=os.ReadFile(filepath.Join(out,"index.html"))
+	if !strings.Contains(string(b),"未公開")||!strings.Contains(string(b),"正常な価格保存を待っています"){t.Fatal("empty state missing")}
+}
+func TestObservedAndAI(t *testing.T){
+	root,out:=t.TempDir(),t.TempDir()
+	at:=time.Date(2026,12,3,1,10,0,0,time.UTC);later:=at.Add(20*time.Minute)
+	s,e:=market.Decode([]byte(`{"total":2,"limit":1000,"offset":0,"window":"1h","items":[{"item_key":610610016,"name":"<script>alert(1)</script>","price":146666.25,"listings":5,"captured_at":"2026-12-03T01:10:00Z","listed":true},{"item_key":7,"name":"old","price":12345,"listings":3,"captured_at":"2026-12-03T00:10:00Z","listed":true}]}`),later);if e!=nil{t.Fatal(e)}
+	if _,e=store.Save(filepath.Join(root,dataDir),s);e!=nil{t.Fatal(e)}
+	r:=AIReport{Schema:1,SourceCommit:strings.Repeat("a",40),AnalyzedAt:later,ObservedAt:&at,Outcome:"market_analysis",Summary:"<script>alert(2)</script>",Findings:[]Finding{{Title:"観測",Detail:"出品価格のみ"}},Limitations:[]string{"板未取得"}}
+	if e=store.Write(filepath.Join(root,"intelligence","2026-12-03","01.json"),r);e!=nil{t.Fatal(e)}
+	if e=Build(root,out,r.SourceCommit);e!=nil{t.Fatal(e)}
+	b,_:=os.ReadFile(filepath.Join(out,"materials.html"));if strings.Contains(string(b),"12,345")||strings.Contains(string(b),"<script>alert(1)")||!strings.Contains(string(b),"146,666.25"){t.Fatalf("wrong rows: %s",b)}
+	b,_=os.ReadFile(filepath.Join(out,r.Slug()));if strings.Contains(string(b),"<script>alert(2)")||!strings.Contains(string(b),"板未取得"){t.Fatal("unsafe or missing analysis")}
+	r.Outcome="unknown";if e=store.Write(filepath.Join(root,"intelligence","2026-12-03","01.json"),r);e!=nil{t.Fatal(e)}
+	if e=Build(root,out,"");e==nil{t.Fatal("accepted invalid analysis")}
+}
