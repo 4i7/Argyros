@@ -1,0 +1,33 @@
+"use strict";
+function refreshAge(){
+  document.querySelectorAll("[data-observed]").forEach(el=>{
+    const age=(Date.now()-Date.parse(el.dataset.observed))/3600000;
+    const state=!Number.isFinite(age)||age< -2/60?"invalid":age>=3?"expired":age>=1?"stale":"fresh";
+    el.dataset.state=state;
+    el.textContent=state==="invalid"?"観測日時を確認できません":state==="expired"?"3時間以上経過・即時判断不可":state==="stale"?"1時間以上経過・参考値":"観測から1時間未満";
+  });
+}
+refreshAge();setInterval(refreshAge,60000);
+const theme=document.getElementById("theme");
+try{const saved=localStorage.getItem("argyros-theme");if(saved==="light"||saved==="dark")document.documentElement.dataset.theme=saved;}catch{}
+theme?.addEventListener("click",()=>{
+  const now=document.documentElement.dataset.theme|| (matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+  const next=now==="dark"?"light":"dark";document.documentElement.dataset.theme=next;
+  try{localStorage.setItem("argyros-theme",next);}catch{}
+});
+const table=document.getElementById("materials");
+if(table){
+ const body=table.tBodies[0],rows=Array.from(body.rows),search=document.getElementById("search"),sort=document.getElementById("sort"),listed=document.getElementById("listed");
+ const value=(r,k)=>{const s=r.dataset[k].replace(/[,％%]/g,"");return s==="—"||s===""?null:Number(s);};
+ function update(){
+   const q=search.value.trim().toLowerCase();const [key,dir]=sort.value.split("-");
+   rows.sort((a,b)=>{
+     if(key==="id")return Number(a.dataset.id)-Number(b.dataset.id);
+     const x=value(a,key),y=value(b,key);if(x===null||!Number.isFinite(x))return y===null||!Number.isFinite(y)?0:1;if(y===null||!Number.isFinite(y))return -1;
+     return (x-y)*(dir==="desc"?-1:1)||Number(a.dataset.id)-Number(b.dataset.id);
+   });
+   let n=0;for(const r of rows){r.hidden=!(r.textContent.toLowerCase().includes(q)&&(!listed.checked||r.dataset.listed==="出品あり"));if(!r.hidden)n++;body.append(r);}
+   document.getElementById("result-count").textContent=n+" / "+rows.length+" 件";
+ }
+ search.addEventListener("input",update);sort.addEventListener("change",update);listed.addEventListener("change",update);update();
+}

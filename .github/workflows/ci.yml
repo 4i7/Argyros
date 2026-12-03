@@ -6,6 +6,7 @@ on:
     paths-ignore:
       - 'data/**'
       - 'knowledge/live/**'
+      - 'intelligence/**'
 permissions:
   contents: read
 jobs:
@@ -28,3 +29,10 @@ jobs:
           out=$(mktemp -d)
           go run ./cmd/argyros-knowledge -out "$out"
           go run ./cmd/argyros-knowledge -out "$out" -check
+
+      - name: Build and check static site
+        run: |
+          out=$(mktemp -d)
+          go run ./cmd/argyros-site -ref "$(git rev-parse HEAD)" -out "$out"
+          node --check "$out/app.js"
+          test -s "$out/index.html"

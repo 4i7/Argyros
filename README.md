@@ -45,3 +45,11 @@ Start at [index.md](index.md), then [knowledge/live/overview.md](knowledge/live/
     go run ./cmd/argyros-knowledge -check
 
 The generated brief is for progressive disclosure, not a second authority. All timestamps are UTC; use JST when presenting results. No independently verified or attested claim is made just because a projection is generated. Do not edit generated pages. Git records changes; knowledge/log.md records semantic changes to curated knowledge rather than each poll.
+
+## Public website
+
+[Argyros market dashboard](https://4i7.github.io/Argyros/) is the Japanese HTML view for general readers. The Go generator renders market status, priority materials, searchable materials, per-item statistics, and public AI analysis history without external JavaScript dependencies. The repository remains the source of truth. Pages deployment reads main after collection completion (including failures) and after ordinary main pushes, including analysis reports. Publication is distinct from data capture. The [AI report contract](intelligence/README.md) defines a privacy-safe immutable per-hour archive. No report is fabricated for an unexecuted hour.
+
+    go run ./cmd/argyros-site -out _site
+
+The browser evaluates freshness against observation time; offline or delayed deployments must not be mistaken for current prices.

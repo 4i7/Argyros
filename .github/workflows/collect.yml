@@ -21,6 +21,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
         with:
           go-version: '1.26.x'
@@ -50,7 +51,12 @@ jobs:
               git config user.name 'github-actions[bot]'
               git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
               git commit -m 'data: record market collection attempt'
-              git push origin HEAD:main
+              # Concurrent AI reports may advance main. Rebase only the staged data commit; never retry the upstream HTTP request.
+              if ! git push origin HEAD:main; then
+                git fetch origin main
+                git rebase origin/main
+                git push origin HEAD:main
+              fi
             fi
           fi
       - name: Expose collector failure
