@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "okf_version": "0.3",
+  "server_id": 12505,
+  "observed_at": null,
+  "reference_after": null,
+  "expired_after": null,
+  "inputs": [
+    {
+      "path": "/data/asia-marchutan-asmodian/status.json",
+      "sha256": "87828b157be223e5eeb7d669a0d8f3f45d405f34f1528b9703cfc442ceed272b"
+    },
+    {
+      "path": "/data/asia-marchutan-asmodian/latest.json",
+      "sha256": null
+    },
+    {
+      "path": "/data/asia-marchutan-asmodian/report.json",
+      "sha256": null
+    },
+    {
+      "path": "/data/asia-marchutan-asmodian/history-summary.json",
+      "sha256": null
+    }
+  ]
+}
