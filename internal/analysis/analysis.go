@@ -28,6 +28,7 @@ type Report struct {
 	GeneratedAt time.Time `json:"generated_at"`
 	Freshness string `json:"freshness"`
 	Total int `json:"total"`
+	Coverage *market.Coverage `json:"coverage,omitempty"`
 	Listed int `json:"listed"`
 	CurrentRows int `json:"current_rows"`
 	SalesStatsRows int `json:"sales_stats_rows"`
@@ -45,6 +46,10 @@ func TargetSell(b float64) int64 {
 }
 func Build(s market.Snapshot,now time.Time)Report{
 	r:=Report{Schema:1,Source:s.Source,ServerID:s.ServerID,ObservedAt:s.ObservedAt,GeneratedAt:now.UTC(),Freshness:"fresh",Total:len(s.Items),Signals:[]Signal{},Limitations:[]string{"Asks, not transactions; listings are not units.","World market, depth, tradeability and recipe inputs not verified.","Registration fee of 2% is an assumption; target is not a trading recommendation.","No personal inventory or automated orders."}}
+	r.Coverage=s.Coverage
+	if s.Coverage!=nil&&(len(s.Coverage.Rejected)>0||s.Coverage.UnknownListedRows>0){
+		r.Limitations=append(r.Limitations,"Some source rows were rejected or have unknown listing state; do not treat the accepted subset as complete market coverage.")
+	}
 	age:=now.Sub(s.ObservedAt)
 	if age>3*time.Hour{r.Freshness="expired"}else if age>market.MaxAge{r.Freshness="reference_only"}
 	for _,x:=range s.Items{
