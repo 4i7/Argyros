@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "source_commit": "3f4129490de7d3fea1da86b5d8b03836a24d1a04",
+  "analyzed_at": "2026-12-03T13:25:21Z",
+  "observed_at": "2026-12-03T12:10:51.111Z",
+  "outcome": "market_analysis",
+  "summary": "Go収集が復旧し、初回の有効な永続価格観測を確認。重点素材の価格は参考扱いとし、板・成約不足のため売買判断は保留。",
+  "findings": [
+    {
+      "title": "収集復旧",
+      "detail": "2026-12-03 21:10:51 JST観測、21:26:02 JST試行、HTTP 200、new_snapshot、連続失敗0。88行中87行採用、70行出品あり、1行拒否。次回許可22:26:02 JST。",
+      "item_id": null
+    },
+    {
+      "title": "Radiant Odyle",
+      "detail": "Marchutan最低出品価格 780000 Kinah、83件、上流約1時間変動 0%。観測 2026-12-03T12:10:51.111Z。件数は数量ではない。",
+      "item_id": 610610016
+    },
+    {
+      "title": "Wrathful Ego",
+      "detail": "Marchutan最低出品価格 4456890 Kinah、72件、上流約1時間変動 -3.11%。観測 2026-12-03T12:10:51.111Z。件数は数量ではない。",
+      "item_id": 610511015
+    },
+    {
+      "title": "Wrathful Mind",
+      "detail": "Marchutan最低出品価格 4350000 Kinah、38件、上流約1時間変動 -1.81%。観測 2026-12-03T12:10:51.111Z。件数は数量ではない。",
+      "item_id": 610511013
+    },
+    {
+      "title": "Wrathful Will",
+      "detail": "Marchutan最低出品価格 3444444 Kinah、68件、上流約1時間変動 -1.27%。観測 2026-12-03T12:10:51.111Z。件数は数量ではない。",
+      "item_id": 610511014
+    },
+    {
+      "title": "補助価格",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の観測2026-12-03T00:15:00Z、更新2026-12-03T01:14:00Z。古い観測であり新規価格ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "API観測から約74分経過、参考扱い。",
+    "履歴は1スナップショットのみ。期間変動性・分位点の評価不可。",
+    "販売統計0行、板・購入可能数量・ワールド価格・流動性不明。",
+    "手数料変更・製作期待値未検証。",
+    "同一refのJSONと生成ビューを照合、SHA-256未検証。",
+    "補助価格は同じ上流に由来し独立検証ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-03T00:15:00Z",
+    "updated_at": "2026-12-03T01:14:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "850.0K",
+        "change_24h": "+15%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "5.00M",
+        "change_24h": "+6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.80M",
+        "change_24h": "+2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "4.30M",
+        "change_24h": "+56%"
+      }
+    ]
+  }
+}
