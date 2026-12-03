@@ -47,3 +47,19 @@ func TestSupplementalAndQuietReport(t *testing.T){
 	r.ServerID=1;if e:=store.Write(filepath.Join(root,"data","reference","kinah-ledger.json"),r);e!=nil{t.Fatal(e)}
 	if e:=Build(root,out,"");e==nil{t.Fatal("accepted wrong reference market")}
 }
+
+func TestBilingualSite(t *testing.T) {
+ root,out:=t.TempDir(),t.TempDir()
+ cat:=NameCatalog{Schema:1,Scope:"test",Items:[]ItemName{{ID:610610016,EN:"Radiant Odyle",JA:"煌めくオード",Source:"https://aion2pedia.com/ja/db/item/610610016/",Verification:"third_party_client_data"}}}
+ if e:=store.Write(filepath.Join(root,"data","localization","items.json"),cat);e!=nil{t.Fatal(e)}
+ at:=time.Date(2026,12,3,1,10,0,0,time.UTC)
+ s,e:=market.Decode([]byte(`{"total":1,"limit":1000,"offset":0,"window":"1h","items":[{"item_key":610610016,"name":"Radiant Odyle","price":780000,"listings":36,"captured_at":"2026-12-03T01:10:00Z","listed":true}]}`),at);if e!=nil{t.Fatal(e)}
+ if _,e=store.Save(filepath.Join(root,dataDir),s);e!=nil{t.Fatal(e)}
+ r:=AIReport{Schema:1,SourceCommit:strings.Repeat("a",40),AnalyzedAt:at,ObservedAt:&at,Outcome:"market_analysis",Summary:"Radiant Odyle"}
+ if e=store.Write(filepath.Join(root,"intelligence","2026-12-03","01.json"),r);e!=nil{t.Fatal(e)}
+ if e=Build(root,out,r.SourceCommit);e!=nil{t.Fatal(e)}
+ for _,name:=range []string{"index.html","materials.html","item-610610016.html",r.Slug()} {
+  b,e:=os.ReadFile(filepath.Join(out,name));if e!=nil{t.Fatal(e)}
+  if !strings.Contains(string(b),"煌めくオード")||!strings.Contains(string(b),"Radiant Odyle"){t.Fatalf("missing bilingual name in %s",name)}
+ }
+}
