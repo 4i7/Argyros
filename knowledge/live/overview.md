@@ -7,7 +7,7 @@ generated: { by: "process:argyros-projection" }
 x-argyros-server-id: 12505
 sources:
   - resource: "/data/asia-marchutan-asmodian/status.json"
-    x-argyros-sha256: "87828b157be223e5eeb7d669a0d8f3f45d405f34f1528b9703cfc442ceed272b"
+    x-argyros-sha256: "b6d046113cec6c28ed880e06923a965335f63b689bf38a2920ee143609e0dfc8"
   - resource: "/knowledge/source.md"
 ---
 
@@ -17,7 +17,7 @@ Market: Asia / Asmodian / Marchutan (12505), local materials, Kinah. [Read the c
 
 | Collector outcome | Attempt UTC | Next allowed UTC | HTTP status |
 | --- | --- | --- | --- |
-| fetch\_failed | 2026-12-02T23:50:52.462261073Z | 2026-12-03T01:50:52.462261073Z | 200 |
+| fetch\_failed | 2026-12-03T05:05:54.548261772Z | 2026-12-03T11:05:54.548261772Z | 200 |
 
 An unsuccessful collection does not imply unchanged prices. Exact error is in the canonical status file.
 

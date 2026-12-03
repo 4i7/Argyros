@@ -8,7 +8,7 @@
   "inputs": [
     {
       "path": "/data/asia-marchutan-asmodian/status.json",
-      "sha256": "87828b157be223e5eeb7d669a0d8f3f45d405f34f1528b9703cfc442ceed272b"
+      "sha256": "b6d046113cec6c28ed880e06923a965335f63b689bf38a2920ee143609e0dfc8"
     },
     {
       "path": "/data/asia-marchutan-asmodian/latest.json",
