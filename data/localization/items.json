@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "scope": "AION2 Global; Japanese client-data reference, not in-game verification",
+  "items": [
+    {
+      "item_id": 516530001,
+      "en": "Amplify Stone (Unique)",
+      "ja": "突破石(唯一)",
+      "source": "https://aion2.gaming.tools/ja/items/516530001",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 600590001,
+      "en": "Balaur's Essence",
+      "ja": "龍族の精髄",
+      "source": "https://aion2pedia.com/ja/db/item/600590001/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 602460001,
+      "en": "Sealed Black Fragment Wings",
+      "ja": "封印された黒い破片の翼",
+      "source": "https://aion2pedia.com/ja/db/item/602460001/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 602460002,
+      "en": "Sealed Blue Wave Wings",
+      "ja": "封印された青い波の翼",
+      "source": "https://aion2pedia.com/ja/db/item/602460002/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 602460003,
+      "en": "Sealed Ancient Aullaeu Wings",
+      "ja": "封印された古代アウルラウの翼",
+      "source": "https://aion2pedia.com/ja/db/item/602460003/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 602460004,
+      "en": "Sealed Forest Spirit Wings",
+      "ja": "封印された森の精霊の翼",
+      "source": "https://aion2pedia.com/ja/db/item/602460004/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 602460005,
+      "en": "Sealed Kromede Wings",
+      "ja": "封印されたクロメデの翼",
+      "source": "https://aion2pedia.com/ja/db/item/602460005/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 602460006,
+      "en": "Sealed Dark Veil Wings",
+      "ja": "封印された闇の帳の翼",
+      "source": "https://aion2pedia.com/ja/db/item/602460006/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610511013,
+      "en": "Wrathful Mind",
+      "ja": "怒りの思念",
+      "source": "https://aion2pedia.com/ja/db/item/610511013/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610511014,
+      "en": "Wrathful Will",
+      "ja": "怒りの意志",
+      "source": "https://aion2pedia.com/ja/db/item/610511014/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610511015,
+      "en": "Wrathful Ego",
+      "ja": "怒りの自我",
+      "source": "https://aion2pedia.com/ja/db/item/610511015/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610512002,
+      "en": "Soft Balaur Meat",
+      "ja": "龍族の柔らかい肉",
+      "source": "https://aion2pedia.com/ja/db/item/610512002/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610530001,
+      "en": "Refining Stone",
+      "ja": "精錬石",
+      "source": "https://aion2pedia.com/ja/db/item/610530001/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610530005,
+      "en": "Expert's Refining Stone",
+      "ja": "職人の精錬石",
+      "source": "https://aion2pedia.com/ja/db/item/610530005/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610530008,
+      "en": "Artisan's Refining Stone",
+      "ja": "達人の精錬石",
+      "source": "https://aion2pedia.com/ja/db/item/610530008/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610530010,
+      "en": "Artisan's Ultimate Refining Stone",
+      "ja": "達人の最上級精錬石",
+      "source": "https://aion2pedia.com/ja/db/item/610530010/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610530011,
+      "en": "Raw Leather",
+      "ja": "生皮",
+      "source": "https://aion2pedia.com/ja/db/item/610530011/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610530014,
+      "en": "Spiritstone",
+      "ja": "精霊石",
+      "source": "https://aion2pedia.com/ja/db/item/610530014/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610531001,
+      "en": "Fresh Raw Meat",
+      "ja": "新鮮な生肉",
+      "source": "https://aion2pedia.com/ja/db/item/610531001/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610531002,
+      "en": "Fresh Fruit",
+      "ja": "新鮮な果実",
+      "source": "https://aion2pedia.com/ja/db/item/610531002/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610610013,
+      "en": "Odyle",
+      "ja": "オード",
+      "source": "https://aion2pedia.com/ja/db/item/610610013/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610610014,
+      "en": "Fine Odyle",
+      "ja": "高純度のオード",
+      "source": "https://aion2pedia.com/ja/db/item/610610014/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610610015,
+      "en": "Pure Odyle",
+      "ja": "純粋なオード",
+      "source": "https://aion2pedia.com/ja/db/item/610610015/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610610016,
+      "en": "Radiant Odyle",
+      "ja": "煌めくオード",
+      "source": "https://aion2pedia.com/ja/db/item/610610016/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610620013,
+      "en": "Orichalcum Ore",
+      "ja": "オリハルコン鉱石",
+      "source": "https://aion2pedia.com/ja/db/item/610620013/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610620014,
+      "en": "Fine Orichalcum Ore",
+      "ja": "高純度のオリハルコン鉱石",
+      "source": "https://aion2pedia.com/ja/db/item/610620014/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610620015,
+      "en": "Pure Orichalcum Ore",
+      "ja": "純粋なオリハルコン鉱石",
+      "source": "https://aion2pedia.com/ja/db/item/610620015/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610620016,
+      "en": "Radiant Orichalcum Ore",
+      "ja": "煌めくオリハルコン鉱石",
+      "source": "https://aion2pedia.com/ja/db/item/610620016/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610650011,
+      "en": "Yggdrasil Log",
+      "ja": "ユグドラシルの木",
+      "source": "https://aion2pedia.com/ja/db/item/610650011/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610650012,
+      "en": "Asvata Log",
+      "ja": "アスバタの木",
+      "source": "https://dbaion2.ru/ja/items/610650012/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610650013,
+      "en": "Fine Yggdrasil Log",
+      "ja": "高純度のユグドラシルの木",
+      "source": "https://aion2pedia.com/ja/db/item/610650013/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610650014,
+      "en": "Fine Asvata Log",
+      "ja": "高純度のアスバタの木",
+      "source": "https://dbaion2.ru/ja/items/610650014/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610650015,
+      "en": "Pure Yggdrasil Log",
+      "ja": "純粋なユグドラシルの木",
+      "source": "https://aion2pedia.com/ja/db/item/610650015/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610650016,
+      "en": "Pure Asvata Log",
+      "ja": "純粋なアスバタの木",
+      "source": "https://aion2.gaming.tools/ja/items/610650016",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610650017,
+      "en": "Radiant Yggdrasil Log",
+      "ja": "煌めくユグドラシルの木",
+      "source": "https://aion2pedia.com/ja/db/item/610650017/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610650018,
+      "en": "Radiant Asvata Log",
+      "ja": "煌めくアスバタの木",
+      "source": "https://dbaion2.ru/ja/items/610650018/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660025,
+      "en": "Sapphire Gemstone",
+      "ja": "サファイアの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660025/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660026,
+      "en": "Diamond Gemstone",
+      "ja": "ダイヤモンドの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660026/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660027,
+      "en": "Ruby Gemstone",
+      "ja": "ルビーの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660027/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660028,
+      "en": "Fine Sapphire Gemstone",
+      "ja": "高純度のサファイアの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660028/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660029,
+      "en": "Fine Diamond Gemstone",
+      "ja": "高純度のダイヤモンドの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660029/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660030,
+      "en": "Fine Ruby Gemstone",
+      "ja": "高純度のルビーの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660030/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660031,
+      "en": "Pure Sapphire Gemstone",
+      "ja": "純粋なサファイアの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660031/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660032,
+      "en": "Pure Diamond Gemstone",
+      "ja": "純粋なダイヤモンドの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660032/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660033,
+      "en": "Pure Ruby Gemstone",
+      "ja": "純粋なルビーの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660033/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660034,
+      "en": "Radiant Sapphire Gemstone",
+      "ja": "煌めくサファイアの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660034/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660035,
+      "en": "Radiant Diamond Gemstone",
+      "ja": "煌めくダイヤモンドの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660035/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610660036,
+      "en": "Radiant Ruby Gemstone",
+      "ja": "煌めくルビーの原石",
+      "source": "https://aion2pedia.com/ja/db/item/610660036/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610670041,
+      "en": "Aria",
+      "ja": "アンゼリカ",
+      "source": "https://aion2pedia.com/ja/db/item/610670041/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610670042,
+      "en": "Targena",
+      "ja": "タラゴン",
+      "source": "https://aion2pedia.com/ja/db/item/610670042/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610670043,
+      "en": "Azpha",
+      "ja": "アンヌス",
+      "source": "https://dbaion2.ru/ja/items/610670043/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610670044,
+      "en": "Calendula",
+      "ja": "カレンドラ",
+      "source": "https://dbaion2.ru/ja/items/610670044/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610670045,
+      "en": "Fresh Aria",
+      "ja": "新鮮なアンゼリカ",
+      "source": "https://aion2pedia.com/ja/db/item/610670045/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610670046,
+      "en": "Fresh Targena",
+      "ja": "新鮮なタラゴン",
+      "source": "https://aion2pedia.com/ja/db/item/610670046/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610670047,
+      "en": "Fresh Azpha",
+      "ja": "新鮮なアンヌス",
+      "source": "https://dbaion2.ru/ja/items/610670047/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610670048,
+      "en": "Fresh Calendula",
+      "ja": "新鮮なカレンドラ",
+      "source": "https://dbaion2.ru/ja/items/610670048/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680043,
+      "en": "Coriolus",
+      "ja": "コリウルス",
+      "source": "https://aion2pedia.com/ja/db/item/610680043/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680044,
+      "en": "Kukuru",
+      "ja": "ククル",
+      "source": "https://aion2pedia.com/ja/db/item/610680044/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680045,
+      "en": "Mela",
+      "ja": "メラ",
+      "source": "https://aion2pedia.com/ja/db/item/610680045/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680047,
+      "en": "Inina",
+      "ja": "シェリ",
+      "source": "https://aion2pedia.com/ja/db/item/610680047/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680048,
+      "en": "Cypri",
+      "ja": "キルリ",
+      "source": "https://aion2pedia.com/ja/db/item/610680048/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680049,
+      "en": "Morfa",
+      "ja": "モルファ",
+      "source": "https://dbaion2.ru/ja/items/610680049/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680050,
+      "en": "Ohkra",
+      "ja": "オークラ",
+      "source": "https://dbaion2.ru/ja/items/610680050/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680051,
+      "en": "Raydam",
+      "ja": "レイダム",
+      "source": "https://dbaion2.ru/ja/items/610680051/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680053,
+      "en": "Conide",
+      "ja": "コニーデ",
+      "source": "https://dbaion2.ru/ja/items/610680053/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610680054,
+      "en": "Pujery",
+      "ja": "プゼリー",
+      "source": "https://aion2.gaming.tools/ja/items/610680054",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610710001,
+      "en": "Orichalcum Ingot",
+      "ja": "オリハルコンのインゴット",
+      "source": "https://aion2pedia.com/ja/db/item/610710001/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610710006,
+      "en": "Fine Thick Balaur Horn",
+      "ja": "精錬された分厚い龍族の角",
+      "source": "https://aion2pedia.com/ja/db/item/610710006/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610710007,
+      "en": "Fine Hard Balaur Horn",
+      "ja": "精錬された硬い龍族の角",
+      "source": "https://aion2pedia.com/ja/db/item/610710007/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610710008,
+      "en": "Fine Durable Balaur Horn",
+      "ja": "精錬された堅固な龍族の角",
+      "source": "https://aion2pedia.com/ja/db/item/610710008/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610710009,
+      "en": "Tanned Thick Balaur Leather",
+      "ja": "なめした分厚い龍族の皮",
+      "source": "https://aion2pedia.com/ja/db/item/610710009/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610710010,
+      "en": "Tanned Hard Balaur Leather",
+      "ja": "なめした硬い龍族の皮",
+      "source": "https://aion2pedia.com/ja/db/item/610710010/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610710011,
+      "en": "Tanned Durable Balaur Leather",
+      "ja": "なめした堅固な龍族の皮",
+      "source": "https://aion2pedia.com/ja/db/item/610710011/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610720011,
+      "en": "Strong Leather",
+      "ja": "頑丈な皮",
+      "source": "https://aion2pedia.com/ja/db/item/610720011/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610730011,
+      "en": "Asvata Wood",
+      "ja": "アスバタの木材",
+      "source": "https://dbaion2.ru/ja/items/610730011/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610730016,
+      "en": "Sapphire Decoration",
+      "ja": "サファイアの装飾",
+      "source": "https://aion2pedia.com/ja/db/item/610730016/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610730020,
+      "en": "Diamond Decoration",
+      "ja": "ダイヤモンドの装飾",
+      "source": "https://aion2pedia.com/ja/db/item/610730020/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610730021,
+      "en": "Ruby Decoration",
+      "ja": "ルビーの装飾",
+      "source": "https://aion2pedia.com/ja/db/item/610730021/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610730022,
+      "en": "Enhanced Thick Balaur Scale",
+      "ja": "強化された分厚い龍族の鱗",
+      "source": "https://aion2pedia.com/ja/db/item/610730022/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610730023,
+      "en": "Enhanced Hard Balaur Scale",
+      "ja": "強化された硬い龍族の鱗",
+      "source": "https://aion2pedia.com/ja/db/item/610730023/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610730024,
+      "en": "Enhanced Durable Balaur Scale",
+      "ja": "強化された堅固な龍族の鱗",
+      "source": "https://aion2pedia.com/ja/db/item/610730024/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610740001,
+      "en": "Spiritstone Powder",
+      "ja": "精霊石の粉",
+      "source": "https://aion2pedia.com/ja/db/item/610740001/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610740008,
+      "en": "Sapphire Powder",
+      "ja": "サファイアの粉",
+      "source": "https://aion2pedia.com/ja/db/item/610740008/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610740009,
+      "en": "Diamond Powder",
+      "ja": "ダイヤモンドの粉",
+      "source": "https://aion2pedia.com/ja/db/item/610740009/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610740010,
+      "en": "Ruby Powder",
+      "ja": "ルビーの粉",
+      "source": "https://aion2pedia.com/ja/db/item/610740010/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610740012,
+      "en": "Asvata Paper",
+      "ja": "アスバタの紙",
+      "source": "https://dbaion2.ru/ja/items/610740012/",
+      "verification": "third_party_client_data"
+    },
+    {
+      "item_id": 610740015,
+      "en": "Magic Crystal",
+      "ja": "魔力の結晶",
+      "source": "https://aion2pedia.com/ja/db/item/610740015/",
+      "verification": "third_party_client_data"
+    }
+  ]
+}

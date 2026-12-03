@@ -4,7 +4,9 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - 'data/**'
+      - 'data/asia-marchutan-asmodian/**'
+      - 'data/reference/**'
+      - 'ops/wake/**'
       - 'knowledge/live/**'
       - 'intelligence/**'
 permissions:

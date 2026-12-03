@@ -18,7 +18,7 @@ Requires Go 1.23 or newer; CI uses Go 1.26.
 
 The default data directory is data/asia-marchutan-asmodian/. Use -data for a separate local directory. Do not run concurrent writers against the same directory.
 
-The Collect market workflow runs at minute 30 UTC of every hour, manually on main, and once when its workflow definition is merged. GitHub schedules can be delayed. The program performs one GET, with 30-second timeout, no redirect following or application retries, and a persistent one-hour minimum interval plus Retry-After. Failed requests back off for at least 2 hours, 6 hours for 403/429 or repeated failures, and 24 hours after four consecutive failures. Do not circumvent upstream limits. If GitHub-hosted access is blocked, stop and investigate, rather than rotate identities or proxies. The workflow serializes its runs; a lost runner or rejected push can lose the persisted attempt marker, so do not manually retry immediately after such failures.
+The Collect market workflow checks eligibility at minutes 12, 27, 42 and 57 UTC, on explicit wake requests, manually on main, and once when its workflow definition is merged. GitHub schedules can be delayed. The program performs one GET, with 30-second timeout, no redirect following or application retries, and a persistent one-hour minimum interval plus Retry-After. Failed requests back off for at least 2 hours, 6 hours for 403/429 or repeated failures, and 24 hours after four consecutive failures. Do not circumvent upstream limits. If GitHub-hosted access is blocked, stop and investigate, rather than rotate identities or proxies. The workflow serializes its runs; a lost runner or rejected push can lose the persisted attempt marker, so do not manually retry immediately after such failures.
 
 ## Durable contract for readers
 
@@ -56,8 +56,14 @@ The browser evaluates freshness against observation time; offline or delayed dep
 
 ### Collection recovery and supplemental display
 
-The hourly AI archive commit also triggers Collect market as a redundant wake-up path if GitHub's cron does not fire. Both triggers share the existing serial workflow and persistent request interval/backoff, so they do not authorize another request inside the interval. AI-only pushes publish via collection completion rather than an additional independent Pages build. The public view separates supplemental rounded HTML asks from API observations and keeps the latest substantive analysis visible alongside quiet hourly checks. A browser-side warning marks overdue collection attempts. The initial supplemental reference is a directly checked historical Kinah Ledger snapshot, not an API observation or a current recommendation.
+Explicit pre-analysis wake requests provide a redundant path if GitHub's cron does not fire. All triggers share the serial workflow and persistent request interval/backoff. AI-only report pushes publish independently without waking the collector. The public view separates supplemental rounded HTML asks from API observations and keeps the latest substantive analysis visible alongside quiet hourly checks. A browser-side warning marks overdue collection attempts. The initial supplemental reference is a directly checked historical Kinah Ledger snapshot, not an API observation or a current recommendation.
 
 ### Row validation and coverage
 
 API page envelope and market identity remain fail-closed. Individual malformed rows are excluded with bounded index/key/reason diagnostics; all duplicate-key rows are excluded rather than arbitrarily choosing a winner. A missing/null listing flag is not an identity error: a timestamped listing count establishes presence/absence when available, with listed_basis recorded; otherwise state stays unknown. Valid observed rows survive neighboring errors. Coverage is explicit in latest.json, report.json, OKF and HTML. An entirely unobserved response still fails; unknown rows cannot advance the market clock. Existing persisted backoff remains in force.
+
+### Reliable wake-up and bilingual item display
+
+See [wake-up contract](ops/README.md). Cron checks eligibility every 15 minutes and the AI can request one wake before analysis; the durable minimum one-hour interval remains unchanged. AI report pushes publish directly without starting another collection. The dashboard separates the AI's observation from the latest API observation and warns when they differ. Item labels are resolved by ID from [the name catalog](data/localization/README.md). Unknown Japanese names remain visibly unverified English. The language control affects names, not the Japanese site interface. No extra market API calls are made for localization.
+
+The initial item-name catalog covers 87 of 87 accepted item IDs. Name sources are linked on item pages; coverage is recalculated against each latest snapshot. No-op wakeups skip collection tests and Pages generation/deployment.

@@ -1,13 +1,15 @@
 name: Collect market
 on:
   schedule:
-    - cron: '30 * * * *'
+    # Multiple wakeups tolerate missed/delayed cron. The durable guard still
+    # allows at most one actual API attempt per hour.
+    - cron: '12,27,42,57 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - '.github/workflows/collect.yml'
-      - 'intelligence/**'
+      - 'ops/wake/**'
 permissions:
   contents: write
 concurrency:
@@ -27,10 +29,18 @@ jobs:
         with:
           go-version: '1.26.x'
           cache: false
+      - name: Check durable request eligibility
+        id: due
+        run: |
+          due=$(go run ./cmd/argyros-due)
+          [[ "$due" == true || "$due" == false ]]
+          echo "due=$due" >> "$GITHUB_OUTPUT"
       - name: Validate collector
+        if: steps.due.outputs.due == 'true'
         run: go test ./...
       - name: Collect one snapshot
         id: collect
+        if: steps.due.outputs.due == 'true'
         run: go run ./cmd/argyros
         continue-on-error: true
       - name: Generate and verify OKF projection
