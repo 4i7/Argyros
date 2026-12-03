@@ -57,3 +57,7 @@ The browser evaluates freshness against observation time; offline or delayed dep
 ### Collection recovery and supplemental display
 
 The hourly AI archive commit also triggers Collect market as a redundant wake-up path if GitHub's cron does not fire. Both triggers share the existing serial workflow and persistent request interval/backoff, so they do not authorize another request inside the interval. AI-only pushes publish via collection completion rather than an additional independent Pages build. The public view separates supplemental rounded HTML asks from API observations and keeps the latest substantive analysis visible alongside quiet hourly checks. A browser-side warning marks overdue collection attempts. The initial supplemental reference is a directly checked historical Kinah Ledger snapshot, not an API observation or a current recommendation.
+
+### Row validation and coverage
+
+API page envelope and market identity remain fail-closed. Individual malformed rows are excluded with bounded index/key/reason diagnostics; all duplicate-key rows are excluded rather than arbitrarily choosing a winner. A missing/null listing flag is not an identity error: a timestamped listing count establishes presence/absence when available, with listed_basis recorded; otherwise state stays unknown. Valid observed rows survive neighboring errors. Coverage is explicit in latest.json, report.json, OKF and HTML. An entirely unobserved response still fails; unknown rows cannot advance the market clock. Existing persisted backoff remains in force.

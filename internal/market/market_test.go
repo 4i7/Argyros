@@ -42,3 +42,20 @@ func TestRedirectNotFollowed(t *testing.T){
 	f,e:=Fetch(s.Client(),s.URL,time.Now)
 	if e==nil || n!=1 || f.StatusCode!=302{t.Fatalf("%+v %v requests=%d",f,e,n)}
 }
+
+func TestIsolateInvalidRowsAndNullableListingFlag(t *testing.T){
+	now:=time.Date(2026,12,2,12,30,0,0,time.UTC)
+	body:=`{"total":6,"limit":1000,"offset":0,"window":"1h","items":[
+	{"item_key":610610016,"name":"Radiant Odyle","price":780000,"listings":36,"captured_at":"2026-12-02T12:10:50Z"},
+	{"item_key":602460007,"name":"Unlisted","listed":null,"price":null,"listings":null,"captured_at":null},
+	{"item_key":1,"name":"Conflict","price":100,"listings":1,"captured_at":"2026-12-02T12:10:50Z","listed":true},
+	{"item_key":1,"name":"Duplicate","price":"bad"},
+	{"item_key":2,"name":"","price":99},
+	{"item_key":3,"name":"Unknown","price":50,"captured_at":"2026-12-02T12:20:00Z"}]}`
+	s,e:=Decode([]byte(body),now);if e!=nil{t.Fatal(e)}
+	if s.Coverage==nil||s.Coverage.SourceRows!=6||s.Coverage.AcceptedRows!=3||len(s.Coverage.Rejected)!=3||s.Coverage.DerivedListedRows!=1||s.Coverage.UnknownListedRows!=2{t.Fatalf("%+v",s.Coverage)}
+	if s.ObservedAt.Format(time.RFC3339)!="2026-12-02T12:10:50Z"{t.Fatal("unknown row advanced market time")}
+	if s.Items[2].Listed==nil||!*s.Items[2].Listed||s.Items[2].ListedBasis!="observed_listing_count"{t.Fatal("valid ask lost")}
+	if s.Items[1].Listed!=nil{t.Fatal("missing listing state invented")}
+	for _,r:=range s.Coverage.Rejected{if r.Key==1&&r.Reason!="duplicate_item_key"{t.Fatal("duplicate not quarantined")}}
+}

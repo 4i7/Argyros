@@ -143,6 +143,7 @@ func Render(root string)(map[string][]byte,error){
 		for _,x:=range snap.Items{items[x.Key]=x}
 		r:=analysis.Build(*snap,snap.FetchedAt)
 		fmt.Fprintf(&brief,"Observed UTC: %s. Fetched UTC: %s. Reference-only from %s; no immediate purchase advice from %s. Evaluate against the reader's current clock.\n\nRows: %d; listed: %d; listed at this observation: %d; rows with timestamped sales aggregate: %d. Listing count is not inventory units.\n\n",ts(snap.ObservedAt),ts(snap.FetchedAt),ts(*m.ReferenceAfter),ts(*m.ExpiredAfter),r.Total,r.Listed,r.CurrentRows,r.SalesStatsRows)
+		if c:=snap.Coverage;c!=nil{fmt.Fprintf(&brief,"Source rows: %d; accepted: %d; rejected: %d; listing presence derived from captured counts: %d; unknown listing state: %d. Rejected and unknown rows are not evidence of no listings; inspect latest.json coverage.\n\n",c.SourceRows,c.AcceptedRows,len(c.Rejected),c.DerivedListedRows,c.UnknownListedRows)}
 		brief.WriteString("# Focus prices\n\n"+tableHeader())
 		for _,f:=range priorities{if x,ok:=items[f.key];ok{brief.WriteString(row(x,snap.ObservedAt))}else{fmt.Fprintf(&brief,"| %d | %s | unknown | unknown | unknown | unknown | unknown | absent row |\n",f.key,cell(f.name))}}
 		brief.WriteString("\n")
