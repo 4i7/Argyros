@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - 'intelligence/**'
+      - 'ops/wake/**'
   workflow_run:
     workflows: ["Collect market"]
     types: [completed]

@@ -61,3 +61,7 @@ The hourly AI archive commit also triggers Collect market as a redundant wake-up
 ### Row validation and coverage
 
 API page envelope and market identity remain fail-closed. Individual malformed rows are excluded with bounded index/key/reason diagnostics; all duplicate-key rows are excluded rather than arbitrarily choosing a winner. A missing/null listing flag is not an identity error: a timestamped listing count establishes presence/absence when available, with listed_basis recorded; otherwise state stays unknown. Valid observed rows survive neighboring errors. Coverage is explicit in latest.json, report.json, OKF and HTML. An entirely unobserved response still fails; unknown rows cannot advance the market clock. Existing persisted backoff remains in force.
+
+### Reliable wake-up and bilingual item display
+
+See [wake-up contract](ops/README.md). Cron checks eligibility every 15 minutes and the AI can request one wake before analysis; the durable minimum one-hour interval remains unchanged. AI report pushes publish directly without starting another collection. The dashboard separates the AI's observation from the latest API observation and warns when they differ. Item labels are resolved by ID from [the name catalog](data/localization/README.md). Unknown Japanese names remain visibly unverified English. The language control affects names, not the Japanese site interface. No extra market API calls are made for localization.

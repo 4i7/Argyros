@@ -34,8 +34,22 @@ if(table){
      const x=value(a,key),y=value(b,key);if(x===null||!Number.isFinite(x))return y===null||!Number.isFinite(y)?0:1;if(y===null||!Number.isFinite(y))return -1;
      return (x-y)*(dir==="desc"?-1:1)||Number(a.dataset.id)-Number(b.dataset.id);
    });
-   let n=0;for(const r of rows){r.hidden=!(r.textContent.toLowerCase().includes(q)&&(!listed.checked||r.dataset.listed==="出品あり"));if(!r.hidden)n++;body.append(r);}
+   let n=0;for(const r of rows){r.hidden=!((r.textContent+" "+Array.from(r.querySelectorAll("[data-name-ja]")).map(e=>e.dataset.nameJa+" "+e.dataset.nameEn).join(" ")).toLowerCase().includes(q)&&(!listed.checked||r.dataset.listed==="出品あり"));if(!r.hidden)n++;body.append(r);}
    document.getElementById("result-count").textContent=n+" / "+rows.length+" 件";
  }
  search.addEventListener("input",update);sort.addEventListener("change",update);listed.addEventListener("change",update);update();
 }
+
+const nameSelect=document.getElementById("item-lang");
+let nameLang="ja";
+try{if(localStorage.getItem("argyros-item-lang")==="en")nameLang="en";}catch{}
+function applyNames(){
+ document.querySelectorAll("[data-name-ja][data-name-en]").forEach(el=>{
+  el.textContent=nameLang==="en"?el.dataset.nameEn:el.dataset.nameJa;
+  if(el.dataset.nameMissing==="true")el.title=nameLang==="ja"?"日本語名未確認（英語を表示）":"English name";
+ });
+ if(nameSelect)nameSelect.value=nameLang;
+ const h=document.querySelector("h1 [data-name-ja]");if(h)document.title=h.textContent+" | Argyros";
+}
+nameSelect?.addEventListener("change",()=>{nameLang=nameSelect.value==="en"?"en":"ja";try{localStorage.setItem("argyros-item-lang",nameLang);}catch{}applyNames();document.getElementById("search")?.dispatchEvent(new Event("input"));});
+applyNames();

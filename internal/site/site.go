@@ -131,6 +131,7 @@ func (r Row) State()string{
 	return "出品あり"
 }
 type Page struct{
+	Names map[int64]ItemName
 	Kind,Title,Ref string
 	Status *store.Status
 	Snapshot *market.Snapshot
@@ -150,12 +151,13 @@ func read[T any](root,name string)(*T,error){
 	v,e:=store.Read[T](filepath.Join(root,dataDir,name))
 	if errors.Is(e,os.ErrNotExist){return nil,nil};if e!=nil{return nil,e};return &v,nil
 }
-var focusNames=map[int64]string{610610016:"煌めくオード",610511015:"Wrathful Ego",610511013:"Wrathful Mind",610511014:"Wrathful Will"}
+var focusNames=map[int64]string{610610016:"Radiant Odyle",610511015:"Wrathful Ego",610511013:"Wrathful Mind",610511014:"Wrathful Will"}
 var focusKeys=[]int64{610610016,610511015,610511013,610511014}
 func Load(root,ref string)(Page,error){
 	p:=Page{Ref:ref}
 	if ref!=""&&!shaPattern.MatchString(ref){return p,fmt.Errorf("invalid source ref")}
 	var e error
+	if p.Names,e=loadNames(root);e!=nil{return p,e}
 	if p.Status,e=read[store.Status](root,"status.json");e!=nil{return p,e}
 	if p.Snapshot,e=read[market.Snapshot](root,"latest.json");e!=nil{return p,e}
 	if p.Report,e=read[analysis.Report](root,"report.json");e!=nil{return p,e}
@@ -173,7 +175,7 @@ func Load(root,ref string)(Page,error){
 			p.Rows=append(p.Rows,Row{x,x.CapturedAt!=nil&&x.CapturedAt.Equal(s.ObservedAt),focus,label})
 		}
 		sort.Slice(p.Rows,func(i,j int)bool{return p.Rows[i].Item.Key<p.Rows[j].Item.Key})
-		if p.Report!=nil{p.Signals=p.Report.Signals}
+		if p.Report!=nil{p.Signals=append([]analysis.Signal(nil),p.Report.Signals...);analysis.SortSignals(p.Signals)}
 	}else{
 		if p.Status!=nil&&p.Status.LatestObservedAt!=nil{return p,fmt.Errorf("status references absent snapshot")}
 		p.Report=nil;p.History=nil
@@ -224,7 +226,7 @@ func Build(root,out,ref string)error{
 	}
 	items:=map[int64]Row{};for _,r:=range p.Rows{items[r.Item.Key]=r};for _,r:=range p.Focus{items[r.Item.Key]=r}
 	for _,r:=range items{
-		v:=p;v.Kind="item";v.Title=r.Label;v.Item=&r
+		v:=p;v.Kind="item";v.Title=p.Name(r.Item.Key,r.Item.Name).Default();v.Item=&r
 		if p.Reference!=nil{for i:=range p.Reference.Items{if p.Reference.Items[i].ItemID==r.Item.Key{v.ItemReference=&p.Reference.Items[i];break}}}
 		if p.History!=nil{for _,h:=range p.History.Items{if h.Key==r.Item.Key{v.Windows=h.Windows;break}}}
 		if e=render(r.Link(),v);e!=nil{return e}

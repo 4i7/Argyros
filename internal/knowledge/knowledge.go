@@ -152,14 +152,7 @@ func Render(root string)(map[string][]byte,error){
 	if reportOK{
 		brief.WriteString("# Screened signals\n\nThese are observed ask anomalies, not executable opportunities.\n\n| ID | Item | Classification | Ask | Listings |\n| --- | --- | --- | ---: | ---: |\n")
 		sigs:=append([]analysis.Signal(nil),report.Signals...)
-		sort.Slice(sigs,func(i,j int)bool{
-			// Prefer thin-book hazards, then larger absolute changes; stable key tie-break.
-			a,b:=sigs[i],sigs[j];if (a.Classification=="thin_listing_risk")!=(b.Classification=="thin_listing_risk"){return a.Classification=="thin_listing_risk"}
-			var av,bv float64
-			if a.ChangePct!=nil{av=*a.ChangePct;if av<0{av=-av}}
-			if b.ChangePct!=nil{bv=*b.ChangePct;if bv<0{bv=-bv}}
-			if av!=bv{return av>bv};return a.ItemKey<b.ItemKey
-		})
+		analysis.SortSignals(sigs)
 		for i,s:=range sigs{if i>=12{break};fmt.Fprintf(&brief,"| %d | %s | %s | %s | %d |\n",s.ItemKey,cell(s.Name),cell(s.Classification),strconv.FormatFloat(s.Ask,'f',-1,64),s.Listings)}
 		fmt.Fprintf(&brief,"\nShowing up to 12 of %d signals; full detail in canonical report.json.\n\n",len(sigs))
 	}
