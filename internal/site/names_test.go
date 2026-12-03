@@ -14,6 +14,7 @@ func TestNames(t *testing.T){
  if p.Name(99,"").Default()!="Unknown"||!p.Name(99,"").Missing(){t.Fatal("unknown name fabricated")}
  if got:=p.Text("Radiant Odyle / Odyle / OdyleX","ja");got!="煌めくオード / オード / OdyleX"{t.Fatal(got)}
  if got:=p.Text("煌めくオード / オード","en");got!="Radiant Odyle / Odyle"{t.Fatal(got)}
+ if got:=p.Text("https://example.com/Odyle Radiant Odyle","ja");got!="https://example.com/Odyle 煌めくオード"{t.Fatal(got)}
  c.Items[0].Source="https://invalid.example/";if e=store.Write(filepath.Join(root,"data","localization","items.json"),c);e!=nil{t.Fatal(e)}
  if _,e=loadNames(root);e==nil||!strings.Contains(e.Error(),"unverified"){t.Fatal("accepted unverified label")}
 }

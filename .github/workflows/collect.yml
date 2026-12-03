@@ -31,7 +31,10 @@ jobs:
           cache: false
       - name: Check durable request eligibility
         id: due
-        run: echo "due=$(go run ./cmd/argyros-due)" >> "$GITHUB_OUTPUT"
+        run: |
+          due=$(go run ./cmd/argyros-due)
+          [[ "$due" == true || "$due" == false ]]
+          echo "due=$due" >> "$GITHUB_OUTPUT"
       - name: Validate collector
         if: steps.due.outputs.due == 'true'
         run: go test ./...

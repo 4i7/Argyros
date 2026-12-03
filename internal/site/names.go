@@ -29,7 +29,7 @@ func loadNames(root string)(map[int64]ItemName,error){
  m:=map[int64]ItemName{}
  for _,x:=range c.Items{
   if x.ID<=0||strings.TrimSpace(x.EN)==""||m[x.ID].ID!=0{return nil,fmt.Errorf("invalid name identity %d",x.ID)}
-  if x.JA!=""&&(x.Verification!="third_party_client_data"||x.Source!=fmt.Sprintf("https://aion2pedia.com/ja/db/item/%d/",x.ID)){return nil,fmt.Errorf("unverified localization %d",x.ID)}
+  if x.JA!=""&&(x.Verification!="third_party_client_data"||!validNameSource(x)){return nil,fmt.Errorf("unverified localization %d",x.ID)}
   if x.JA==""&&(x.Source!=""||x.Verification!="unverified"){return nil,fmt.Errorf("invalid missing localization %d",x.ID)}
   m[x.ID]=x
  }
@@ -60,12 +60,19 @@ func(p Page) Text(s,lang string)string{
  // Protect ASCII word boundaries, so e.g. Odyle never changes inside
  // an unrelated English identifier. Japanese label matches are exact strings.
  patterns:=make([]string,len(keys));for i,k:=range keys{patterns[i]=regexp.QuoteMeta(k)}
- re:=regexp.MustCompile(strings.Join(patterns,"|"))
+ re:=regexp.MustCompile(`https?://[^\s<>]+|`+strings.Join(patterns,"|"))
  isWord:=func(b byte)bool{return b>='a'&&b<='z'||b>='A'&&b<='Z'||b>='0'&&b<='9'||b=='_'}
  var out strings.Builder;end:=0
  for _,loc:=range re.FindAllStringIndex(s,-1){
   a,b:=loc[0],loc[1];match:=s[a:b];out.WriteString(s[end:a])
-  if lang=="ja"&&((a>0&&isWord(s[a-1]))||(b<len(s)&&isWord(s[b]))){out.WriteString(match)}else{out.WriteString(pairs[match])};end=b
+  if strings.HasPrefix(match,"http://")||strings.HasPrefix(match,"https://")||(lang=="ja"&&((a>0&&isWord(s[a-1]))||(b<len(s)&&isWord(s[b])))){out.WriteString(match)}else{out.WriteString(pairs[match])};end=b
  }
  out.WriteString(s[end:]);return out.String()
+}
+
+func validNameSource(n ItemName)bool{
+ for _,s:=range []string{"https://aion2pedia.com/ja/db/item/%d/","https://dbaion2.ru/ja/items/%d/","https://aion2.gaming.tools/ja/items/%d"}{
+  if n.Source==fmt.Sprintf(s,n.ID){return true}
+ }
+ return false
 }

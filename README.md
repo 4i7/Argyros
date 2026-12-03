@@ -65,3 +65,5 @@ API page envelope and market identity remain fail-closed. Individual malformed r
 ### Reliable wake-up and bilingual item display
 
 See [wake-up contract](ops/README.md). Cron checks eligibility every 15 minutes and the AI can request one wake before analysis; the durable minimum one-hour interval remains unchanged. AI report pushes publish directly without starting another collection. The dashboard separates the AI's observation from the latest API observation and warns when they differ. Item labels are resolved by ID from [the name catalog](data/localization/README.md). Unknown Japanese names remain visibly unverified English. The language control affects names, not the Japanese site interface. No extra market API calls are made for localization.
+
+The initial item-name catalog covers 87 of 87 accepted item IDs. Name sources are linked on item pages; coverage is recalculated against each latest snapshot. No-op wakeups skip collection tests and Pages generation/deployment.
