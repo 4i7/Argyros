@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "source_commit": "3c634c2a55d69f5868be86d2e6f49bec4c7c6e7e",
+  "analyzed_at": "2026-12-03T04:54:29Z",
+  "observed_at": "2026-12-03T00:15:00Z",
+  "outcome": "no_update",
+  "summary": "新規観測なし。マルクタン魔族の補助市場観測は09:15 JSTのままで、4時間以上経過しているため売買判断を保留。",
+  "findings": [
+    {
+      "title": "観測時刻の確認",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の本文で2026-12-03 09:15 JSTのsnapshotと10:14 JSTの価格更新表示を確認。前回と同じ観測であり、価格不変を意味しない。",
+      "item_id": null
+    },
+    {
+      "title": "重点素材の参考価格",
+      "detail": "同URLの2026-12-03 09:15 JST観測ではRadiant Odyle 85万、Wrathful Ego 500万、Wrathful Mind 480万、Wrathful Will 430万ギーナ（丸め表示）。即時購入判断には使用しない。https://kinahledger.com/servers/asia-marchutan-asmodian",
+      "item_id": null
+    },
+    {
+      "title": "収集状況",
+      "detail": "正本のstatusとmanifestを同一refで照合。最終試行08:50 JST、次回取得許可10:50 JST。最新価格・履歴・機械集計は未保存。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "ワールド市場の価格、板、購入可能数量、成約、取引可否は未確認。",
+    "期間別の実観測数は不明。利益・流動性は判定できない。",
+    "SHA-256未検証。補助情報源は共通上流で独立検証ではない。"
+  ]
+}
