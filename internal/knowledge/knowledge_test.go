@@ -36,7 +36,7 @@ func TestProjectionEvidence(t *testing.T){
 	var m Manifest;if e=json.Unmarshal(f["manifest.json"],&m);e!=nil{t.Fatal(e)}
 	if !m.ReferenceAfter.Equal(at.Add(time.Hour))||!m.ExpiredAfter.Equal(at.Add(3*time.Hour))||m.Inputs[1].SHA256==nil{t.Fatalf("%+v",m)}
 	if !strings.Contains(string(f["item-610610016.md"]),"146666.25")||!strings.Contains(string(f["overview.md"]),"fetch_failed"){t.Fatal("evidence lost")}
-	if !strings.Contains(string(f["catalog.md"]),`x \| &lt;tag&gt; \[link\] | unknown`){t.Fatalf("unexpected catalog %s",f["catalog.md"])}
+	if !strings.Contains(string(f["catalog.md"]),`x \| &lt;tag&gt; \[link\] | unknown | unknown | unknown | unknown | 2026-12-02T11:10:50Z | listed; not current`){t.Fatalf("unexpected catalog %s",f["catalog.md"])}
 	again,e:=Render(root);if e!=nil{t.Fatal(e)}
 	for k,v:=range f{if !bytes.Equal(v,again[k]){t.Fatalf("nondeterministic %s",k)}}
 	r.ObservedAt=at.Add(-time.Hour)

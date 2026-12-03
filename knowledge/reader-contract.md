@@ -12,7 +12,7 @@ sources:
 # Reading order
 
 1. Resolve the current main commit SHA. Read [live overview](live/overview.md) and [manifest](live/manifest.json) at that exact SHA.
-2. Confirm the manifest's input presence and SHA-256 digests against the same-ref files whenever using them for a decision. The status and snapshot must not be mixed across refs. A consumer unable to verify hashes should read the relevant JSON directly and compare timestamps; do not claim a cryptographic verification.
+2. Use the brief and manifest for screening. For a decision, confirm the relevant manifest input presence and SHA-256 digests against the same-ref files; check the status and latest snapshot at minimum, plus report or history inputs if relied on. The status and snapshot must not be mixed across refs. A consumer unable to verify hashes should read the relevant JSON directly and compare timestamps; do not claim a cryptographic verification.
 3. Read [focus items](live/index.md), the catalog, or numerical evidence only as needed. All generated views are disposable projections, not independent observations.
 4. Compare the observation and per-item capture times to the current clock. The one-hour reference threshold and three-hour immediate-action cutoff are measured from observation, never generation or retrieval. A changed status or commit is not a changed price.
 5. A missing snapshot, absent row, null price, missing statistics, unlisted row, stale row, and zero are distinct. Do not convert one to another.

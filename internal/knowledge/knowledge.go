@@ -59,6 +59,7 @@ func ts(t time.Time)string{return t.UTC().Format(time.RFC3339Nano)}
 func timestamp(t *time.Time)string{if t==nil||t.IsZero(){return "unknown"};return ts(*t)}
 func num[T ~int64|~float64](p *T)string{
 	if p==nil{return "unknown"}
+	switch v:=any(*p).(type){case int64:return strconv.FormatInt(v,10);case float64:return strconv.FormatFloat(v,'f',-1,64)}
 	return strconv.FormatFloat(float64(*p),'f',-1,64)
 }
 func quoted(s string)string{b,_:=json.Marshal(s);return string(b)}
@@ -101,11 +102,14 @@ func row(x market.Item,at time.Time)string{
 	if x.Listed==nil{state="unknown"}else if *x.Listed{state="listed"}
 	if x.CapturedAt==nil||!x.CapturedAt.Equal(at){state+="; not current"}
 	// Do not present a stale or unlisted price as a current ask.
-	ask:="unknown"
-	if x.Listed!=nil&&*x.Listed&&x.CapturedAt!=nil&&x.CapturedAt.Equal(at){ask=num(x.Price)}
-	return fmt.Sprintf("| %d | %s | %s | %s | %s | %s | %s |\n",x.Key,cell(x.Name),ask,num(x.Listings),num(x.ChangePct),num(x.ChangeBasisSeconds),state)
+	ask,listings,change,basis:="unknown","unknown","unknown","unknown"
+	if x.CapturedAt!=nil&&x.CapturedAt.Equal(at){
+		listings=num(x.Listings)
+		if x.Listed!=nil&&*x.Listed{ask=num(x.Price);change=num(x.ChangePct);basis=num(x.ChangeBasisSeconds)}
+	}
+	return fmt.Sprintf("| %d | %s | %s | %s | %s | %s | %s | %s |\n",x.Key,cell(x.Name),ask,listings,change,basis,timestamp(x.CapturedAt),state)
 }
-func tableHeader()string{return "| Item ID | Name | Current ask (Kinah) | Listings | Source change % | Basis seconds | Row state |\n| --- | --- | ---: | ---: | ---: | ---: | --- |\n"}
+func tableHeader()string{return "| Item ID | Name | Current ask (Kinah) | Listings | Source change % | Basis seconds | Captured UTC | Row state |\n| --- | --- | ---: | ---: | ---: | ---: | --- | --- |\n"}
 
 func Render(root string)(map[string][]byte,error){
 	status,si,e:=read[store.Status](root,"status.json");if e!=nil{return nil,e}
@@ -126,7 +130,7 @@ func Render(root string)(map[string][]byte,error){
 	histOK:=snap!=nil&&hist!=nil&&hist.Schema==1&&hist.Source==snap.Source&&hist.ServerID==snap.ServerID&&hist.ObservedAt.Equal(snap.ObservedAt)
 	out:=map[string][]byte{}
 	var brief strings.Builder
-	brief.WriteString(header("Market Observation","Current market brief","Compact observation and collection state; not a trading recommendation.",m,[]string{"status.json","latest.json"}))
+	brief.WriteString(header("Market Observation","Current market brief","Compact observation and collection state; not a trading recommendation.",m,[]string{"status.json","latest.json","report.json","history-summary.json"}))
 	brief.WriteString("# Decision context\n\nMarket: Asia / Asmodian / Marchutan (12505), local materials, Kinah. [Read the contract](../reader-contract.md).\n\n")
 	if status==nil{brief.WriteString("Collection attempt: unknown.\n\n")}else{
 		fmt.Fprintf(&brief,"| Collector outcome | Attempt UTC | Next allowed UTC | HTTP status |\n| --- | --- | --- | --- |\n| %s | %s | %s | %d |\n\n",cell(status.Outcome),ts(status.AttemptedAt),ts(status.NextAllowedAt),status.HTTPStatus)
@@ -140,7 +144,7 @@ func Render(root string)(map[string][]byte,error){
 		r:=analysis.Build(*snap,snap.FetchedAt)
 		fmt.Fprintf(&brief,"Observed UTC: %s. Fetched UTC: %s. Reference-only from %s; no immediate purchase advice from %s. Evaluate against the reader's current clock.\n\nRows: %d; listed: %d; listed at this observation: %d; rows with timestamped sales aggregate: %d. Listing count is not inventory units.\n\n",ts(snap.ObservedAt),ts(snap.FetchedAt),ts(*m.ReferenceAfter),ts(*m.ExpiredAfter),r.Total,r.Listed,r.CurrentRows,r.SalesStatsRows)
 		brief.WriteString("# Focus prices\n\n"+tableHeader())
-		for _,f:=range priorities{if x,ok:=items[f.key];ok{brief.WriteString(row(x,snap.ObservedAt))}else{fmt.Fprintf(&brief,"| %d | %s | unknown | unknown | unknown | unknown | absent row |\n",f.key,cell(f.name))}}
+		for _,f:=range priorities{if x,ok:=items[f.key];ok{brief.WriteString(row(x,snap.ObservedAt))}else{fmt.Fprintf(&brief,"| %d | %s | unknown | unknown | unknown | unknown | unknown | absent row |\n",f.key,cell(f.name))}}
 		brief.WriteString("\n")
 	}
 	fmt.Fprintf(&brief,"Derived report aligned: %t. Historical summary aligned: %t.\n\n",reportOK,histOK)
