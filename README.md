@@ -36,3 +36,12 @@ No observation files are seeded with invented or previously transcribed prices. 
 Minimum asks are not sales. Listing count is not units available or units sold. A thin book (fewer than five listings) is flagged rather than treated as a reliable market price. An 8% one-hour move with adequate listing count is a watch signal, not a buy recommendation. One-hour comparisons require an actual 45–75 minute basis. An observation older than one hour is reference-only and older than three hours is expired for immediate purchase advice. The illustrative target for 10% ROI assumes 10% server sale tax and 2% registration fee, with capital including registration fee. Real fees, rounding and fill probability must be validated before use. No trade is executed.
 
 See [architecture and rollout](docs/architecture.md) for the remaining acceptance gates.
+
+## Knowledge layer (OKF v0.3)
+
+Start at [index.md](index.md), then [knowledge/live/overview.md](knowledge/live/overview.md) and the [reader contract](knowledge/reader-contract.md). The repository root is the OKF bundle root so the numerical JSON remains an in-bundle asset, with no duplicated source archive. The [OKF specification](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md) is the format reference. Curated knowledge lives in knowledge/ and generated projections in knowledge/live/. The generator uses only canonical local files, deterministic ordering and SHA-256 source digests, and never contacts the market. It publishes a useful no-observation state if data has not yet been accepted. A failed collection still updates the operational brief, without making old prices fresh. If generation fails, only the canonical collection state is persisted; consumers must check the manifest against the same commit and fall back to JSON if mismatched.
+
+    go run ./cmd/argyros-knowledge
+    go run ./cmd/argyros-knowledge -check
+
+The generated brief is for progressive disclosure, not a second authority. All timestamps are UTC; use JST when presenting results. No independently verified or attested claim is made just because a projection is generated. Do not edit generated pages. Git records changes; knowledge/log.md records semantic changes to curated knowledge rather than each poll.

@@ -31,11 +31,21 @@ jobs:
         id: collect
         run: go run ./cmd/argyros
         continue-on-error: true
+      - name: Generate and verify OKF projection
+        id: knowledge
+        if: always() && steps.collect.outcome != 'skipped' && steps.collect.outcome != ''
+        run: |
+          go run ./cmd/argyros-knowledge
+          go run ./cmd/argyros-knowledge -check
+        continue-on-error: true
       - name: Persist observations and attempt status
         if: always() && steps.collect.outcome != 'skipped' && steps.collect.outcome != ''
         run: |
           if [ -d data/asia-marchutan-asmodian ]; then
             git add -- data/asia-marchutan-asmodian
+            if [ "${{ steps.knowledge.outcome }}" = success ]; then
+              git add -- knowledge/live
+            fi
             if ! git diff --cached --quiet; then
               git config user.name 'github-actions[bot]'
               git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -44,5 +54,5 @@ jobs:
             fi
           fi
       - name: Expose collector failure
-        if: steps.collect.outcome == 'failure'
+        if: steps.collect.outcome == 'failure' || steps.knowledge.outcome == 'failure'
         run: exit 1
