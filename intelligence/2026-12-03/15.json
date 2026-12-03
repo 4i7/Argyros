@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "source_commit": "f944b3762a8bc12e17de9f7e6c8b0e3e45e18afb",
+  "analyzed_at": "2026-12-03T15:06:26.841Z",
+  "observed_at": "2026-12-03T13:10:48.11Z",
+  "outcome": "market_analysis",
+  "summary": "即時売買は保留。重点素材は小幅反発または横ばいで、最新観測は約2時間前。収集履歴は2件に増加したが、数量・成約・ワールド価格が不足。",
+  "findings": [
+    {
+      "title": "収集状況",
+      "detail": "12月3日22:26 JSTにHTTP 200、連続失敗0、次回許可23:26 JST。最新観測22:10:48 JST、88行中87行受理、70行出品あり。次回許可後の試行は参照SHAでは未確認。",
+      "item_id": null
+    },
+    {
+      "item_id": 610610016,
+      "title": "Radiant Odyle",
+      "detail": "Marchutan魔族ローカル、12月3日21:10→22:10 JSTの最低出品価格と出品件数: 780000→780000、83→74件、0%。件数は数量ではない。"
+    },
+    {
+      "item_id": 610511015,
+      "title": "Wrathful Ego",
+      "detail": "Marchutan魔族ローカル、12月3日21:10→22:10 JSTの最低出品価格と出品件数: 4456890→4580000、72→73件、+2.76%。件数は数量ではない。"
+    },
+    {
+      "item_id": 610511013,
+      "title": "Wrathful Mind",
+      "detail": "Marchutan魔族ローカル、12月3日21:10→22:10 JSTの最低出品価格と出品件数: 4350000→4420000、38→48件、+1.61%。件数は数量ではない。"
+    },
+    {
+      "item_id": 610511014,
+      "title": "Wrathful Will",
+      "detail": "Marchutan魔族ローカル、12月3日21:10→22:10 JSTの最低出品価格と出品件数: 3444444→3444442、68→74件、ほぼ横ばい。件数は数量ではない。"
+    },
+    {
+      "title": "補助価格",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の本文観測2026-12-03T12:00:00Z、更新2026-12-03T12:34:00Z。重点素材の最低出品価格を別記。API正本より古く共通上流のため独立検証ではない。",
+      "item_id": null
+    },
+    {
+      "title": "その他の変動",
+      "detail": "Pure Sapphire Gemstoneは160000、10件、約1時間で-17.53%。Artisan's Refining Stoneは144999、8件、+16.00%。板・成約不足のため異常値監視に限定。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "同一refの正本JSONと生成ビューを照合したがSHA-256未検証。",
+    "履歴2件、約1時間のみ。6時間以上の期間統計は十分なカバレッジなし。",
+    "販売統計0行、板・購入可能数量・ワールド価格・流動性不明。",
+    "税・登録料変更、レシピと取引可否未検証。",
+    "補助観測は4日00時時点で3時間超経過。即時購入根拠にしない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-03T12:00:00Z",
+    "updated_at": "2026-12-03T12:34:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "780.0K",
+        "change_24h": "+1%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.60M",
+        "change_24h": "-1%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.43M",
+        "change_24h": "-10%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.49M",
+        "change_24h": "+25%"
+      }
+    ]
+  }
+}
