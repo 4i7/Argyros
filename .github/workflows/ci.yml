@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths-ignore:
       - 'data/**'
+      - 'knowledge/live/**'
 permissions:
   contents: read
 jobs:
@@ -22,3 +23,8 @@ jobs:
       - run: go test -race ./...
       - run: go vet ./...
       - run: go build ./...
+      - name: Verify reproducible projection
+        run: |
+          out=$(mktemp -d)
+          go run ./cmd/argyros-knowledge -out "$out"
+          go run ./cmd/argyros-knowledge -out "$out" -check
