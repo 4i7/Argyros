@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "source_commit": "2b5851031b6c11edb9a8dfaa6f59fe5d61bcb67c",
+  "analyzed_at": "2026-12-03T01:02:30Z",
+  "observed_at": "2026-12-03T00:15:00Z",
+  "outcome": "market_analysis",
+  "summary": "マルクタン魔族の補助観測でWrathful Willが約430万ギーナまで低下。購入候補として再確認する価値があるが、板・成約未確認のため即時購入や転売は保留。",
+  "findings": [
+    {
+      "title": "Wrathful Willの価格低下",
+      "detail": "Kinah Ledgerの12月3日09:15 JSTスナップショット（更新09:52 JST）で約430万、サイト表示の24時間変動は+56%。数量・個別成約は不明。https://kinahledger.com/servers/asia-marchutan-asmodian",
+      "item_id": 610511014
+    },
+    {
+      "title": "重点素材の参考価格",
+      "detail": "同09:15 JST観測でRadiant Odyle約85万、Wrathful Ego約500万、Wrathful Mind約480万。https://kinahledger.com/servers/asia-marchutan-asmodian",
+      "item_id": null
+    },
+    {
+      "title": "収集状態",
+      "detail": "正本の最終試行は12月3日08:50 JST、HTTP200だが旧デコード障害。有効な永続観測なし。次回取得許可10:50 JST。補助観測は同じ上流を利用しており独立検証ではない。",
+      "item_id": null
+    },
+    {
+      "title": "市場間転売の判定",
+      "detail": "https://a2-tracker.com/world-market は価格表が読み込み中で観測時刻・対象市場の実価格を確認できない。税20%と仮定登録料2%なら430万仕入れの損益分岐は約551.3万、ROI10%には約608万の売価が必要。実売根拠なし。",
+      "item_id": 610511014
+    }
+  ],
+  "limitations": [
+    "補助観測の価格は丸め表示。板、数量、販売統計、取引可否、実際の手数料は未確認。",
+    "正本のSHA-256は未検証。同一コミットのstatusとmanifestを照合。",
+    "期間別サンプル数が不明なため中央値や変動性の評価は保留。"
+  ]
+}
