@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "source_commit": "fb2ab06a7536891cd4b2a4a50020699b42fbeaed",
+  "analyzed_at": "2026-12-03T06:43:29Z",
+  "observed_at": "2026-12-03T00:15:00Z",
+  "outcome": "no_update",
+  "summary": "新規市場観測なし。補助価格は6時間以上経過しており、購入・転売判断は保留。",
+  "findings": [
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian 本文確認。Asia Marchutan Asmodian、2026-12-03 09:15 JST観測、10:14 JST更新表示。前回と同じ観測であり価格不変を意味しない。",
+      "item_id": null
+    },
+    {
+      "title": "収集状態",
+      "detail": "正本statusと生成ビューを同一refで照合。14:05:54 JSTの失敗後、次回取得許可20:05:54 JST。正常な観測は未保存。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "API価格・履歴・販売統計なし。",
+    "ワールド価格、板、数量、成約、手数料変更未確認。収益判定不可。",
+    "SHA-256未検証。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-03T00:15:00Z",
+    "updated_at": "2026-12-03T01:14:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "850.0K",
+        "change_24h": "+15%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "5.00M",
+        "change_24h": "+6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.80M",
+        "change_24h": "+2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "4.30M",
+        "change_24h": "+56%"
+      }
+    ]
+  }
+}
