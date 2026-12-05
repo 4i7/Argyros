@@ -10,7 +10,7 @@ x-argyros-expired-after: "2026-12-05T14:10:50.283Z"
 x-argyros-server-id: 12505
 sources:
   - resource: "/data/asia-marchutan-asmodian/status.json"
-    x-argyros-sha256: "4db2cb4c7009938059eba0df2e44bb02ddeaac10bf275a29e3a2d2f4fd540132"
+    x-argyros-sha256: "7bd2c93da79b5b754e45b3cfe9836bafe7c26d155b38e8a5c1eafb15f7a7d62d"
   - resource: "/data/asia-marchutan-asmodian/latest.json"
     x-argyros-sha256: "5d1b602431bfc1ee03b0d161027661507ad602c25e3be93b6edd9db6fa703ad7"
   - resource: "/data/asia-marchutan-asmodian/report.json"
@@ -26,7 +26,7 @@ Market: Asia / Asmodian / Marchutan (12505), local materials, Kinah. [Read the c
 
 | Collector outcome | Attempt UTC | Next allowed UTC | HTTP status |
 | --- | --- | --- | --- |
-| new\_snapshot | 2026-12-05T11:17:28.873859056Z | 2026-12-05T12:17:28.873859056Z | 200 |
+| fetch\_failed | 2026-12-05T17:29:50.632158316Z | 2026-12-05T19:29:50.632158316Z | 503 |
 
 An unsuccessful collection does not imply unchanged prices. Exact error is in the canonical status file.
 
