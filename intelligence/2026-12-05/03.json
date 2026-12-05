@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_commit": "b1d70721a877454f9ee131538eca7a5018aaf390",
+  "analyzed_at": "2026-12-05T03:52:58.207Z",
+  "observed_at": "2026-12-05T02:10:52.182Z",
+  "outcome": "market_analysis",
+  "summary": "新規永続観測を確認。怒りの自我は出品件数が45から23へ減少し、煌めくオードは上昇。観測は約102分前で、購入・裁定判断は保留。",
+  "findings": [
+    {
+      "title": "収集状態",
+      "detail": "12月5日11:10:52 JST観測、11:39:14保存。HTTP 200、連続失敗0。12:52 JSTに適格なwakeを追加したが新しい取得完了は未確認。88行中87採用、73出品あり、販売統計0。",
+      "item_id": null
+    },
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "4,900,000ギーナ、23件。前回4,840,000・45件から価格+1.24%、件数-48.9%。8観測最高値、中央値4,624,999.5。供給縮小の可能性、成約は不明。",
+      "item_id": 610511015
+    },
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "930,000ギーナ、28件。前回880,000・35件から+5.68%。24h窓4観測の初値794,999から+16.98%、8観測中央値787,499.5。割安とは判断しない。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "3,988,888ギーナ、75件。前回比-0.028%、8観測最安値、中央値4,230,555.5。前回から実質横ばいの出品価格で新たな購入好機は未確認。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "3,800,000ギーナ、39件。前回比-2.31%、8観測中央値3,488,844を上回る。",
+      "item_id": 610511014
+    },
+    {
+      "title": "市場全体",
+      "detail": "30シグナル中5件は価格変動監視、25件は薄い出品。Soft Balaur Meat 5,500、Radiant Asvata Log 790,000、Radiant Orichalcum Ore 900,000は下落監視。数量と売却先がなく収益確定不可。",
+      "item_id": null
+    },
+    {
+      "title": "補助価格",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の12月4日22:00 JST観測、23:09 JST更新。正本より古く、現在価格や独立検証には使用しない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "対象はAsia Asmodian Marchutanのローカル素材。世界市場、購入可能数量、板、成約、製作原価は未確認。",
+    "1h窓1観測、6h窓2観測、24h窓4観測（約17時間）、3d〜28d窓8観測（約38時間）。",
+    "同一refの正本JSONとOKFの時刻を照合。SHA-256未検証。日本語名は第三者クライアントデータカタログ。",
+    "税10%/20%はモデル値、登録料2%は未確認仮定。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-04T13:00:00Z",
+    "updated_at": "2026-12-04T14:09:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "850.0K",
+        "change_24h": "+9%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.50M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.00M",
+        "change_24h": "-10%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.17M",
+        "change_24h": "-8%"
+      }
+    ]
+  }
+}
