@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "source_commit": "07e1f2924d0b3918707cf87ef3e2a26dfb5c7651",
+  "analyzed_at": "2026-12-05T07:52:28.128Z",
+  "observed_at": "2026-12-05T05:10:52.439Z",
+  "outcome": "no_update",
+  "summary": "新規観測は未確認。マルクタン素材市場の14:10 JST観測を参考扱いとし、収集起動要求後の結果は未確認。売買判断は保留。",
+  "findings": [
+    {
+      "title": "煌めくオード",
+      "detail": "920000ギーナ、21出品。24時間枠6標本の中央値920000、最小794999。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我",
+      "detail": "4980000、16出品。24時間枠6標本で4500000から10.67%上昇、56件から16件。成約とは断定不可。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "4299999、51出品。6時間枠4標本で7.77%上昇。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志",
+      "detail": "3555555、67出品。6時間枠4標本で8.60%下落、41件から67件。",
+      "item_id": 610511014
+    },
+    {
+      "title": "素材スクリーニング",
+      "detail": "オリハルコンインゴット4000、10出品、Odyle 6100、35出品、Soft Balaur Meat 4800、24出品。価格下落シグナルだが板・成約なし。",
+      "item_id": null
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の2026-12-05 03:45 UTC観測、03:52 UTC更新。正本より古く、独立した上流とは見なさない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "正本観測から約2時間42分経過。新規収集要求は取得成功ではない。",
+    "88行中87行採用、70行出品あり、1行名称欠損で除外。販売統計0行。",
+    "ワールド価格、板、数量、取引可否、製作原価未確認。登録料2%は仮定。",
+    "履歴10標本、実期間約41時間。1時間枠1標本、長期枠は期間不足。",
+    "同一refの生JSON時刻照合済み、SHA-256未検証。日本語名は第三者クライアントデータ。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-05T03:45:00Z",
+    "updated_at": "2026-12-05T03:52:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "920.0K",
+        "change_24h": "+15%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.98M",
+        "change_24h": "+6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.20M",
+        "change_24h": "-3%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.78M",
+        "change_24h": "+8%"
+      }
+    ]
+  }
+}
