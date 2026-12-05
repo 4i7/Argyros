@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "source_commit": "761da34e9bceca1ed2a630bd5643b82b08ed4b62",
+  "analyzed_at": "2026-12-05T22:21:37Z",
+  "observed_at": "2026-12-05T20:44:25.701Z",
+  "outcome": "no_update",
+  "summary": "新規観測は未確認。約97分前の観測を参考扱いとし、収集起動要求を追加したが完了は未確認。売買判断は保留。",
+  "findings": [
+    {
+      "title": "収集状態",
+      "detail": "12月6日05:48 JSTにHTTP 200、88行中87行採用、69行出品あり。07:21 JSTに収集起動要求を保存したがstatusは更新されていない。",
+      "item_id": null
+    },
+    {
+      "item_id": 610610016,
+      "title": "煌めくオード",
+      "detail": "12月6日05:44 JSTのMarchutan魔族サーバー最安値890000、出品32件。前回と同じ観測であり現在価格ではない。"
+    },
+    {
+      "item_id": 610511015,
+      "title": "怒りの自我",
+      "detail": "12月6日05:44 JSTのMarchutan魔族サーバー最安値4699900、出品24件。前回と同じ観測であり現在価格ではない。"
+    },
+    {
+      "item_id": 610511013,
+      "title": "怒りの思念",
+      "detail": "12月6日05:44 JSTのMarchutan魔族サーバー最安値4444443、出品15件。前回と同じ観測であり現在価格ではない。"
+    },
+    {
+      "item_id": 610511014,
+      "title": "怒りの意志",
+      "detail": "12月6日05:44 JSTのMarchutan魔族サーバー最安値3599999、出品56件。前回と同じ観測であり現在価格ではない。"
+    }
+  ],
+  "limitations": [
+    "1時間以上経過した参考観測。1h・6h窓は各1点で変動率不明。24h窓は7点、長期窓は13点で約56.6時間のみ。",
+    "板、購入可能数量、成約統計、ワールド価格、完全なレシピが未確認。",
+    "同一refのJSON時刻を照合したがSHA-256未検証。税・手数料の変更未確認。",
+    "補助ページは12月5日14:05 UTC観測、14:11 UTC更新で正本より古い。共通上流。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-05T14:05:00Z",
+    "updated_at": "2026-12-05T14:11:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "920.0K",
+        "change_24h": "+6%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.70M",
+        "change_24h": "-1%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.00M",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.43M",
+        "change_24h": "-10%"
+      }
+    ]
+  }
+}
