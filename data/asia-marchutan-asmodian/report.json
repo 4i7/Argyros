@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-05T05:10:52.439Z",
-  "generated_at": "2026-12-05T05:22:54.229196237Z",
+  "observed_at": "2026-12-05T07:10:52.51Z",
+  "generated_at": "2026-12-05T07:52:41.155686344Z",
   "freshness": "fresh",
   "total": 87,
   "coverage": {
@@ -19,53 +19,64 @@
     "derived_listed_rows": 0,
     "unknown_listed_rows": 0
   },
-  "listed": 70,
-  "current_rows": 70,
+  "listed": 72,
+  "current_rows": 72,
   "sales_stats_rows": 0,
   "signals": [
     {
       "item_key": 610512002,
       "name": "Soft Balaur Meat",
-      "ask": 4800,
-      "listings": 24,
-      "change_pct": -12.727272727272727,
+      "ask": 5500,
+      "listings": 21,
+      "change_pct": 17.02127659574468,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
-      "classification": "ask_drop_watch",
-      "target_sell_roi10_assuming_2pct_registration": 6014
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "ask_rise_watch",
+      "target_sell_roi10_assuming_2pct_registration": 6891
     },
     {
-      "item_key": 610610013,
-      "name": "Odyle",
-      "ask": 6100,
-      "listings": 35,
-      "change_pct": -12.857142857142858,
+      "item_key": 610531001,
+      "name": "Fresh Raw Meat",
+      "ask": 488,
+      "listings": 4,
+      "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
-      "classification": "ask_drop_watch",
-      "target_sell_roi10_assuming_2pct_registration": 7643
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 612
     },
     {
       "item_key": 610620013,
       "name": "Orichalcum Ore",
-      "ask": 2200,
-      "listings": 2,
-      "change_pct": -4.30622009569378,
+      "ask": 1500,
+      "listings": 1,
+      "change_pct": -40,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 2757
+      "target_sell_roi10_assuming_2pct_registration": 1880
     },
     {
       "item_key": 610620014,
       "name": "Fine Orichalcum Ore",
-      "ask": 4998,
-      "listings": 8,
-      "change_pct": 24.95,
+      "ask": 5499,
+      "listings": 5,
+      "change_pct": 10.024009603841536,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "ask_rise_watch",
-      "target_sell_roi10_assuming_2pct_registration": 6262
+      "target_sell_roi10_assuming_2pct_registration": 6890
+    },
+    {
+      "item_key": 610620016,
+      "name": "Radiant Orichalcum Ore",
+      "ask": 999999,
+      "listings": 3,
+      "change_pct": 5.263052631578947,
+      "change_basis_seconds": 3600,
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 1252847
     },
     {
       "item_key": 610650011,
@@ -74,31 +85,42 @@
       "listings": 1,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
     {
       "item_key": 610650012,
       "name": "Asvata Log",
-      "ask": 4000,
-      "listings": 9,
-      "change_pct": -13.043478260869565,
+      "ask": 6800,
+      "listings": 1,
+      "change_pct": 1.5076877145842662,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
-      "classification": "ask_drop_watch",
-      "target_sell_roi10_assuming_2pct_registration": 5012
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 8520
     },
     {
       "item_key": 610650013,
       "name": "Fine Yggdrasil Log",
       "ask": 977,
-      "listings": 1,
+      "listings": 2,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 1225
+    },
+    {
+      "item_key": 610650014,
+      "name": "Fine Asvata Log",
+      "ask": 10900,
+      "listings": 4,
+      "change_pct": 0,
+      "change_basis_seconds": 3600,
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 13657
     },
     {
       "item_key": 610650015,
@@ -107,53 +129,86 @@
       "listings": 2,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 627
     },
     {
-      "item_key": 610660025,
-      "name": "Sapphire Gemstone",
-      "ask": 4500,
-      "listings": 10,
-      "change_pct": -11.764705882352942,
+      "item_key": 610650016,
+      "name": "Pure Asvata Log",
+      "ask": 160000,
+      "listings": 1,
+      "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 200456
+    },
+    {
+      "item_key": 610660026,
+      "name": "Diamond Gemstone",
+      "ask": 5000,
+      "listings": 14,
+      "change_pct": -9.090909090909092,
+      "change_basis_seconds": 3600,
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "ask_drop_watch",
-      "target_sell_roi10_assuming_2pct_registration": 5638
+      "target_sell_roi10_assuming_2pct_registration": 6265
+    },
+    {
+      "item_key": 610660028,
+      "name": "Fine Sapphire Gemstone",
+      "ask": 9996,
+      "listings": 3,
+      "change_pct": 670.1078582434515,
+      "change_basis_seconds": 3600,
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 12524
+    },
+    {
+      "item_key": 610660032,
+      "name": "Pure Diamond Gemstone",
+      "ask": 170000,
+      "listings": 21,
+      "change_pct": -14.57286432160804,
+      "change_basis_seconds": 3600,
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "ask_drop_watch",
+      "target_sell_roi10_assuming_2pct_registration": 212985
     },
     {
       "item_key": 610660034,
       "name": "Radiant Sapphire Gemstone",
-      "ask": 1200000,
-      "listings": 3,
-      "change_pct": -20,
+      "ask": 955555,
+      "listings": 8,
+      "change_pct": -14.00004140000414,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 1503417
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "ask_drop_watch",
+      "target_sell_roi10_assuming_2pct_registration": 1197165
     },
     {
       "item_key": 610660035,
       "name": "Radiant Diamond Gemstone",
-      "ask": 978999,
-      "listings": 1,
-      "change_pct": 0,
+      "ask": 970000,
+      "listings": 2,
+      "change_pct": 4.301187420631635,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 1226537
+      "target_sell_roi10_assuming_2pct_registration": 1215262
     },
     {
       "item_key": 610670044,
       "name": "Calendula",
-      "ask": 6500,
+      "ask": 6980,
       "listings": 1,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "change_pct": 7.384615384615385,
+      "change_basis_seconds": 3600,
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 8144
+      "target_sell_roi10_assuming_2pct_registration": 8745
     },
     {
       "item_key": 610670045,
@@ -162,7 +217,7 @@
       "listings": 1,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 251
     },
@@ -171,9 +226,9 @@
       "name": "Fresh Azpha",
       "ask": 11000,
       "listings": 2,
-      "change_pct": -21.428571428571427,
+      "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 13782
     },
@@ -184,7 +239,7 @@
       "listings": 1,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 17415
     },
@@ -195,7 +250,7 @@
       "listings": 2,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 6263
     },
@@ -206,97 +261,53 @@
       "listings": 4,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 4385
     },
     {
-      "item_key": 610680050,
-      "name": "Ohkra",
-      "ask": 4899,
-      "listings": 3,
-      "change_pct": 0,
-      "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 6138
-    },
-    {
       "item_key": 610680054,
       "name": "Pujery",
-      "ask": 3800,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-05T05:10:52.439Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 4761
-    },
-    {
-      "item_key": 610710001,
-      "name": "Orichalcum Ingot",
-      "ask": 4000,
-      "listings": 10,
-      "change_pct": -16.666666666666668,
+      "ask": 5000,
+      "listings": 2,
+      "change_pct": 31.57894736842105,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
-      "classification": "ask_drop_watch",
-      "target_sell_roi10_assuming_2pct_registration": 5012
-    },
-    {
-      "item_key": 610710011,
-      "name": "Tanned Durable Balaur Leather",
-      "ask": 30000,
-      "listings": 1,
-      "change_pct": 0,
-      "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 37586
+      "target_sell_roi10_assuming_2pct_registration": 6265
     },
     {
       "item_key": 610730020,
       "name": "Diamond Decoration",
-      "ask": 10000,
+      "ask": 9900,
       "listings": 2,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 12529
+      "target_sell_roi10_assuming_2pct_registration": 12404
     },
     {
       "item_key": 610730022,
       "name": "Enhanced Thick Balaur Scale",
       "ask": 39000,
-      "listings": 3,
+      "listings": 2,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 48862
     },
     {
       "item_key": 610730023,
       "name": "Enhanced Hard Balaur Scale",
-      "ask": 53996,
-      "listings": 3,
-      "change_pct": 0,
-      "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 67649
-    },
-    {
-      "item_key": 610730024,
-      "name": "Enhanced Durable Balaur Scale",
-      "ask": 53999,
+      "ask": 53997,
       "listings": 2,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 67653
+      "target_sell_roi10_assuming_2pct_registration": 67650
     },
     {
       "item_key": 610740001,
@@ -305,7 +316,7 @@
       "listings": 2,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 626
     },
@@ -316,20 +327,31 @@
       "listings": 1,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 1567
     },
     {
+      "item_key": 610740012,
+      "name": "Asvata Paper",
+      "ask": 3500,
+      "listings": 4,
+      "change_pct": -18.6046511627907,
+      "change_basis_seconds": 3600,
+      "observed_at": "2026-12-05T07:10:52.51Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 4385
+    },
+    {
       "item_key": 610740015,
       "name": "Magic Crystal",
-      "ask": 455,
-      "listings": 2,
+      "ask": 1000,
+      "listings": 1,
       "change_pct": 0,
       "change_basis_seconds": 3600,
-      "observed_at": "2026-12-05T05:10:52.439Z",
+      "observed_at": "2026-12-05T07:10:52.51Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 571
+      "target_sell_roi10_assuming_2pct_registration": 1253
     }
   ],
   "limitations": [
