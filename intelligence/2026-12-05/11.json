@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "source_commit": "c50897d3945230e178cbda210c4f39baef3f0a13",
+  "analyzed_at": "2026-12-05T11:41:34Z",
+  "observed_at": "2026-12-05T11:10:50.283Z",
+  "outcome": "market_analysis",
+  "summary": "怒りの意志は直近24時間窓の観測で14.32%下落し、保存済み12観測の最安値を更新。板・成約がないため実行可能な収益機会は未確定。",
+  "findings": [
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "Marchutan 3,333,000ギーナ、64件。24時間窓7観測で3,890,000から14.32%下落、49件から64件。中央値3,777,776。税10%のみで中央値売却時の利益は66,998ギーナ（約2.0%）、登録料2%仮定では赤字。",
+      "item_id": 610511014
+    },
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "4,649,999ギーナ、35件。6時間窓3観測で6.63%下落、16件から35件。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "4,099,995ギーナ、66件。6時間窓3観測で4.65%下落。",
+      "item_id": 610511013
+    },
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "930,000ギーナ、22件。24時間窓7観測の中央値930,000。",
+      "item_id": 610610016
+    },
+    {
+      "title": "素材市場の異常値",
+      "detail": "87行中67行が出品あり。24件のシグナルを確認。Orichalcum Ore 6,000、Soft Balaur Meat 6,980は上昇監視、Fine Odyle 10,000、Pure Odyle 145,000は下落監視。売買成立を示さない。",
+      "item_id": null
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の2026-12-05T03:45:00Z観測は正本より古く、同一上流のため独立価格検証ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "数量・板・成約統計・ワールド価格・完全な製作原価は未確認。出品件数は数量ではない。",
+    "88行中1行は名称欠損で除外。",
+    "履歴12観測は約47時間のみで長期窓を満たさない。",
+    "同一refのJSONと時刻を照合、SHA-256未検証。",
+    "収集成功は11:17 UTC、次回許可12:17 UTC。同時間wakeは既存のため再要求なし。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-05T03:45:00Z",
+    "updated_at": "2026-12-05T03:52:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "920.0K",
+        "change_24h": "+15%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.98M",
+        "change_24h": "+6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.20M",
+        "change_24h": "-3%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.78M",
+        "change_24h": "+8%"
+      }
+    ]
+  }
+}
