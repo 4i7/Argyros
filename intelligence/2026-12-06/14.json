@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "source_commit": "80944444ff01f1e7d54efbfb3a78dfeaa2669e21",
+  "analyzed_at": "2026-12-06T14:25:22.496Z",
+  "observed_at": "2026-12-06T12:44:23.867Z",
+  "outcome": "market_analysis",
+  "summary": "マルクタン素材市場では煌めくオードと怒りの自我の出品件数減少が目立つ。観測は参考扱いで、実行可能な裁定利益は未確認。",
+  "findings": [
+    {
+      "title": "煌めくオード (Radiant Odyle)",
+      "detail": "920000ギーナ、8件。24h窓7標本で890000→920000、32→8件。中央値899999。供給減少の可能性があるが成約は不明。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我 (Wrathful Ego)",
+      "detail": "4955555、10件。24h窓7標本で4699900→4955555、24→10件。中央値4760000。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念 (Wrathful Mind)",
+      "detail": "4199998、52件。24h窓7標本で4444443→4199998、15→52件。中央値4444443。下落・供給増加を監視。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志 (Wrathful Will)",
+      "detail": "3540000、39件。24h窓7標本の中央値3580000、範囲3480000〜3599999。",
+      "item_id": 610511014
+    },
+    {
+      "title": "素材全体",
+      "detail": "87行中68行出品あり、22件のスクリーニング信号。Fine Asvata Log、Diamond Gemstone、Artisan's Ultimate Refining Stone等に下落信号。売買成立は未確認。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "収集HTTP200、試行13:44:57 UTC、観測12:44:23 UTC。次回許可14:44:57 UTCのため開始時点ではwake不要。",
+    "88行中1行は名称欠損で除外。販売統計0行、板・数量・ワールド価格・レシピ未確認。",
+    "1h窓1標本、6h窓2標本、24h窓7標本、長期窓19標本で実期間約3日。",
+    "同一refのJSON時刻を照合。SHA-256未検証。",
+    "税10%/20%はモデル値、登録料2%は未確認仮定。確定利益なし。",
+    "補助ページは正本より古く、怒りの自我の価格は本文未確認。確認できた3品のみ参考記録。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-06T01:50:00Z",
+    "updated_at": "2026-12-06T02:38:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "+3%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.75M",
+        "change_24h": "+19%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.60M",
+        "change_24h": "-8%"
+      }
+    ]
+  }
+}
