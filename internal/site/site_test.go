@@ -63,3 +63,20 @@ func TestBilingualSite(t *testing.T) {
   if !strings.Contains(string(b),"煌めくオード")||!strings.Contains(string(b),"Radiant Odyle"){t.Fatalf("missing bilingual name in %s",name)}
  }
 }
+
+func TestArchivedSupplementalUnicodeMinus(t *testing.T) {
+	at := time.Date(2026, 12, 5, 17, 0, 0, 0, time.UTC)
+	r := Reference{Schema: 1, Source: referenceSource, ServerID: 12505, ObservedAt: at, UpdatedAt: at,
+		Items: []ReferenceItem{{ItemID: 610511013, DisplayedAsk: "4.20M", Change24h: "\u22123%"}}}
+	report := AIReport{Schema: 1, SourceCommit: strings.Repeat("a", 40), AnalyzedAt: at, Outcome: "no_update", Summary: "archived observation", Reference: &r}
+	root := t.TempDir()
+	path := filepath.Join(root, "intelligence", "2026-12-05", "17.json")
+	if err := store.Write(path, report); err != nil { t.Fatal(err) }
+	if rows, err := Reports(root); err != nil || len(rows) != 1 || rows[0].Reference == nil || len(rows[0].Reference.Items) != 1 || rows[0].Reference.Items[0].Change24h != "\u22123%" {
+		t.Fatalf("archived sign must remain unchanged: %+v, %v", rows, err)
+	}
+	for _, rejected := range []string{"+\u22123%", "\u20133%", "\u22123", "\u2212 3%"} {
+		r.Items[0].Change24h = rejected
+		if validateReference(r) == nil { t.Fatalf("accepted malformed change %q", rejected) }
+	}
+}
