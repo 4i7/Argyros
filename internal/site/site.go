@@ -52,7 +52,7 @@ type Reference struct {
 }
 const referenceSource = "https://kinahledger.com/servers/asia-marchutan-asmodian"
 var askPattern=regexp.MustCompile("^[0-9][0-9,]*(\\.[0-9]+)?[KM]?$")
-var changePattern=regexp.MustCompile("^[+-]?[0-9]+(\\.[0-9]+)?%$")
+var changePattern=regexp.MustCompile(`^[+\-\x{2212}]?[0-9]+(\.[0-9]+)?%$`)
 
 func validateReference(r Reference)error{
 	if r.Schema!=1||r.Source!=referenceSource||r.ServerID!=12505||r.ObservedAt.IsZero()||r.UpdatedAt.Before(r.ObservedAt)||len(r.Items)==0||len(r.Items)>len(focusKeys){return fmt.Errorf("invalid supplemental observation")}
