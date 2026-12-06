@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "source_commit": "be29dad6361eac0b01503aa24f6943d4f4fc3f30",
+  "analyzed_at": "2026-12-06T15:25:52Z",
+  "observed_at": "2026-12-06T12:44:23.867Z",
+  "outcome": "no_update",
+  "summary": "新規正本観測は未確認。収集起動要求を保存したが完了未確認のため、約162分前の観測を参考扱いとし、新規売買判断を保留する。",
+  "findings": [
+    {
+      "title": "重点素材の前回観測",
+      "detail": "12月6日21:44 JST、煌めくオード920000（8件）、怒りの自我4955555（10件）、怒りの思念4199998（52件）、怒りの意志3540000（39件）。前回分析と同一観測。",
+      "item_id": null
+    },
+    {
+      "title": "補助価格",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の12月6日23:02 JST表示では重点4素材の丸め価格が正本と整合する。共通上流の可能性があり独立した価格検証ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "87行中68行が出品あり、元88行中1行は名称欠損で除外。",
+    "販売統計、購入可能数量、ワールド市場価格が未確認。",
+    "同一refのJSON観測時刻を照合したがSHA-256未検証。",
+    "履歴19観測、約3日間のみ。7〜28日全期間を網羅しない。",
+    "収集起動要求後の新規観測は未確認。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-06T14:02:00Z",
+    "updated_at": "2026-12-06T14:02:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "920.0K",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.96M",
+        "change_24h": "+5%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.20M",
+        "change_24h": "+5%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.54M",
+        "change_24h": "+3%"
+      }
+    ]
+  }
+}
