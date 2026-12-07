@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "source_commit": "2807d20e14e6ccac557d4a967731407926609013",
+  "analyzed_at": "2026-12-07T18:10:15.912Z",
+  "observed_at": "2026-12-07T12:44:24.742Z",
+  "outcome": "coverage_issue",
+  "summary": "収集再要求を保存したが新観測は未確認。約5時間26分前の市場では煌めくオードと怒りの意志が下落傾向。即時売買判断は保留。",
+  "findings": [
+    {
+      "title": "煌めくオード",
+      "detail": "880,000ギーナ、100出品。24時間窓7観測で999,996から12.0%下落、出品26から100。中央値919,997。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "4,200,000、30出品。24時間窓7観測の中央値4,480,000、初値比5.19%下落。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志",
+      "detail": "3,150,000、71出品。3日窓21観測で19.02%下落、中央値3,500,000。中央値で売れても税10%のみで利益ゼロ、登録費込みでは赤字。",
+      "item_id": 610511014
+    },
+    {
+      "title": "怒りの自我",
+      "detail": "4,999,999、8出品。約4日間26観測で初値比12.19%上昇、出品72から8。成約は不明。",
+      "item_id": 610511015
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の2026-12-07T12:23:00Z本文では重点4素材の価格を確認。正本より古く、共通上流のため独立検証ではない。",
+      "item_id": null
+    },
+    {
+      "title": "その他素材",
+      "detail": "Orichalcum Ingot 3,000、Fine Thick Balaur Horn 20,000、Fine Orichalcum Ore 3,700など計22件の価格異常シグナル。実行可能な利益ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "正本は12月7日21:44 JST観測。収集要求後の完了は未確認。",
+    "88行中87行採用、69行出品あり、販売統計0行。板・数量・ワールド価格・完全なレシピ未確認。",
+    "7/14/28日窓は同じ26観測で実期間約4日。",
+    "同一refの生JSONと時刻を照合。SHA-256未検証。",
+    "登録費2%は仮定。税率変更は未検証。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-07T12:23:00Z",
+    "updated_at": "2026-12-07T12:23:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "889.9K",
+        "change_24h": "-7%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "5.00M",
+        "change_24h": "+4%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.50M",
+        "change_24h": "+7%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.15M",
+        "change_24h": "-5%"
+      }
+    ]
+  }
+}
