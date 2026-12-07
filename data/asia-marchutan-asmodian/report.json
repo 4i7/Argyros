@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-07T02:44:23.824Z",
-  "generated_at": "2026-12-07T02:53:25.659071956Z",
+  "observed_at": "2026-12-07T07:44:26.933Z",
+  "generated_at": "2026-12-07T08:38:59.64385541Z",
   "freshness": "fresh",
   "total": 87,
   "coverage": {
@@ -19,32 +19,10 @@
     "derived_listed_rows": 0,
     "unknown_listed_rows": 0
   },
-  "listed": 70,
-  "current_rows": 70,
+  "listed": 71,
+  "current_rows": 71,
   "sales_stats_rows": 0,
   "signals": [
-    {
-      "item_key": 602460001,
-      "name": "Sealed Black Fragment Wings",
-      "ask": 298000,
-      "listings": 2,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 373349
-    },
-    {
-      "item_key": 610530014,
-      "name": "Spiritstone",
-      "ask": 599,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 751
-    },
     {
       "item_key": 610650017,
       "name": "Radiant Yggdrasil Log",
@@ -52,20 +30,20 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 445457
     },
     {
-      "item_key": 610670048,
-      "name": "Fresh Calendula",
-      "ask": 15999,
-      "listings": 3,
+      "item_key": 610660033,
+      "name": "Pure Ruby Gemstone",
+      "ask": 230000,
+      "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 20045
+      "target_sell_roi10_assuming_2pct_registration": 288155
     },
     {
       "item_key": 610680043,
@@ -74,9 +52,20 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 6263
+    },
+    {
+      "item_key": 610680050,
+      "name": "Ohkra",
+      "ask": 6000,
+      "listings": 1,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-07T07:44:26.933Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 7518
     },
     {
       "item_key": 610680051,
@@ -85,7 +74,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 4874
     },
@@ -96,9 +85,20 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 122780
+    },
+    {
+      "item_key": 610710010,
+      "name": "Tanned Hard Balaur Leather",
+      "ask": 56000,
+      "listings": 4,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-07T07:44:26.933Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 70160
     },
     {
       "item_key": 610710011,
@@ -107,51 +107,29 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 37583
     },
     {
-      "item_key": 610720011,
-      "name": "Strong Leather",
-      "ask": 19500,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 24431
-    },
-    {
-      "item_key": 610730022,
-      "name": "Enhanced Thick Balaur Scale",
-      "ask": 44000,
-      "listings": 3,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 55126
-    },
-    {
       "item_key": 610730023,
       "name": "Enhanced Hard Balaur Scale",
-      "ask": 48900,
-      "listings": 2,
+      "ask": 48999,
+      "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 61265
+      "target_sell_roi10_assuming_2pct_registration": 61389
     },
     {
       "item_key": 610730024,
       "name": "Enhanced Durable Balaur Scale",
       "ask": 51998,
-      "listings": 4,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 65146
     },
@@ -162,7 +140,7 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 627
     },
@@ -173,9 +151,20 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-07T02:44:23.824Z",
+      "observed_at": "2026-12-07T07:44:26.933Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 5388
+    },
+    {
+      "item_key": 610740015,
+      "name": "Magic Crystal",
+      "ask": 450,
+      "listings": 1,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-07T07:44:26.933Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 564
     }
   ],
   "limitations": [
