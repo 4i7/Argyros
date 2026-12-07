@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "source_commit": "9945384f8cd6d9650d826aab6d8458e7f1f8b517",
+  "analyzed_at": "2026-12-07T07:53:03Z",
+  "observed_at": "2026-12-07T02:44:23.824Z",
+  "outcome": "coverage_issue",
+  "summary": "最新永続観測は11:44 JSTで5時間以上経過。即時売買判断を保留。",
+  "findings": [
+    {
+      "title": "重点素材",
+      "detail": "煌めくオード919997（69件）、怒りの自我4800000（5件）、怒りの思念4555555（11件）、怒りの意志3399999（60件）。サーバー最安出品価格。",
+      "item_id": null
+    },
+    {
+      "title": "履歴",
+      "detail": "24時間窓7観測。自我は最安4800000、思念は最高4555555。意志は中央値3480000を下回る。オードは中央値920000付近。成約は不明。",
+      "item_id": null
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の2026-12-06T14:27:00Z観測は正本より古い。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "87行受理、88行中1行除外。販売統計0行。ワールド価格・板・数量・完全なレシピ未確認。",
+    "SHA-256未検証。同一refの生JSONと時刻を照合。",
+    "収集起動要求は分析保存時点で未実施。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-06T14:27:00Z",
+    "updated_at": "2026-12-06T14:27:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "920.0K",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.96M",
+        "change_24h": "+5%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.20M",
+        "change_24h": "+5%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.54M",
+        "change_24h": "+3%"
+      }
+    ]
+  }
+}
