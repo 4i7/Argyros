@@ -4,19 +4,19 @@ title: "Current market brief"
 description: "Compact observation and collection state; not a trading recommendation."
 status: stable
 generated: { by: "process:argyros-projection" }
-stale_after: "2026-12-07T13:44:24.742Z"
-x-argyros-observed-at: "2026-12-07T12:44:24.742Z"
-x-argyros-expired-after: "2026-12-07T15:44:24.742Z"
+stale_after: "2026-12-07T18:44:23.17Z"
+x-argyros-observed-at: "2026-12-07T17:44:23.17Z"
+x-argyros-expired-after: "2026-12-07T20:44:23.17Z"
 x-argyros-server-id: 12505
 sources:
   - resource: "/data/asia-marchutan-asmodian/status.json"
-    x-argyros-sha256: "8c8d2556110dd6182bc3aa912af0ecca6063a8ba0617b580ea64223b865f10b0"
+    x-argyros-sha256: "2595cdf59763ceef2c73935c667b0d6ab8022226a855c2b3234ffa2f2400756e"
   - resource: "/data/asia-marchutan-asmodian/latest.json"
-    x-argyros-sha256: "20e130afc130da15ba7774da01b8b6c4d02542172a2140e43dc75800a16aa37d"
+    x-argyros-sha256: "cb7c83029942a837435cb8be4a8004d961485b41209b05c414a795fde8ee11a7"
   - resource: "/data/asia-marchutan-asmodian/report.json"
-    x-argyros-sha256: "cfa5b6f2d06f5ceb1ee6b95ee11943ffde0ad654f5e233f8722d004bf69e1385"
+    x-argyros-sha256: "73669fd52ccbd2446cf3c8981de35b19dde0d61bc3e8a4376d63946e99330c60"
   - resource: "/data/asia-marchutan-asmodian/history-summary.json"
-    x-argyros-sha256: "9384143f508870a3dafe9d70005e38444181d81501bd7cd506b746a28d0a2444"
+    x-argyros-sha256: "442c4cd4638e171234ac05d91bf3e489373a688937719795d566692d509f583e"
   - resource: "/knowledge/source.md"
 ---
 
@@ -26,13 +26,13 @@ Market: Asia / Asmodian / Marchutan (12505), local materials, Kinah. [Read the c
 
 | Collector outcome | Attempt UTC | Next allowed UTC | HTTP status |
 | --- | --- | --- | --- |
-| new\_snapshot | 2026-12-07T13:27:16.432877327Z | 2026-12-07T14:27:16.432877327Z | 200 |
+| new\_snapshot | 2026-12-07T18:10:32.831396683Z | 2026-12-07T19:10:32.831396683Z | 200 |
 
 An unsuccessful collection does not imply unchanged prices. Exact error is in the canonical status file.
 
-Observed UTC: 2026-12-07T12:44:24.742Z. Fetched UTC: 2026-12-07T13:27:17.658151766Z. Reference-only from 2026-12-07T13:44:24.742Z; no immediate purchase advice from 2026-12-07T15:44:24.742Z. Evaluate against the reader's current clock.
+Observed UTC: 2026-12-07T17:44:23.17Z. Fetched UTC: 2026-12-07T18:10:34.490308741Z. Reference-only from 2026-12-07T18:44:23.17Z; no immediate purchase advice from 2026-12-07T20:44:23.17Z. Evaluate against the reader's current clock.
 
-Rows: 87; listed: 69; listed at this observation: 69; rows with timestamped sales aggregate: 0. Listing count is not inventory units.
+Rows: 87; listed: 70; listed at this observation: 70; rows with timestamped sales aggregate: 0. Listing count is not inventory units.
 
 Source rows: 88; accepted: 87; rejected: 1; listing presence derived from captured counts: 0; unknown listing state: 0. Rejected and unknown rows are not evidence of no listings; inspect latest.json coverage.
 
@@ -40,10 +40,10 @@ Source rows: 88; accepted: 87; rejected: 1; listing presence derived from captur
 
 | Item ID | Name | Current ask (Kinah) | Listings | Source change % | Basis seconds | Captured UTC | Row state |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
-| 610610016 | Radiant Odyle | 880000 | 100 | -1.1121511815412346 | 3599 | 2026-12-07T12:44:24.742Z | listed |
-| 610511015 | Wrathful Ego | 4999999 | 8 | -0.00002 | 3599 | 2026-12-07T12:44:24.742Z | listed |
-| 610511013 | Wrathful Mind | 4200000 | 30 | -4.502046384720328 | 3599 | 2026-12-07T12:44:24.742Z | listed |
-| 610511014 | Wrathful Will | 3150000 | 71 | 0 | 3599 | 2026-12-07T12:44:24.742Z | listed |
+| 610610016 | Radiant Odyle | 888886 | 41 | -0.9043498424745652 | 3599 | 2026-12-07T17:44:23.17Z | listed |
+| 610511015 | Wrathful Ego | 4999990 | 14 | 0 | 3599 | 2026-12-07T17:44:23.17Z | listed |
+| 610511013 | Wrathful Mind | 4394980 | 7 | -2.3120693487441653 | 3599 | 2026-12-07T17:44:23.17Z | listed |
+| 610511014 | Wrathful Will | 3349999 | 41 | 3.715139318885449 | 3599 | 2026-12-07T17:44:23.17Z | listed |
 
 Derived report aligned: true. Historical summary aligned: true.
 
@@ -53,20 +53,20 @@ These are observed ask anomalies, not executable opportunities.
 
 | ID | Item | Classification | Ask | Listings |
 | --- | --- | --- | ---: | ---: |
-| 610710001 | Orichalcum Ingot | ask\_drop\_watch | 3000 | 14 |
-| 610710006 | Fine Thick Balaur Horn | ask\_drop\_watch | 20000 | 7 |
-| 610512002 | Soft Balaur Meat | ask\_rise\_watch | 9000 | 5 |
-| 610620014 | Fine Orichalcum Ore | ask\_drop\_watch | 3700 | 20 |
-| 602460002 | Sealed Blue Wave Wings | ask\_drop\_watch | 250000 | 33 |
-| 610660027 | Ruby Gemstone | ask\_rise\_watch | 2900 | 6 |
-| 610530008 | Artisan's Refining Stone | ask\_drop\_watch | 228888 | 13 |
-| 610660032 | Pure Diamond Gemstone | ask\_drop\_watch | 150000 | 17 |
-| 610680053 | Conide | ask\_rise\_watch | 4543 | 9 |
-| 516530001 | Amplify Stone (Unique) | ask\_rise\_watch | 159999 | 54 |
-| 610530005 | Expert's Refining Stone | ask\_drop\_watch | 40000 | 12 |
-| 610620015 | Pure Orichalcum Ore | ask\_drop\_watch | 150000 | 14 |
+| 610730011 | Asvata Wood | ask\_rise\_watch | 30000 | 5 |
+| 610660029 | Fine Diamond Gemstone | ask\_rise\_watch | 9488 | 15 |
+| 610710006 | Fine Thick Balaur Horn | ask\_drop\_watch | 9500 | 12 |
+| 610660032 | Pure Diamond Gemstone | ask\_drop\_watch | 120000 | 27 |
+| 610530005 | Expert's Refining Stone | ask\_rise\_watch | 35000 | 15 |
+| 610620016 | Radiant Orichalcum Ore | ask\_drop\_watch | 850000 | 16 |
+| 610620015 | Pure Orichalcum Ore | ask\_drop\_watch | 200000 | 24 |
+| 610730022 | Enhanced Thick Balaur Scale | ask\_drop\_watch | 40000 | 7 |
+| 610680050 | Ohkra | thin\_listing\_risk | 5999 | 3 |
+| 602460001 | Sealed Black Fragment Wings | thin\_listing\_risk | 350000 | 1 |
+| 610530014 | Spiritstone | thin\_listing\_risk | 888 | 1 |
+| 610650017 | Radiant Yggdrasil Log | thin\_listing\_risk | 355555 | 1 |
 
-Showing up to 12 of 22 signals; full detail in canonical report.json.
+Showing up to 12 of 19 signals; full detail in canonical report.json.
 
 # Limits and navigation
 
