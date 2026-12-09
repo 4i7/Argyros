@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-09T11:44:26.731Z",
-  "generated_at": "2026-12-09T12:03:15.473725468Z",
+  "observed_at": "2026-12-09T14:44:26.03Z",
+  "generated_at": "2026-12-09T15:02:31.235881878Z",
   "freshness": "fresh",
   "total": 87,
   "coverage": {
@@ -19,119 +19,86 @@
     "derived_listed_rows": 0,
     "unknown_listed_rows": 0
   },
-  "listed": 69,
-  "current_rows": 69,
+  "listed": 66,
+  "current_rows": 66,
   "sales_stats_rows": 0,
   "signals": [
     {
       "item_key": 600590001,
       "name": "Balaur's Essence",
-      "ask": 19999,
+      "ask": 19998,
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 25056
-    },
-    {
-      "item_key": 602460001,
-      "name": "Sealed Black Fragment Wings",
-      "ask": 350000,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 438497
+      "target_sell_roi10_assuming_2pct_registration": 25055
     },
     {
       "item_key": 602460004,
       "name": "Sealed Forest Spirit Wings",
-      "ask": 345000,
+      "ask": 349890,
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 432233
+      "target_sell_roi10_assuming_2pct_registration": 438359
     },
     {
-      "item_key": 602460005,
-      "name": "Sealed Kromede Wings",
-      "ask": 349799,
+      "item_key": 610530011,
+      "name": "Raw Leather",
+      "ask": 7200,
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 438245
+      "target_sell_roi10_assuming_2pct_registration": 9021
     },
     {
-      "item_key": 602460006,
-      "name": "Sealed Dark Veil Wings",
-      "ask": 400000,
+      "item_key": 610531002,
+      "name": "Fresh Fruit",
+      "ask": 679,
+      "listings": 4,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-09T14:44:26.03Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 851
+    },
+    {
+      "item_key": 610680050,
+      "name": "Ohkra",
+      "ask": 4100,
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 501139
-    },
-    {
-      "item_key": 610530014,
-      "name": "Spiritstone",
-      "ask": 650,
-      "listings": 1,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 815
-    },
-    {
-      "item_key": 610680051,
-      "name": "Raydam",
-      "ask": 3889,
-      "listings": 1,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 4873
+      "target_sell_roi10_assuming_2pct_registration": 5137
     },
     {
       "item_key": 610680054,
       "name": "Pujery",
-      "ask": 5448,
-      "listings": 4,
+      "ask": 6500,
+      "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 6826
+      "target_sell_roi10_assuming_2pct_registration": 8144
     },
     {
       "item_key": 610710006,
       "name": "Fine Thick Balaur Horn",
       "ask": 33332,
-      "listings": 2,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 41760
-    },
-    {
-      "item_key": 610710008,
-      "name": "Fine Durable Balaur Horn",
-      "ask": 75000,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 93964
     },
     {
       "item_key": 610710009,
@@ -140,7 +107,7 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 46356
     },
@@ -151,9 +118,20 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 61389
+    },
+    {
+      "item_key": 610730011,
+      "name": "Asvata Wood",
+      "ask": 15000,
+      "listings": 4,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-09T14:44:26.03Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 18793
     },
     {
       "item_key": 610730016,
@@ -162,7 +140,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 6124
     },
@@ -170,45 +148,23 @@
       "item_key": 610730021,
       "name": "Ruby Decoration",
       "ask": 5800,
-      "listings": 3,
+      "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 7267
-    },
-    {
-      "item_key": 610730022,
-      "name": "Enhanced Thick Balaur Scale",
-      "ask": 43999,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 55125
     },
     {
       "item_key": 610730023,
       "name": "Enhanced Hard Balaur Scale",
       "ask": 46999,
-      "listings": 1,
+      "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 58883
-    },
-    {
-      "item_key": 610740001,
-      "name": "Spiritstone Powder",
-      "ask": 300,
-      "listings": 3,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 376
     },
     {
       "item_key": 610740008,
@@ -217,7 +173,7 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 5012
     },
@@ -225,23 +181,23 @@
       "item_key": 610740009,
       "name": "Diamond Powder",
       "ask": 3500,
-      "listings": 3,
+      "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 4385
     },
     {
       "item_key": 610740012,
       "name": "Asvata Paper",
-      "ask": 2988,
-      "listings": 4,
+      "ask": 4000,
+      "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-09T11:44:26.731Z",
+      "observed_at": "2026-12-09T14:44:26.03Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 3744
+      "target_sell_roi10_assuming_2pct_registration": 5012
     }
   ],
   "limitations": [
