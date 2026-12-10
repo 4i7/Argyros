@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "source_commit": "cc914f5952cbebc25eedb6bed09d99cddbe68aff",
+  "analyzed_at": "2026-12-10T13:02:21.643Z",
+  "observed_at": "2026-12-10T10:44:23.873Z",
+  "outcome": "no_update",
+  "summary": "新規観測は確認できず、追加収集を要求済み。19:44 JSTの既存観測は参考値に限定し、新規売買機会は確定しない。",
+  "findings": [
+    {
+      "title": "重点素材の既存観測",
+      "detail": "Marchutan魔族サーバー、12月10日19:44 JST。煌めくオード869998（21件）、怒りの自我4800000（60件）、怒りの思念4490000（75件）、怒りの意志3799999（48件）。前回と同じ観測時刻であり、市場不変を意味しない。",
+      "item_id": null
+    },
+    {
+      "title": "履歴と費用",
+      "detail": "43観測、12月3日12:10 UTC以降。7日中央値はオード888888、自我4955554、思念4444443、意志3499998。いずれも現在の既存最安値から中央値への反発ではサーバー税10%控除後に利益が出ない。",
+      "item_id": null
+    },
+    {
+      "title": "収集要求",
+      "detail": "22:01 JSTに起動要求を保存し読み戻し確認。直後のstatusは前回の成功時刻のままで、新規取得完了は未確認。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測から約2時間18分経過。",
+    "88行中87行受理、67行出品あり、1行名称欠損で除外。",
+    "取引板、数量、成約統計、ワールド市場価格、完全な製作原価は未取得。",
+    "同一refのJSONと観測時刻を照合したがSHA-256未検証。",
+    "14日・28日窓も実質約7日分のみ。",
+    "補助価格は12月10日07:59 JST観測で新規ではない。登録料・税率の変更は未検証。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-09T22:59:00Z",
+    "updated_at": "2026-12-09T22:59:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "850.0K",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "5.15M",
+        "change_24h": "+3%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.60M",
+        "change_24h": "+2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "4.00M",
+        "change_24h": "+22%"
+      }
+    ]
+  }
+}
