@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_commit": "ac11b548808b8d9952d23bc26bebe8bb3bea5928",
+  "analyzed_at": "2026-12-10T18:02:21.590Z",
+  "observed_at": "2026-12-10T15:44:25.795Z",
+  "outcome": "no_update",
+  "summary": "新規観測は未確認。収集起動要求を追加したが、分析時点では前回観測のみ確認できた。",
+  "findings": [
+    {
+      "title": "重点素材の参考価格",
+      "detail": "12月11日00:44 JSTのサーバー最安値は煌めくオード840000、怒りの自我4799995、怒りの思念4469969、怒りの意志3944444。前回分析と同一観測であり、市場不変を意味しない。",
+      "item_id": null
+    },
+    {
+      "title": "収集起動要求",
+      "detail": "18:02 UTCに起動要求を保存・読み戻し確認。収集完了は未確認。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測から約2時間18分経過。参考価格のみ。",
+    "87品目受理、1行除外、68品目出品あり。販売統計、板、ワールド価格は未確認。",
+    "同一refのJSONと時刻を照合。SHA-256未検証。",
+    "補助ページは同一本文の観測・更新時刻を確認したが正本より古く、独立した上流ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-10T14:06:00Z",
+    "updated_at": "2026-12-10T14:06:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "870.0K",
+        "change_24h": "+2%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.78M",
+        "change_24h": "-7%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.44M",
+        "change_24h": "-9%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.59M",
+        "change_24h": "+1%"
+      }
+    ]
+  }
+}
