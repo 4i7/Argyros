@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-10T10:44:23.873Z",
-  "generated_at": "2026-12-10T11:02:37.022333347Z",
+  "observed_at": "2026-12-10T12:44:23.21Z",
+  "generated_at": "2026-12-10T13:02:35.961286505Z",
   "freshness": "fresh",
   "total": 87,
   "coverage": {
@@ -24,15 +24,15 @@
   "sales_stats_rows": 0,
   "signals": [
     {
-      "item_key": 602460001,
-      "name": "Sealed Black Fragment Wings",
-      "ask": 450000,
+      "item_key": 610530011,
+      "name": "Raw Leather",
+      "ask": 6999,
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 563782
+      "target_sell_roi10_assuming_2pct_registration": 8769
     },
     {
       "item_key": 610531001,
@@ -41,31 +41,20 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 612
     },
     {
-      "item_key": 610660033,
-      "name": "Pure Ruby Gemstone",
-      "ask": 167000,
-      "listings": 4,
+      "item_key": 610660032,
+      "name": "Pure Diamond Gemstone",
+      "ask": 149996,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 209226
-    },
-    {
-      "item_key": 610660036,
-      "name": "Radiant Ruby Gemstone",
-      "ask": 944999,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 1183940
+      "target_sell_roi10_assuming_2pct_registration": 187923
     },
     {
       "item_key": 610670045,
@@ -74,20 +63,9 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 251
-    },
-    {
-      "item_key": 610680049,
-      "name": "Morfa",
-      "ask": 6000,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 7518
     },
     {
       "item_key": 610710006,
@@ -96,7 +74,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 3257404
     },
@@ -104,10 +82,10 @@
       "item_key": 610710009,
       "name": "Tanned Thick Balaur Leather",
       "ask": 37000,
-      "listings": 2,
+      "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 46356
     },
@@ -118,20 +96,20 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 6014
     },
     {
       "item_key": 610730020,
       "name": "Diamond Decoration",
-      "ask": 9500,
-      "listings": 1,
+      "ask": 8000,
+      "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 11903
+      "target_sell_roi10_assuming_2pct_registration": 10023
     },
     {
       "item_key": 610730021,
@@ -140,31 +118,31 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 6891
     },
     {
-      "item_key": 610730023,
-      "name": "Enhanced Hard Balaur Scale",
-      "ask": 52000,
+      "item_key": 610730024,
+      "name": "Enhanced Durable Balaur Scale",
+      "ask": 49997,
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 65149
+      "target_sell_roi10_assuming_2pct_registration": 62639
     },
     {
-      "item_key": 610730024,
-      "name": "Enhanced Durable Balaur Scale",
-      "ask": 49995,
-      "listings": 2,
+      "item_key": 610740001,
+      "name": "Spiritstone Powder",
+      "ask": 250,
+      "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 62637
+      "target_sell_roi10_assuming_2pct_registration": 314
     },
     {
       "item_key": 610740008,
@@ -173,7 +151,7 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 5012
     },
@@ -184,20 +162,20 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 4385
     },
     {
       "item_key": 610740012,
       "name": "Asvata Paper",
-      "ask": 2950,
-      "listings": 2,
+      "ask": 4200,
+      "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-10T10:44:23.873Z",
+      "observed_at": "2026-12-10T12:44:23.21Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 3696
+      "target_sell_roi10_assuming_2pct_registration": 5262
     }
   ],
   "limitations": [

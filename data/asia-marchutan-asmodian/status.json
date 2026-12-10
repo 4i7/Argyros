@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
-  "attempted_at": "2026-12-10T11:02:35.903678372Z",
-  "completed_at": "2026-12-10T11:02:37.020721512Z",
-  "next_allowed_at": "2026-12-10T12:02:35.903678372Z",
+  "attempted_at": "2026-12-10T13:02:34.898202018Z",
+  "completed_at": "2026-12-10T13:02:35.959573859Z",
+  "next_allowed_at": "2026-12-10T14:02:34.898202018Z",
   "outcome": "new_snapshot",
   "http_status": 200,
   "consecutive_failures": 0,
-  "latest_observed_at": "2026-12-10T10:44:23.873Z"
+  "latest_observed_at": "2026-12-10T12:44:23.21Z"
 }
