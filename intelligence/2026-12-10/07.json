@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_commit": "d1b685f3f7ac4c5a5dc2f0106cfe8b61ba16211f",
+  "analyzed_at": "2026-12-10T07:01:30Z",
+  "observed_at": "2026-12-10T04:44:24.951Z",
+  "outcome": "no_update",
+  "summary": "新規観測は未確認。収集起動要求を保存したが、確認時点では既報の観測が最新。市場不変を意味しない。",
+  "findings": [
+    {
+      "title": "重点素材の既存観測",
+      "detail": "Marchutan魔族、12月10日13:44 JST。Radiant Odyle 849900（29件）、Wrathful Ego 4999989（43件）、Wrathful Mind 4600000（39件）、Wrathful Will 3878000（25件）。7日中央値は順に889948.5、4966666、4442219.5、3494421.5（各40観測）。即時取引の根拠にはしない。",
+      "item_id": null
+    },
+    {
+      "title": "収集起動要求",
+      "detail": "07 UTCスロットのwakeをCASで保存・照合済み。後続の限定確認では新しい収集結果は未確認。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測は約2時間17分前。",
+    "87品目受理、65品目出品あり、1行拒否。販売統計・取引板・ワールド価格なし。",
+    "同一refのJSON時刻を照合したがSHA-256未検証。",
+    "補助ページの観測は正本より古く、独立した新規観測ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-09T22:59:00Z",
+    "updated_at": "2026-12-09T22:59:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "850.0K",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "5.15M",
+        "change_24h": "+3%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.60M",
+        "change_24h": "+2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "4.00M",
+        "change_24h": "+22%"
+      }
+    ]
+  }
+}
