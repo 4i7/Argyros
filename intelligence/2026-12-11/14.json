@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "source_commit": "ea4e70416928cae224b84f6de819758dfcf44c1c",
+  "analyzed_at": "2026-12-11T14:02:11.436Z",
+  "observed_at": "2026-12-11T10:44:23.869Z",
+  "outcome": "coverage_issue",
+  "summary": "新規売買判断は保留。Marchutan魔族の最終観測は19:44 JSTで3時間超経過。23:01 JSTに収集起動を要求したが、新観測は未確認。",
+  "findings": [
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "4,666,666ギーナ、83出品。約5時間の3観測で8.50%下落、57件から83件へ増加。7日窓45観測の中央値4,977,777への反発でも税10%のみで約4%の損失。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "4,299,998ギーナ、53出品。24時間窓8観測で4.23%下落、3日窓21観測の最低値。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "3,650,000ギーナ、60出品。7日窓中央値3,555,555を上回る。",
+      "item_id": 610511014
+    },
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "855,555ギーナ、33出品。7日窓45観測の中央値888,888を3.75%下回る。",
+      "item_id": 610610016
+    },
+    {
+      "title": "市場カバレッジ",
+      "detail": "88行中87行受理、61行出品あり。11件の抽出シグナルはすべて薄い出品のリスク。販売統計0行。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測3時間超のため即時購入判断なし。収集起動要求は成功したが完了未確認。",
+    "板・数量・成約・ワールド市場・製作レシピ未確認。登録費2%は仮定であり最新公式料率未検証。",
+    "同一refのJSON時刻照合済み、SHA-256未検証。14日・28日窓は実質約8日、50観測。",
+    "補助ページは2026-12-10 19:36 UTC観測で正本より古い。共通上流のため独立検証ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-10T19:36:00Z",
+    "updated_at": "2026-12-10T19:36:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "850.0K",
+        "change_24h": "+2%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.79M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.45M",
+        "change_24h": "-11%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.70M",
+        "change_24h": "-3%"
+      }
+    ]
+  }
+}
