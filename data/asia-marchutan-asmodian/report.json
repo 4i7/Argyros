@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-11T23:44:25.552Z",
-  "generated_at": "2026-12-12T00:02:23.553851642Z",
+  "observed_at": "2026-12-12T00:44:26.054Z",
+  "generated_at": "2026-12-12T01:27:40.040260161Z",
   "freshness": "fresh",
   "total": 87,
   "coverage": {
@@ -30,7 +30,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
@@ -41,7 +41,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 1225
     },
@@ -52,7 +52,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 375855
     },
@@ -60,10 +60,10 @@
       "item_key": 610660036,
       "name": "Radiant Ruby Gemstone",
       "ask": 900000,
-      "listings": 2,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 1127563
     },
@@ -74,7 +74,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 251
     },
@@ -85,7 +85,7 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 15661
     },
@@ -96,7 +96,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 7518
     },
@@ -107,7 +107,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 25057
     },
@@ -118,20 +118,20 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 50114
     },
     {
       "item_key": 610710008,
       "name": "Fine Durable Balaur Horn",
-      "ask": 77777,
-      "listings": 2,
+      "ask": 69876,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 97443
+      "target_sell_roi10_assuming_2pct_registration": 87544
     },
     {
       "item_key": 610730016,
@@ -140,7 +140,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 9397
     },
@@ -151,7 +151,7 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 312
     },
@@ -162,7 +162,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 4385
     },
@@ -173,7 +173,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-11T23:44:25.552Z",
+      "observed_at": "2026-12-12T00:44:26.054Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 5262
     }
