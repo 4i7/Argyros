@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "source_commit": "7e6616e3388f15d1a2a3986a4363fe60c261d34c",
+  "analyzed_at": "2026-12-12T05:02:09.606Z",
+  "observed_at": "2026-12-12T00:44:26.054Z",
+  "outcome": "coverage_issue",
+  "summary": "新規観測未確認。09:44 JSTの素材価格は4時間以上経過しており、即時購入判断は保留。収集起動要求は保存済み。",
+  "findings": [
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "880000ギーナ、19出品。24h窓7標本の中央値880000、7d窓46標本の中央値888887.5。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "4688883ギーナ、77出品。24h窓の最初の観測5099990・46出品から8.06%下落。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "4200000ギーナ、51出品。24h窓の最初の観測4600000・31出品から8.70%下落。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "3588880ギーナ、63出品。24h窓の最初の観測3799999・39出品から5.56%下落。",
+      "item_id": 610511014
+    },
+    {
+      "title": "収益性",
+      "detail": "サーバー税10%、登録料2%仮定ではROI10%に売価約1.253倍が必要。重点4素材はいずれも7d中央値への反発だけでは条件未達。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "同一refのJSONと派生ビューの観測時刻を照合。SHA-256未検証。",
+    "88行中87行受理、67行出品あり。販売統計0行。数量、板、ワールド価格、完全な製作レシピ未確認。",
+    "24h窓は7標本、実期間約21時間。14d/28d窓は53標本、実期間約8.5日。",
+    "補助ページは2026-12-10 19:36 UTCの古い観測。共通上流であり独立した価格検証ではない。",
+    "登録料・税の現行ゲームUI未確認。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-10T19:36:00Z",
+    "updated_at": "2026-12-10T19:36:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "850.0K",
+        "change_24h": "+2%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.79M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.45M",
+        "change_24h": "-11%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.70M",
+        "change_24h": "-3%"
+      }
+    ]
+  }
+}
