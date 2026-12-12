@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "source_commit": "e246ded907681c11afddd5e42527f1e39de9a1de",
+  "analyzed_at": "2026-12-12T09:02:12.550Z",
+  "observed_at": "2026-12-12T04:44:22.537Z",
+  "outcome": "coverage_issue",
+  "summary": "新規観測は未確認。収集起動要求を保存したが、既存観測は4時間以上経過しており即時売買判断は保留。",
+  "findings": [
+    {
+      "title": "煌めくオード",
+      "detail": "880000ギーナ、26出品。7日中央値888886（45標本）。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我",
+      "detail": "4800000ギーナ、66出品。7日中央値4955555。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "4275000ギーナ、37出品。3日窓の初値4899990から12.75%下落（21標本）。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志",
+      "detail": "3500000ギーナ、72出品。24時間窓の初値3799985から7.89%下落、出品47から72（7標本）。",
+      "item_id": 610511014
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の2026-12-10T19:36:00Z観測は正本より古い。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "Marchutan魔族の素材市場のみ。88行中87行受理、64行出品あり。",
+    "販売統計、購入可能数量、板、ワールド価格なし。出品件数は数量ではない。",
+    "14日・28日窓は54標本、12月3日からの部分期間。",
+    "同一refのJSON時刻照合済み、SHA-256未検証。",
+    "収集起動要求は取得成功ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-10T19:36:00Z",
+    "updated_at": "2026-12-10T19:36:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "850.0K",
+        "change_24h": "+2%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.79M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.45M",
+        "change_24h": "-11%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.70M",
+        "change_24h": "-3%"
+      }
+    ]
+  }
+}
