@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "source_commit": "64e1bfe668a662c7c9b9a4bc6077dc4410913e25",
+  "analyzed_at": "2026-12-13T07:01:58.821Z",
+  "observed_at": "2026-12-13T05:44:24.758Z",
+  "outcome": "market_analysis",
+  "summary": "新規観測では重点素材の転売好機は確認できず、精錬石の上昇と薄い出品を監視。観測は1時間以上前のため参考扱い。",
+  "findings": [
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "3,999,999、74件。7日中央値4,457,206（44観測）比10.3%安。税10%・仮登録料2%では中央値回帰で赤字。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "3,229,992、45件。7日中央値3,499,999。3日窓19.25%下落、6時間窓7.67%反発。",
+      "item_id": 610511014
+    },
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "4,749,999、69件。7日中央値4,955,554.5。",
+      "item_id": 610511015
+    },
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "919,999、27件。7日中央値884,443。",
+      "item_id": 610610016
+    },
+    {
+      "title": "Refining Stone",
+      "detail": "1,888、30件。7日中央値343（43観測）比約450%高。成約未確認。",
+      "item_id": 610530001
+    },
+    {
+      "title": "Artisan's Ultimate Refining Stone",
+      "detail": "669,999、22件。7日中央値488,884（44観測）比37%高。",
+      "item_id": 610530010
+    },
+    {
+      "title": "Spiritstone Powder",
+      "detail": "249、5件。7日中央値500（41観測）への回帰を仮定すると税10%・登録料2%で利益191、ROI73.7%。既報の薄い出品で数量・成約不明。",
+      "item_id": 610740001
+    }
+  ],
+  "limitations": [
+    "Marchutan魔族ローカル市場、観測14:44 JST。status/latest/report/history-summary/manifestの時刻一致、SHA-256未検証。",
+    "88行中87行受理、67行出品あり、販売統計0行。名称欠損1行。出品件数は数量ではない。",
+    "重点素材の1h/6h/24h/3d/7d/14d/28d観測数は1/4/7/21/44/61/61。14/28日窓の実期間は約9.7日。",
+    "ワールド価格・板・完全なレシピ・現行手数料の独立確認なし。登録料2%は仮定。",
+    "次回収集許可07:23:59 UTCに未到達のためwakeなし。",
+    "補助ページは12月12日16:51 UTCの観測・更新で前回と同じ。共通上流で独立検証ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-12T16:51:00Z",
+    "updated_at": "2026-12-12T16:51:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "920.0K",
+        "change_24h": "+7%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.45M",
+        "change_24h": "-1%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "4.05M",
+        "change_24h": "-4%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.25M",
+        "change_24h": "-10%"
+      }
+    ]
+  }
+}
