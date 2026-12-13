@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-12T23:44:25.544Z",
-  "generated_at": "2026-12-13T00:02:25.838728566Z",
+  "observed_at": "2026-12-13T02:44:25.777Z",
+  "generated_at": "2026-12-13T03:02:18.256512411Z",
   "freshness": "fresh",
   "total": 87,
   "coverage": {
@@ -19,10 +19,21 @@
     "derived_listed_rows": 0,
     "unknown_listed_rows": 0
   },
-  "listed": 69,
-  "current_rows": 69,
+  "listed": 68,
+  "current_rows": 68,
   "sales_stats_rows": 0,
   "signals": [
+    {
+      "item_key": 600590001,
+      "name": "Balaur's Essence",
+      "ask": 24000,
+      "listings": 3,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-13T02:44:25.777Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 30069
+    },
     {
       "item_key": 610650011,
       "name": "Yggdrasil Log",
@@ -30,7 +41,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
@@ -41,7 +52,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 1225
     },
@@ -52,64 +63,64 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 375855
     },
     {
-      "item_key": 610660027,
-      "name": "Ruby Gemstone",
-      "ask": 2900,
+      "item_key": 610660026,
+      "name": "Diamond Gemstone",
+      "ask": 4999,
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 3634
+      "target_sell_roi10_assuming_2pct_registration": 6263
     },
     {
-      "item_key": 610660030,
-      "name": "Fine Ruby Gemstone",
-      "ask": 7999,
+      "item_key": 610660027,
+      "name": "Ruby Gemstone",
+      "ask": 1299,
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 10022
+      "target_sell_roi10_assuming_2pct_registration": 1628
     },
     {
-      "item_key": 610660033,
-      "name": "Pure Ruby Gemstone",
-      "ask": 155000,
+      "item_key": 610660029,
+      "name": "Fine Diamond Gemstone",
+      "ask": 11500,
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 194192
+      "target_sell_roi10_assuming_2pct_registration": 14408
+    },
+    {
+      "item_key": 610660032,
+      "name": "Pure Diamond Gemstone",
+      "ask": 154998,
+      "listings": 2,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-13T02:44:25.777Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 194189
     },
     {
       "item_key": 610660036,
       "name": "Radiant Ruby Gemstone",
-      "ask": 920000,
-      "listings": 2,
+      "ask": 1050000,
+      "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 1152620
-    },
-    {
-      "item_key": 610670043,
-      "name": "Azpha",
-      "ask": 5500,
-      "listings": 3,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 6891
+      "target_sell_roi10_assuming_2pct_registration": 1315490
     },
     {
       "item_key": 610670045,
@@ -118,7 +129,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 251
     },
@@ -129,7 +140,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 12528667
     },
@@ -140,20 +151,20 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 12528668
     },
     {
       "item_key": 610710008,
       "name": "Fine Durable Balaur Horn",
-      "ask": 90000,
-      "listings": 1,
+      "ask": 69876,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 112757
+      "target_sell_roi10_assuming_2pct_registration": 87544
     },
     {
       "item_key": 610710010,
@@ -162,7 +173,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 38839
     },
@@ -173,7 +184,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 41342
     },
@@ -184,7 +195,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 18167
     },
@@ -192,32 +203,32 @@
       "item_key": 610730024,
       "name": "Enhanced Durable Balaur Scale",
       "ask": 62998,
-      "listings": 2,
+      "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 78927
     },
     {
       "item_key": 610740009,
       "name": "Diamond Powder",
-      "ask": 3400,
-      "listings": 2,
+      "ask": 3500,
+      "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 4260
+      "target_sell_roi10_assuming_2pct_registration": 4385
     },
     {
       "item_key": 610740012,
       "name": "Asvata Paper",
       "ask": 5000,
-      "listings": 3,
+      "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-12T23:44:25.544Z",
+      "observed_at": "2026-12-13T02:44:25.777Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 6265
     }
