@@ -4,19 +4,19 @@ title: "Current market brief"
 description: "Compact observation and collection state; not a trading recommendation."
 status: stable
 generated: { by: "process:argyros-projection" }
-stale_after: "2026-12-12T16:44:21.354Z"
-x-argyros-observed-at: "2026-12-12T15:44:21.354Z"
-x-argyros-expired-after: "2026-12-12T18:44:21.354Z"
+stale_after: "2026-12-13T00:44:25.544Z"
+x-argyros-observed-at: "2026-12-12T23:44:25.544Z"
+x-argyros-expired-after: "2026-12-13T02:44:25.544Z"
 x-argyros-server-id: 12505
 sources:
   - resource: "/data/asia-marchutan-asmodian/status.json"
-    x-argyros-sha256: "2b519d7830de606b409ce89186155a2f6f50f3f3746c67dcff14829b80ec623b"
+    x-argyros-sha256: "823b81afde7ee3a7128ef19bc66c8edfe1a5671bc8edca94543ab750d05695be"
   - resource: "/data/asia-marchutan-asmodian/latest.json"
-    x-argyros-sha256: "aa7afdefacc7719e7df98bec59a679c2f37e259887c3aa58573fede99c4d959b"
+    x-argyros-sha256: "c0eb5b2b0e6b2ca78a150d61dcdc932563016cc7c4f9810cac53926111cf7a5d"
   - resource: "/data/asia-marchutan-asmodian/report.json"
-    x-argyros-sha256: "18434f2bdcbab5f526e361490a4c7ece27bac2712e97307a24158371c1dd82b6"
+    x-argyros-sha256: "667717a41a8da8f2626cb0ebd49fd17fa3c09e43326b73070368a57ddd203c8f"
   - resource: "/data/asia-marchutan-asmodian/history-summary.json"
-    x-argyros-sha256: "63fbb02089ba6f1c220eb7446341b2ae92054498b8195d00017b5f206d7e5e5f"
+    x-argyros-sha256: "2f015360323ebc8139e82ed91d0e6662769de9d2e9dd5ecca48451b7e2c8c411"
   - resource: "/knowledge/source.md"
 ---
 
@@ -26,13 +26,13 @@ Market: Asia / Asmodian / Marchutan (12505), local materials, Kinah. [Read the c
 
 | Collector outcome | Attempt UTC | Next allowed UTC | HTTP status |
 | --- | --- | --- | --- |
-| new\_snapshot | 2026-12-12T16:02:31.851282075Z | 2026-12-12T17:02:31.851282075Z | 200 |
+| new\_snapshot | 2026-12-13T00:02:24.20475748Z | 2026-12-13T01:02:24.20475748Z | 200 |
 
 An unsuccessful collection does not imply unchanged prices. Exact error is in the canonical status file.
 
-Observed UTC: 2026-12-12T15:44:21.354Z. Fetched UTC: 2026-12-12T16:02:33.517400768Z. Reference-only from 2026-12-12T16:44:21.354Z; no immediate purchase advice from 2026-12-12T18:44:21.354Z. Evaluate against the reader's current clock.
+Observed UTC: 2026-12-12T23:44:25.544Z. Fetched UTC: 2026-12-13T00:02:25.836372547Z. Reference-only from 2026-12-13T00:44:25.544Z; no immediate purchase advice from 2026-12-13T02:44:25.544Z. Evaluate against the reader's current clock.
 
-Rows: 87; listed: 67; listed at this observation: 67; rows with timestamped sales aggregate: 0. Listing count is not inventory units.
+Rows: 87; listed: 69; listed at this observation: 69; rows with timestamped sales aggregate: 0. Listing count is not inventory units.
 
 Source rows: 88; accepted: 87; rejected: 1; listing presence derived from captured counts: 0; unknown listing state: 0. Rejected and unknown rows are not evidence of no listings; inspect latest.json coverage.
 
@@ -40,10 +40,10 @@ Source rows: 88; accepted: 87; rejected: 1; listing presence derived from captur
 
 | Item ID | Name | Current ask (Kinah) | Listings | Source change % | Basis seconds | Captured UTC | Row state |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
-| 610610016 | Radiant Odyle | 900000 | 38 | -2.173806710659468 | 3595 | 2026-12-12T15:44:21.354Z | listed |
-| 610511015 | Wrathful Ego | 4478998 | 72 | 0.6516404494382022 | 3595 | 2026-12-12T15:44:21.354Z | listed |
-| 610511013 | Wrathful Mind | 3988887 | 92 | -1.508962962962963 | 3595 | 2026-12-12T15:44:21.354Z | listed |
-| 610511014 | Wrathful Will | 3248989 | 92 | 0 | 3595 | 2026-12-12T15:44:21.354Z | listed |
+| 610610016 | Radiant Odyle | 925000 | 31 | unknown | unknown | 2026-12-12T23:44:25.544Z | listed |
+| 610511015 | Wrathful Ego | 4749999 | 70 | unknown | unknown | 2026-12-12T23:44:25.544Z | listed |
+| 610511013 | Wrathful Mind | 3600000 | 99 | unknown | unknown | 2026-12-12T23:44:25.544Z | listed |
+| 610511014 | Wrathful Will | 3000000 | 67 | unknown | unknown | 2026-12-12T23:44:25.544Z | listed |
 
 Derived report aligned: true. Historical summary aligned: true.
 
@@ -53,20 +53,20 @@ These are observed ask anomalies, not executable opportunities.
 
 | ID | Item | Classification | Ask | Listings |
 | --- | --- | --- | ---: | ---: |
-| 610530001 | Refining Stone | ask\_drop\_watch | 1000 | 22 |
-| 610530008 | Artisan's Refining Stone | ask\_drop\_watch | 244444 | 40 |
-| 610650016 | Pure Asvata Log | ask\_rise\_watch | 178887 | 11 |
-| 602460005 | Sealed Kromede Wings | ask\_drop\_watch | 304990 | 19 |
-| 610620015 | Pure Orichalcum Ore | ask\_drop\_watch | 145000 | 8 |
-| 610670044 | Calendula | ask\_drop\_watch | 4255 | 15 |
-| 610530010 | Artisan's Ultimate Refining Stone | ask\_drop\_watch | 650000 | 24 |
-| 600590001 | Balaur's Essence | ask\_drop\_watch | 14000 | 13 |
-| 610620013 | Orichalcum Ore | ask\_rise\_watch | 2222 | 5 |
-| 610660030 | Fine Ruby Gemstone | thin\_listing\_risk | 7777 | 3 |
-| 610670043 | Azpha | thin\_listing\_risk | 5900 | 2 |
-| 610710011 | Tanned Durable Balaur Leather | thin\_listing\_risk | 32998 | 1 |
+| 610650011 | Yggdrasil Log | thin\_listing\_risk | 100 | 2 |
+| 610650013 | Fine Yggdrasil Log | thin\_listing\_risk | 977 | 1 |
+| 610650017 | Radiant Yggdrasil Log | thin\_listing\_risk | 300000 | 1 |
+| 610660027 | Ruby Gemstone | thin\_listing\_risk | 2900 | 2 |
+| 610660030 | Fine Ruby Gemstone | thin\_listing\_risk | 7999 | 1 |
+| 610660033 | Pure Ruby Gemstone | thin\_listing\_risk | 155000 | 4 |
+| 610660036 | Radiant Ruby Gemstone | thin\_listing\_risk | 920000 | 2 |
+| 610670043 | Azpha | thin\_listing\_risk | 5500 | 3 |
+| 610670045 | Fresh Aria | thin\_listing\_risk | 200 | 2 |
+| 610710006 | Fine Thick Balaur Horn | thin\_listing\_risk | 10000154 | 1 |
+| 610710007 | Fine Hard Balaur Horn | thin\_listing\_risk | 10000155 | 1 |
+| 610710008 | Fine Durable Balaur Horn | thin\_listing\_risk | 90000 | 1 |
 
-Showing up to 12 of 23 signals; full detail in canonical report.json.
+Showing up to 12 of 18 signals; full detail in canonical report.json.
 
 # Limits and navigation
 
