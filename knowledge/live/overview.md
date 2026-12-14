@@ -4,19 +4,19 @@ title: "Current market brief"
 description: "Compact observation and collection state; not a trading recommendation."
 status: stable
 generated: { by: "process:argyros-projection" }
-stale_after: "2026-12-14T15:44:23.923Z"
-x-argyros-observed-at: "2026-12-14T14:44:23.923Z"
-x-argyros-expired-after: "2026-12-14T17:44:23.923Z"
+stale_after: "2026-12-14T19:44:27.181Z"
+x-argyros-observed-at: "2026-12-14T18:44:27.181Z"
+x-argyros-expired-after: "2026-12-14T21:44:27.181Z"
 x-argyros-server-id: 12505
 sources:
   - resource: "/data/asia-marchutan-asmodian/status.json"
-    x-argyros-sha256: "6fa3ee35c8cae5954ee45c69014d0163d889c9cf4a9e860a7bf87d07d728420a"
+    x-argyros-sha256: "1c0c859282d00d1e39f2b70796593eebafe34dc3d17e003535953985092d803b"
   - resource: "/data/asia-marchutan-asmodian/latest.json"
-    x-argyros-sha256: "c4e65c83d0e983190beaa526b90a5d23c14354fa72ef60cab77d1725688be7bd"
+    x-argyros-sha256: "30710180788499d89941f933576cbf886c76da3ba53a7703c92adf18d7cdeae9"
   - resource: "/data/asia-marchutan-asmodian/report.json"
-    x-argyros-sha256: "cdbd35c3fef69110267a153b0785ff8653b4857e341f6880ff99b645650af981"
+    x-argyros-sha256: "24f881ca32611ee3107af494d91250a99e28367ec2590c07cc580a7e8f99d6e9"
   - resource: "/data/asia-marchutan-asmodian/history-summary.json"
-    x-argyros-sha256: "4ec4ccd020266824bb232eec7badecbebfb41139b3b97c6d99c7f16af30c6a23"
+    x-argyros-sha256: "58b0fd37b16144c7732408830a71c6434238f460d28029d8ca79f37a484eade1"
   - resource: "/knowledge/source.md"
 ---
 
@@ -26,11 +26,11 @@ Market: Asia / Asmodian / Marchutan (12505), local materials, Kinah. [Read the c
 
 | Collector outcome | Attempt UTC | Next allowed UTC | HTTP status |
 | --- | --- | --- | --- |
-| new\_snapshot | 2026-12-14T15:02:27.122611607Z | 2026-12-14T16:02:27.122611607Z | 200 |
+| new\_snapshot | 2026-12-14T19:02:28.034286865Z | 2026-12-14T20:02:28.034286865Z | 200 |
 
 An unsuccessful collection does not imply unchanged prices. Exact error is in the canonical status file.
 
-Observed UTC: 2026-12-14T14:44:23.923Z. Fetched UTC: 2026-12-14T15:02:28.302954731Z. Reference-only from 2026-12-14T15:44:23.923Z; no immediate purchase advice from 2026-12-14T17:44:23.923Z. Evaluate against the reader's current clock.
+Observed UTC: 2026-12-14T18:44:27.181Z. Fetched UTC: 2026-12-14T19:02:29.943543923Z. Reference-only from 2026-12-14T19:44:27.181Z; no immediate purchase advice from 2026-12-14T21:44:27.181Z. Evaluate against the reader's current clock.
 
 Rows: 87; listed: 67; listed at this observation: 67; rows with timestamped sales aggregate: 0. Listing count is not inventory units.
 
@@ -40,10 +40,10 @@ Source rows: 88; accepted: 87; rejected: 1; listing presence derived from captur
 
 | Item ID | Name | Current ask (Kinah) | Listings | Source change % | Basis seconds | Captured UTC | Row state |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
-| 610610016 | Radiant Odyle | 940000 | 48 | unknown | unknown | 2026-12-14T14:44:23.923Z | listed |
-| 610511015 | Wrathful Ego | 4299999 | 47 | unknown | unknown | 2026-12-14T14:44:23.923Z | listed |
-| 610511013 | Wrathful Mind | 3800000 | 53 | unknown | unknown | 2026-12-14T14:44:23.923Z | listed |
-| 610511014 | Wrathful Will | 3000000 | 69 | unknown | unknown | 2026-12-14T14:44:23.923Z | listed |
+| 610610016 | Radiant Odyle | 899999 | 45 | unknown | unknown | 2026-12-14T18:44:27.181Z | listed |
+| 610511015 | Wrathful Ego | 4400000 | 43 | unknown | unknown | 2026-12-14T18:44:27.181Z | listed |
+| 610511013 | Wrathful Mind | 3918993 | 71 | unknown | unknown | 2026-12-14T18:44:27.181Z | listed |
+| 610511014 | Wrathful Will | 3090000 | 49 | unknown | unknown | 2026-12-14T18:44:27.181Z | listed |
 
 Derived report aligned: true. Historical summary aligned: true.
 
@@ -53,19 +53,20 @@ These are observed ask anomalies, not executable opportunities.
 
 | ID | Item | Classification | Ask | Listings |
 | --- | --- | --- | ---: | ---: |
+| 602460006 | Sealed Dark Veil Wings | thin\_listing\_risk | 399999 | 2 |
+| 610620013 | Orichalcum Ore | thin\_listing\_risk | 2500 | 3 |
 | 610650017 | Radiant Yggdrasil Log | thin\_listing\_risk | 300000 | 1 |
-| 610650018 | Radiant Asvata Log | thin\_listing\_risk | 940000 | 2 |
+| 610660032 | Pure Diamond Gemstone | thin\_listing\_risk | 143888 | 4 |
+| 610680051 | Raydam | thin\_listing\_risk | 4443 | 3 |
 | 610710006 | Fine Thick Balaur Horn | thin\_listing\_risk | 30000 | 1 |
 | 610710009 | Tanned Thick Balaur Leather | thin\_listing\_risk | 30000 | 1 |
 | 610710010 | Tanned Hard Balaur Leather | thin\_listing\_risk | 55000 | 1 |
 | 610730011 | Asvata Wood | thin\_listing\_risk | 13000 | 1 |
-| 610730016 | Sapphire Decoration | thin\_listing\_risk | 9999 | 1 |
-| 610730023 | Enhanced Hard Balaur Scale | thin\_listing\_risk | 60000 | 2 |
+| 610730016 | Sapphire Decoration | thin\_listing\_risk | 9999 | 2 |
+| 610730023 | Enhanced Hard Balaur Scale | thin\_listing\_risk | 59999 | 3 |
 | 610730024 | Enhanced Durable Balaur Scale | thin\_listing\_risk | 60000 | 3 |
-| 610740009 | Diamond Powder | thin\_listing\_risk | 3500 | 3 |
-| 610740010 | Ruby Powder | thin\_listing\_risk | 2480 | 3 |
 
-Showing up to 12 of 11 signals; full detail in canonical report.json.
+Showing up to 12 of 15 signals; full detail in canonical report.json.
 
 # Limits and navigation
 

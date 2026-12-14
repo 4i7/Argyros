@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-14T14:44:23.923Z",
-  "generated_at": "2026-12-14T15:02:28.30652015Z",
+  "observed_at": "2026-12-14T18:44:27.181Z",
+  "generated_at": "2026-12-14T19:02:29.945937238Z",
   "freshness": "fresh",
   "total": 87,
   "coverage": {
@@ -24,26 +24,59 @@
   "sales_stats_rows": 0,
   "signals": [
     {
+      "item_key": 602460006,
+      "name": "Sealed Dark Veil Wings",
+      "ask": 399999,
+      "listings": 2,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-14T18:44:27.181Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 501138
+    },
+    {
+      "item_key": 610620013,
+      "name": "Orichalcum Ore",
+      "ask": 2500,
+      "listings": 3,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-14T18:44:27.181Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 3133
+    },
+    {
       "item_key": 610650017,
       "name": "Radiant Yggdrasil Log",
       "ask": 300000,
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 375855
     },
     {
-      "item_key": 610650018,
-      "name": "Radiant Asvata Log",
-      "ask": 940000,
-      "listings": 2,
+      "item_key": 610660032,
+      "name": "Pure Diamond Gemstone",
+      "ask": 143888,
+      "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 1177677
+      "target_sell_roi10_assuming_2pct_registration": 180270
+    },
+    {
+      "item_key": 610680051,
+      "name": "Raydam",
+      "ask": 4443,
+      "listings": 3,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-14T18:44:27.181Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 5567
     },
     {
       "item_key": 610710006,
@@ -52,7 +85,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 37586
     },
@@ -63,7 +96,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 37586
     },
@@ -74,7 +107,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 68907
     },
@@ -85,7 +118,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 16288
     },
@@ -93,23 +126,23 @@
       "item_key": 610730016,
       "name": "Sapphire Decoration",
       "ask": 9999,
-      "listings": 1,
+      "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 12528
     },
     {
       "item_key": 610730023,
       "name": "Enhanced Hard Balaur Scale",
-      "ask": 60000,
-      "listings": 2,
+      "ask": 59999,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 75171
+      "target_sell_roi10_assuming_2pct_registration": 75170
     },
     {
       "item_key": 610730024,
@@ -118,18 +151,29 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 75171
+    },
+    {
+      "item_key": 610740008,
+      "name": "Sapphire Powder",
+      "ask": 3999,
+      "listings": 2,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-14T18:44:27.181Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 5011
     },
     {
       "item_key": 610740009,
       "name": "Diamond Powder",
       "ask": 3500,
-      "listings": 3,
+      "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 4385
     },
@@ -140,7 +184,7 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-14T14:44:23.923Z",
+      "observed_at": "2026-12-14T18:44:27.181Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 3108
     }
