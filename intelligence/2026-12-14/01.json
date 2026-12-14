@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_commit": "0c0bbf08702c5a8ebb809fceb9f167a425d8f055",
+  "analyzed_at": "2026-12-14T01:01:32Z",
+  "observed_at": "2026-12-13T23:44:23.28Z",
+  "outcome": "market_analysis",
+  "summary": "重点素材では煌めくオードが7日観測最高値、怒りの思念は中央値を下回るが転売余地は小さい。",
+  "findings": [
+    {
+      "title": "煌めくオード",
+      "detail": "999999ギーナ、25件。7日中央値880000比+13.64%、43観測中最高。直前966666、39件。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "3900000、72件。7日中央値4435000への反発を仮定しても税10%のみのROIは2.35%、売価2%登録費仮定では約0.06%。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの自我・意志",
+      "detail": "自我4555555、66件、意志3199999、50件。7日中央値4888888、3399999。税10%控除後は中央値反発でも赤字。",
+      "item_id": 610511015
+    },
+    {
+      "title": "素材全体",
+      "detail": "87行中72出品あり。Fresh Calendula 6650、8件の下落シグナル、Artisan's Refining Stone 299999、6件の上昇シグナル。成約・数量不明。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測は分析時点で約77分前。",
+    "収集許可時刻01:02:16 UTCより前のため起動見送り。",
+    "88行中1行拒否、販売統計0行、板・ワールド価格・レシピ未確認。",
+    "7日43観測、14日と28日は65観測で実期間約10.5日。SHA-256未検証、同一refのJSON時刻照合済み。",
+    "補助ページは正本より古い観測。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-13T21:34:00Z",
+    "updated_at": "2026-12-13T21:34:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "975.6K",
+        "change_24h": "+6%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.69M",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.94M",
+        "change_24h": "+1%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.20M",
+        "change_24h": "+3%"
+      }
+    ]
+  }
+}
