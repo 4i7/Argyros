@@ -4,19 +4,19 @@ title: "Current market brief"
 description: "Compact observation and collection state; not a trading recommendation."
 status: stable
 generated: { by: "process:argyros-projection" }
-stale_after: "2026-12-15T09:44:23.763Z"
-x-argyros-observed-at: "2026-12-15T08:44:23.763Z"
-x-argyros-expired-after: "2026-12-15T11:44:23.763Z"
+stale_after: "2026-12-15T11:44:24.104Z"
+x-argyros-observed-at: "2026-12-15T10:44:24.104Z"
+x-argyros-expired-after: "2026-12-15T13:44:24.104Z"
 x-argyros-server-id: 12505
 sources:
   - resource: "/data/asia-marchutan-asmodian/status.json"
-    x-argyros-sha256: "f6eb487e161e85c1c56238cef671847cca230b275f260517d831355c2b1a4447"
+    x-argyros-sha256: "6e21f5b78d8539f96c5c69bf53224cb13a70fa80392665fa2a13fe8e535c18fc"
   - resource: "/data/asia-marchutan-asmodian/latest.json"
-    x-argyros-sha256: "64b5401464cac1d5cde7dcfe7f4c83b6e02c09405492d57e3fd56789d193df1d"
+    x-argyros-sha256: "1dcee484de2896e5611ab89969da4b4a0a27d9749b23d77cb1a9f03d0ddfdb1f"
   - resource: "/data/asia-marchutan-asmodian/report.json"
-    x-argyros-sha256: "2ac8a85f3f7cc7bdb129c71249ff480ae7d390421a92ac7d64821099aa4b83a7"
+    x-argyros-sha256: "1cdf02dbd65901fa4dec7b2a8e08768c9c96cce3bffeec807d5962eb89a62c24"
   - resource: "/data/asia-marchutan-asmodian/history-summary.json"
-    x-argyros-sha256: "b6718bd9f9cd4260e45469f87824c7bf617312ad2c756d72e43efe44b0c770b8"
+    x-argyros-sha256: "1cb94dfcafd8903b5218a87b7fc9da0375eb89ea22d241bb4e1b0ea300e2c4fd"
   - resource: "/knowledge/source.md"
 ---
 
@@ -26,13 +26,13 @@ Market: Asia / Asmodian / Marchutan (12505), local materials, Kinah. [Read the c
 
 | Collector outcome | Attempt UTC | Next allowed UTC | HTTP status |
 | --- | --- | --- | --- |
-| new\_snapshot | 2026-12-15T09:02:29.298700273Z | 2026-12-15T10:02:29.298700273Z | 200 |
+| new\_snapshot | 2026-12-15T11:02:29.286116464Z | 2026-12-15T12:02:29.286116464Z | 200 |
 
 An unsuccessful collection does not imply unchanged prices. Exact error is in the canonical status file.
 
-Observed UTC: 2026-12-15T08:44:23.763Z. Fetched UTC: 2026-12-15T09:02:30.278452813Z. Reference-only from 2026-12-15T09:44:23.763Z; no immediate purchase advice from 2026-12-15T11:44:23.763Z. Evaluate against the reader's current clock.
+Observed UTC: 2026-12-15T10:44:24.104Z. Fetched UTC: 2026-12-15T11:02:30.549537327Z. Reference-only from 2026-12-15T11:44:24.104Z; no immediate purchase advice from 2026-12-15T13:44:24.104Z. Evaluate against the reader's current clock.
 
-Rows: 87; listed: 68; listed at this observation: 68; rows with timestamped sales aggregate: 0. Listing count is not inventory units.
+Rows: 87; listed: 67; listed at this observation: 67; rows with timestamped sales aggregate: 0. Listing count is not inventory units.
 
 Source rows: 88; accepted: 87; rejected: 1; listing presence derived from captured counts: 0; unknown listing state: 0. Rejected and unknown rows are not evidence of no listings; inspect latest.json coverage.
 
@@ -40,10 +40,10 @@ Source rows: 88; accepted: 87; rejected: 1; listing presence derived from captur
 
 | Item ID | Name | Current ask (Kinah) | Listings | Source change % | Basis seconds | Captured UTC | Row state |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
-| 610610016 | Radiant Odyle | 900000 | 68 | 0 | 3598 | 2026-12-15T08:44:23.763Z | listed |
-| 610511015 | Wrathful Ego | 4310000 | 46 | 0 | 3598 | 2026-12-15T08:44:23.763Z | listed |
-| 610511013 | Wrathful Mind | 3799999 | 60 | -2.5641032215649284 | 3598 | 2026-12-15T08:44:23.763Z | listed |
-| 610511014 | Wrathful Will | 3100000 | 64 | -1.8578933955111068 | 3598 | 2026-12-15T08:44:23.763Z | listed |
+| 610610016 | Radiant Odyle | 855000 | 71 | -1.7240249701436439 | 3599 | 2026-12-15T10:44:24.104Z | listed |
+| 610511015 | Wrathful Ego | 4439900 | 43 | 3.0140406195366816 | 3599 | 2026-12-15T10:44:24.104Z | listed |
+| 610511013 | Wrathful Mind | 3918985 | 39 | 0.7451156812339331 | 3599 | 2026-12-15T10:44:24.104Z | listed |
+| 610511014 | Wrathful Will | 3099981 | 72 | -0.0006129032258064516 | 3599 | 2026-12-15T10:44:24.104Z | listed |
 
 Derived report aligned: true. Historical summary aligned: true.
 
@@ -53,20 +53,20 @@ These are observed ask anomalies, not executable opportunities.
 
 | ID | Item | Classification | Ask | Listings |
 | --- | --- | --- | ---: | ---: |
-| 610530011 | Raw Leather | ask\_rise\_watch | 7695 | 12 |
-| 610660025 | Sapphire Gemstone | ask\_rise\_watch | 3800 | 9 |
-| 610512002 | Soft Balaur Meat | ask\_drop\_watch | 15000 | 23 |
-| 610680049 | Morfa | ask\_rise\_watch | 4500 | 7 |
-| 610660027 | Ruby Gemstone | ask\_rise\_watch | 2000 | 17 |
-| 610620015 | Pure Orichalcum Ore | ask\_rise\_watch | 149996 | 31 |
-| 602460001 | Sealed Black Fragment Wings | ask\_rise\_watch | 399999 | 13 |
-| 610620013 | Orichalcum Ore | thin\_listing\_risk | 1499 | 1 |
-| 610620014 | Fine Orichalcum Ore | thin\_listing\_risk | 3998 | 3 |
+| 610620014 | Fine Orichalcum Ore | ask\_drop\_watch | 2800 | 6 |
+| 610660026 | Diamond Gemstone | ask\_drop\_watch | 2700 | 21 |
+| 610620015 | Pure Orichalcum Ore | ask\_drop\_watch | 120000 | 34 |
+| 610660029 | Fine Diamond Gemstone | ask\_rise\_watch | 7799 | 15 |
+| 602460004 | Sealed Forest Spirit Wings | ask\_drop\_watch | 330000 | 17 |
+| 610650014 | Fine Asvata Log | ask\_drop\_watch | 10999 | 7 |
+| 610650016 | Pure Asvata Log | ask\_drop\_watch | 127999 | 19 |
+| 610620013 | Orichalcum Ore | thin\_listing\_risk | 1000 | 1 |
 | 610650017 | Radiant Yggdrasil Log | thin\_listing\_risk | 300000 | 1 |
 | 610710006 | Fine Thick Balaur Horn | thin\_listing\_risk | 30000 | 1 |
 | 610710009 | Tanned Thick Balaur Leather | thin\_listing\_risk | 30000 | 1 |
+| 610730016 | Sapphire Decoration | thin\_listing\_risk | 9998 | 4 |
 
-Showing up to 12 of 20 signals; full detail in canonical report.json.
+Showing up to 12 of 19 signals; full detail in canonical report.json.
 
 # Limits and navigation
 
