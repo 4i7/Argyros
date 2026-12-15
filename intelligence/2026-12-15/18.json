@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "source_commit": "168d7d0906fb05f136693a58003a0a83b197c1cc",
+  "analyzed_at": "2026-12-15T18:02:14.853Z",
+  "observed_at": "2026-12-15T10:44:24.104Z",
+  "outcome": "coverage_issue",
+  "summary": "新規観測未確認のため売買判断は保留。収集起動要求を保存済み。正本は約7時間17分前の観測。",
+  "findings": [
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "855000ギーナ、71出品。24時間変化-12.66%、10標本。7日中央値888887.5。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "4439900ギーナ、43出品。7日変化-11.20%、50標本、中央値4749999。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "3918985ギーナ、39出品。7日変化-11.64%、50標本、中央値4200000。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "3099981ギーナ、72出品。7日変化-3.13%、50標本、中央値3250000。",
+      "item_id": 610511014
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の2026-12-14T14:07:00Z観測・更新は進んでいない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "正本は2026-12-15 19:44 JST観測。即時購入判断の3時間閾値超過。",
+    "88行中87行受理、67行出品あり、販売統計0行。数量・板・ワールド価格・製作原価未確認。",
+    "14日・28日窓は79標本、実期間は12月3日から15日まで。",
+    "同一refのJSON時刻照合済み、SHA-256未検証。",
+    "収集要求は成功したが新規観測の完了未確認。日本語名は第三者クライアントデータ。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
