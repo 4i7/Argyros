@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "source_commit": "b65e37c1ef30150a6a2a122cc0a17ff13a305861",
+  "analyzed_at": "2026-12-16T06:02:02.225Z",
+  "observed_at": "2026-12-16T04:44:21.346Z",
+  "outcome": "market_analysis",
+  "summary": "新規観測を確認。重点素材の短期変動は小さく、税引後の新規売買機会は確定できない。怒りの自我は保存期間内の最安値圏、煌めくオードは上昇傾向。",
+  "findings": [
+    {
+      "title": "収集状況",
+      "detail": "HTTP 200、14:02 JST収集完了。13:44 JST観測。確認時点で次回許可15:02:28 JST前のため起動要求なし。",
+      "item_id": null
+    },
+    {
+      "title": "煌めくオード",
+      "detail": "969900、45出品。24時間窓8観測で+14.11%、7日窓50観測の中央値900000を7.77%上回る。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我",
+      "detail": "4299999、41出品。6時間窓3観測で-10.04%、7日中央値4749997への反発でも税10%のみで約-0.58%のROI。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "3939970、25出品。24時間窓+1.03%、7日中央値3994443。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志",
+      "detail": "3099995、63出品。24時間窓-1.86%、7日中央値3239490.5。",
+      "item_id": 610511014
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian 本文の観測・更新は2026-12-14T14:07:00Z。新規価格ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "同一refのJSONと観測時刻を照合、SHA-256未検証。",
+    "88行中87行受理、67行出品あり、販売統計0行。板・数量・ワールド価格・製作費未確認。",
+    "14日・28日窓とも83観測、実際の開始は12月3日。",
+    "税率はモデル値、最新変更と登録料未検証。",
+    "観測から1時間以上経過し参考扱い。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
