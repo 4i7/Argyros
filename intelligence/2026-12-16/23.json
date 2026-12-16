@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "source_commit": "d24ca114bfb698e7656e22d509adc5018e6f6862",
+  "analyzed_at": "2026-12-16T23:01:59.337Z",
+  "observed_at": "2026-12-16T21:44:26.586Z",
+  "outcome": "market_analysis",
+  "summary": "怒りの思念が観測期間の最安値340万に低下。怒りの意志は出品2件まで減少。観測から約77分経過しており、即時売買の根拠には不足。",
+  "findings": [
+    {
+      "title": "怒りの思念 (Wrathful Mind)",
+      "detail": "12月17日06:44 JST、340万・23件。24時間窓11標本の中央値380万、初値3918990から13.24%下落。91標本の最安値。中央値への反発でもサーバー税10%のみで利益2万、登録料2%仮定では赤字。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志 (Wrathful Will)",
+      "detail": "3158999・2件。24時間窓の出品53件から2件へ減少。成約とは断定できない。",
+      "item_id": 610511014
+    },
+    {
+      "title": "怒りの自我 (Wrathful Ego)",
+      "detail": "449万・7件。24時間窓中央値4389985、出品32件から7件。",
+      "item_id": 610511015
+    },
+    {
+      "title": "煌めくオード (Radiant Odyle)",
+      "detail": "90万・33件。24時間窓中央値96万、7日中央値914950。",
+      "item_id": 610610016
+    }
+  ],
+  "limitations": [
+    "観測は12月17日06:44 JST。次回収集許可08:15:34 JSTのため起動要求なし。",
+    "91行受理、93行中2行除外。出品67行、販売統計0行。数量・板・ワールド価格・製作原価未確認。",
+    "28日窓は12月3日からの91標本のみ。SHA-256未検証、同一refのJSON時刻照合済み。",
+    "補助ページは12月14日23:07 JST観測で古く、正本と別扱い。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "−5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "−6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "−2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
