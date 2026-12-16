@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "source_commit": "943f126ad87dd8a04038bea7e150717be9c13e39",
+  "analyzed_at": "2026-12-16T09:01:30Z",
+  "observed_at": "2026-12-16T06:44:24.347Z",
+  "outcome": "no_update",
+  "summary": "新規観測は未確認。収集起動要求を保存したが、最新確認時点では15:44 JSTの観測が正本。即時売買判断は保留。",
+  "findings": [
+    {
+      "title": "煌めくオード",
+      "detail": "970000ギーナ、43件。24時間比較+14.25%、7日中央値900000（51標本）。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我",
+      "detail": "4299999ギーナ、40件。7日中央値4749995、同期間最安。税10%のみでも中央値への反発売却では赤字。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "3939971ギーナ、21件。7日中央値3988887。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志",
+      "detail": "3099995ギーナ、62件。7日中央値3229992。",
+      "item_id": 610511014
+    },
+    {
+      "title": "収集状態",
+      "detail": "09 UTCの起動要求をCASで保存・照合済み。新観測は未確認。87行受理、68行出品、1行拒否、販売統計0行。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測から約2時間17分経過。参考値のみ。",
+    "同一refのJSON時刻を照合、SHA-256未検証。",
+    "板・数量・販売統計・ワールド価格・最新手数料未確認。",
+    "28日窓84標本は12月3日以降のみ。",
+    "補助ページは12月14日14:07 UTCの古い観測。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": "0%"
+      }
+    ]
+  }
+}
