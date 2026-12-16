@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_commit": "ef34f59ff30d63bcd655d7d69e973c4725861004",
+  "analyzed_at": "2026-12-16T10:02:07.412Z",
+  "observed_at": "2026-12-16T08:44:23.781Z",
+  "outcome": "market_analysis",
+  "summary": "新規永続観測を確認。重点素材は直近6時間の観測でほぼ横ばいだが、怒りの自我は7日間の観測安値。観測から1時間以上経過しており参考評価に限定。",
+  "findings": [
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "4,299,999ギーナ、40出品。7日52観測の最安値、中央値4,749,991。期間初値比−22.52%。",
+      "item_id": 610511015
+    },
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "970,000ギーナ、43出品。7日中央値900,000、24時間窓7観測の初値比+13.45%。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "3,939,971ギーナ、21出品。7日中央値3,964,433.5。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "3,099,995ギーナ、60出品。7日中央値3,214,996。",
+      "item_id": 610511014
+    }
+  ],
+  "limitations": [
+    "収集適格性確認時点10:01:51 UTCは次回許可10:02:23 UTCより前のためwakeなし。",
+    "88入力中87受理、68出品あり、1行名称欠損で除外。販売統計0行。",
+    "数量、板、ワールド価格、最新手数料未確認。SHA-256未検証、同一refのJSON時刻照合済み。",
+    "14日・28日窓は85観測、実期間12月3日から16日。",
+    "補助観測は12月14日14:07 UTCで古く、共通上流。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": "0%"
+      }
+    ]
+  }
+}
