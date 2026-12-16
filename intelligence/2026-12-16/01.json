@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "source_commit": "374918f88260a15fb4c7e70df093e966bfa7be17",
+  "analyzed_at": "2026-12-16T01:01:57.934Z",
+  "observed_at": "2026-12-15T23:44:24.34Z",
+  "outcome": "market_analysis",
+  "summary": "新規観測の保存を確認。重点素材では煌めくオードが上昇したが、板・成約情報がなく実行可能な収益機会は未確認。",
+  "findings": [
+    {
+      "title": "煌めくオード (Radiant Odyle)",
+      "detail": "Marchutan 12月16日08:44 JST、950000ギーナ、37件。約6時間前比+3.27%、51件から減少。7日中央値894443.5（50観測）。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我 (Wrathful Ego)",
+      "detail": "4779980ギーナ、32件。24時間内8観測の中央値4439949、最初の観測比+8.64%。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念 (Wrathful Mind)",
+      "detail": "3918990ギーナ、22件。7日中央値4000000、50観測。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志 (Wrathful Will)",
+      "detail": "3100000ギーナ、53件。7日中央値3249999.5、50観測。中央値への反発でも税10%控除後は赤字。",
+      "item_id": 610511014
+    },
+    {
+      "title": "素材市場の範囲",
+      "detail": "88行中87行受理、66行出品あり、販売統計0行。薄い出品の警戒信号11件。14日・28日窓はともに81観測で12月3日からの部分期間。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測は参考鮮度。即時購入の根拠にはしない。",
+    "同一refのJSONと派生資料の時刻を照合したがSHA-256未検証。",
+    "数量、板、成約、ワールド市場、製作原価未確認。出品件数は数量ではない。",
+    "補助ページは12月14日23:07 JSTの旧観測。共通上流で独立検証ではない。",
+    "収集は00:02:25 UTCに試行成功。次回許可01:02:25 UTC。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
