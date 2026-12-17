@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "source_commit": "72bb5d1056967368e9d9a6e760c96044587c72e4",
+  "analyzed_at": "2026-12-17T14:02:47.714Z",
+  "observed_at": "2026-12-17T11:44:24.879Z",
+  "outcome": "no_update",
+  "summary": "新規観測未確認。マルクタン魔族の直近観測は20:44 JST、収集起動要求済みだが完了未確認。売買判断は保留。",
+  "findings": [
+    {
+      "title": "煌めくオード",
+      "detail": "920000ギーナ、38出品。24時間窓10観測で-4.17%、7日中央値920000。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我",
+      "detail": "4389989ギーナ、14出品。24時間窓10観測で-6.40%。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "3880000ギーナ、26出品。24時間窓10観測で+5.82%。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志",
+      "detail": "4100000ギーナ、13出品。24時間窓9観測で+64%、既報の観測。",
+      "item_id": 610511014
+    },
+    {
+      "title": "市場カバレッジ",
+      "detail": "94行中92行採用、69行出品あり。21件の薄商い警戒シグナルは成約機会ではない。",
+      "item_id": null
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の2026-12-14T14:07:00Z観測・更新を本文で確認。新規観測ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測から約2時間18分経過。収集起動要求後の完了は未確認。",
+    "販売統計、数量、板、ワールド市場、レシピ未検証。出品件数は数量ではない。",
+    "同一refのJSON時刻照合済み、SHA-256未検証。28日窓は約14日分のみ。",
+    "税10%・20%はモデル値、登録料2%は仮定。現行ゲーム仕様未再検証。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
