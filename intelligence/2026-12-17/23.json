@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "source_commit": "ea7fc99d3e60fbf250b564098ae0abb947522418",
+  "analyzed_at": "2026-12-17T23:01:29Z",
+  "observed_at": "2026-12-17T19:44:26.853Z",
+  "outcome": "coverage_issue",
+  "summary": "怒りの思念と自我が観測履歴の安値を更新したが、観測から3時間以上経過しており即時購入判断は保留。収集起動要求は保存済み、完了未確認。",
+  "findings": [
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "300万、50出品。24h窓9標本の中央値366.6万、最初の340万から11.76%下落、出品23→50。7d窓53標本の中央値391.8985万。99標本の観測履歴で最低。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "400万、26出品。24h窓9標本の中央値438.9989万、最初の449万から10.91%下落、出品7→26。99標本の観測履歴で最低。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "3599999、33出品。6h窓2標本で200万から80%反発。24h窓8標本の中央値3499999.5。安値消失は成約を意味しない。",
+      "item_id": 610511014
+    },
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "88万、41出品。24h窓9標本の中央値90万、7d窓53標本の中央値92万。",
+      "item_id": 610610016
+    },
+    {
+      "title": "素材市場の範囲",
+      "detail": "94行中92行採用、66行出品あり、販売統計0行。16件の薄い出品等の信号は実行可能な取引ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測は12月18日04:44 JST、分析時点で約3時間17分経過。",
+    "1h窓は1標本、6h窓は2標本。28d窓の実期間は12月3日から17日まで。",
+    "板、数量、成約、ワールド価格、製作原価未確認。",
+    "同一refのJSONと生成ビューの時刻を照合、SHA-256未検証。",
+    "補助ページは12月14日23:07 JSTの観測で新規性なし。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
