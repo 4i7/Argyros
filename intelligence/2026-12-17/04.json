@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "source_commit": "bd5146c8e08fd53481cca58c4556a13a96219314",
+  "analyzed_at": "2026-12-17T04:02:11.812Z",
+  "observed_at": "2026-12-17T01:44:24.841Z",
+  "outcome": "no_update",
+  "summary": "新規市場観測は未確認。収集起動要求を保存したが、確認時点で結果は未反映。既報の価格から新たな売買判断は行わない。",
+  "findings": [
+    {
+      "title": "収集状態",
+      "detail": "12月17日10:44 JSTの観測が最新。91品目中66品目に出品、93入力行中2行除外。04 UTCの収集要求を保存し読み戻し確認済み。",
+      "item_id": null
+    },
+    {
+      "title": "重点素材",
+      "detail": "既報の最安値は煌めくオード900000、怒りの自我4689999、怒りの思念3666665、怒りの意志3400000。新規観測ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測から約2時間18分経過。",
+    "販売統計、板数量、ワールド価格、製作原価は未確認。",
+    "同一refのJSONを照合、SHA-256未検証。",
+    "Kinah Ledger本文の観測・更新は2026-12-14 14:07 UTCで旧観測。https://kinahledger.com/servers/asia-marchutan-asmodian 。新規価格ではなく、重点全項目の原典変動率未確認のためreference省略。"
+  ]
+}
