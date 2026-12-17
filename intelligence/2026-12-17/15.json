@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "source_commit": "f561d69b0b2927d3caebed5164d3233f263c14ef",
+  "analyzed_at": "2026-12-17T15:02:01.059Z",
+  "observed_at": "2026-12-17T13:44:25.304Z",
+  "outcome": "no_update",
+  "summary": "前回と同じ観測時刻のため新規売買機会は判定保留。怒りの思念の下落は既存観測に基づく参考情報。",
+  "findings": [
+    {
+      "title": "収集状態",
+      "detail": "前回試行は12月17日23:02 JST、HTTP 200。観測は12月17日22:44 JST。分析時点で次回許可時刻前のため起動要求なし。",
+      "item_id": null
+    },
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "330万、50件。6h窓3観測で約14.95%下落、7d窓53観測の最低値。前回と同一観測であり新規変化ではない。",
+      "item_id": 610511013
+    },
+    {
+      "title": "重点素材",
+      "detail": "煌めくオード92万・30件、怒りの自我415万・28件、怒りの意志3599999・32件。いずれも12月17日22:44 JSTの既存観測。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "94行中92行採用、2行は名称欠損。67行出品あり。",
+    "販売統計0行、板・数量・ワールド価格・現行手数料未確認。",
+    "同一refのJSON時刻照合済み、SHA-256未検証。",
+    "Kinah Ledgerは12月14日23:07 JSTの古い観測。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
