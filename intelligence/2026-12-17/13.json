@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "source_commit": "98ac08d0d2c016f187c73a53bb9e851f8666913e",
+  "analyzed_at": "2026-12-17T13:02:14.834Z",
+  "observed_at": "2026-12-17T11:44:24.879Z",
+  "outcome": "no_update",
+  "summary": "前回確認から新規観測なし。既存観測は参考扱いとし、実行可能な売買機会の判断は保留。",
+  "findings": [
+    {
+      "title": "重点素材",
+      "detail": "12月17日20:44 JSTの最安出品は煌めくオード920000（38件）、怒りの自我4389989（14件）、怒りの思念3880000（26件）、怒りの意志4100000（13件）。前回確認と同じ観測。",
+      "item_id": null
+    },
+    {
+      "title": "怒りの意志の変動",
+      "detail": "24時間窓9観測で2500000から4100000へ64%上昇。7日中央値3158999、52観測。新規変動ではなく成約も未確認。",
+      "item_id": 610511014
+    },
+    {
+      "title": "収集状態",
+      "detail": "12月17日21:02 JSTの収集はHTTP200、新規スナップショットを保存済み。今回の分析開始時点では次回許可時刻22:02:46 JST前のためwake不要。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "素材94行中92行採用、2行は名称欠損で除外。出品あり69行。",
+    "販売統計、板、数量、ワールド価格、製作期待値は未確認。出品件数は数量ではない。",
+    "同一refのJSON時刻を照合。SHA-256未検証。28日窓は約14日分のみ。",
+    "補助価格は12月14日23:07 JSTの旧観測であり、現在価格ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
