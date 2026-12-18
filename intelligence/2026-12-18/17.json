@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_commit": "126094687d7cc7aab6d5561adc44c0708b2a89eb",
+  "analyzed_at": "2026-12-18T17:02:48.527Z",
+  "observed_at": "2026-12-18T14:44:22.962Z",
+  "outcome": "no_update",
+  "summary": "新規観測は未確認。収集起動要求を保存したが、価格判断は前回観測の参考扱いを継続する。",
+  "findings": [
+    {
+      "title": "収集状況",
+      "detail": "前回試行は15:18 UTC、HTTP 200。17時台の起動要求を保存・読み戻し確認済み。限定的な再確認では観測時刻は進んでいない。",
+      "item_id": null
+    },
+    {
+      "title": "重点素材の既存観測",
+      "detail": "12月18日23:44 JSTのMarchutan最安値は煌めくオード935000、自我3800000、思念3055555、意志3500000。新規価格ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測から約2時間19分経過。価格不変とは判断しない。",
+    "94行中92行採用、63行出品あり。販売統計、板、ワールド価格なし。",
+    "SHA-256未検証。同一refのJSON時刻を照合。",
+    "補助ページの観測・更新は12月14日14:07 UTCのまま。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
