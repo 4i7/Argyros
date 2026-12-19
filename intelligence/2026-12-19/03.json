@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_commit": "400bbb4ce1513b45899bd62a7cbc794091e3499f",
+  "analyzed_at": "2026-12-19T03:01:53.423Z",
+  "observed_at": "2026-12-19T01:44:23.544Z",
+  "outcome": "market_analysis",
+  "summary": "怒りの意志が280万に続落。観測は1時間以上前であり、即時売買の根拠にはしない。",
+  "findings": [
+    {
+      "title": "怒りの意志の続落",
+      "detail": "Marchutan魔族、10:44 JST観測。280万、前回300万から6.67%下落、出品44→47件。24時間11標本で23.64%下落、7日58標本の中央値3158999。税10%、売価の登録料2%仮定では中央値売却の純益約2.0万、ROI約0.7%。10% ROIには約351.6万の売価が必要。",
+      "item_id": 610511014
+    },
+    {
+      "title": "重点素材",
+      "detail": "同観測で煌めくオード940000（49件）、怒りの自我3880000（63件）、怒りの思念3119997（44件）。自我と思念は前回比ほぼ横ばいだが出品増。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "収集成功11:07 JST、次回許可12:07:30 JST。分析開始時点では起動条件未達。",
+    "92行受理、2行拒否、68行出品あり。数量・板・販売統計・ワールド市場未取得。",
+    "28日窓は12月3日以降のみ。SHA-256未検証、同一refのJSON時刻照合済み。",
+    "補助価格は12月14日23:07 JST観測で新規性なし。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
