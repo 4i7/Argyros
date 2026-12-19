@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "source_commit": "f5369553d6bf3bbeb53404ae25da43c978d792fc",
+  "analyzed_at": "2026-12-19T02:01:50.469Z",
+  "observed_at": "2026-12-19T00:44:23.942Z",
+  "outcome": "market_analysis",
+  "summary": "新規観測で怒りの意志が下落。観測から1時間以上経過しており、購入判断は現地価格再確認が必要。",
+  "findings": [
+    {
+      "title": "収集成功",
+      "detail": "10:02 JSTの試行はHTTP200、新規観測09:44 JST。次回許可11:02:26 JST。適格時刻前の確認ではwake不要。",
+      "item_id": null
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "300万、44件。約1時間の上流変化-12.90%、24時間11標本で-20%、中央値3499998。7日58標本中央値3158999。税10%・登録料2%仮定でROI10%に必要な売価3758543、24時間中央値への反発では不足。",
+      "item_id": 610511014
+    },
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "3119999、40件。7日59標本中央値388万、24時間11標本中央値3119999。7日中央値への反発でも税10%・登録料2%仮定のROIは約9.1%。反発未保証。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "388万、60件。7日59標本中央値4397987、24時間11標本中央値3899889。7日中央値への反発でも費用込み利益は小さい。",
+      "item_id": 610511015
+    },
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "942000、48件。7日59標本中央値925000、24時間11標本中央値948000。割安とは判断しない。",
+      "item_id": 610610016
+    },
+    {
+      "title": "全素材スクリーニング",
+      "detail": "92受理行、68出品行、26信号。精錬石上昇、Pujery・Asvata Log下落、薄い出品の素材を確認。実行可能な裁定は未確認。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測09:44 JST、分析時点で約77分経過。",
+    "94行中2行拒否。販売統計0行、板・数量・ワールド価格・完全なレシピ未確認。",
+    "同一refのJSON時刻照合、SHA-256未検証。",
+    "28日窓は12月3日からの部分観測。",
+    "Kinah Ledgerは12月14日23:07 JSTの旧観測で更新なし。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
