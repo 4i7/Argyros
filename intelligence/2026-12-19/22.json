@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "source_commit": "feff27b60c4a9956835e140a1c6d646917f6af10",
+  "analyzed_at": "2026-12-19T22:01:29Z",
+  "observed_at": "2026-12-19T19:44:23.875Z",
+  "outcome": "market_analysis",
+  "summary": "補助市場ページの新観測を確認。怒りの思念は安値圏、煌めくオードは高値から反落。正本の追加収集を要求済み。",
+  "findings": [
+    {
+      "title": "補助価格の更新復旧",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の2026-12-19 21:58 UTC観測で223品目。前回12月14日観測から更新。正本とは別扱い。",
+      "item_id": null
+    },
+    {
+      "title": "煌めくオード",
+      "detail": "正本1000000・27件、直前比-10%、7日中央値939982（63観測）。補助950.0K・42件へ反落。補助観測2026-12-19 21:58 UTC https://kinahledger.com/servers/asia-marchutan-asmodian 。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "正本2890000・48件、7日中央値3666665（63観測）、24h初回比-7.37%（12観測）。補助2.89M・50件。中央値で売却できる仮定で税10%、登録料2%なら純益336666、ROI約11.36%。損益分岐約3284091、ROI10%には約3620684以上の売価が必要。成約・反発未確認。補助観測2026-12-19 21:58 UTC https://kinahledger.com/servers/asia-marchutan-asmodian 。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの自我",
+      "detail": "正本3650000・69件、7日中央値4310000（63観測）、24h初回比-5.93%。補助3.70M・68件。中央値への反発でも税・仮登録料控除後の利益余地は小さい。補助観測2026-12-19 21:58 UTC https://kinahledger.com/servers/asia-marchutan-asmodian 。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの意志",
+      "detail": "正本3499998・8件、直前比+11.11%、24hで30件から8件。補助3.50M。供給縮小の可能性、成約不明。補助観測2026-12-19 21:58 UTC https://kinahledger.com/servers/asia-marchutan-asmodian 。",
+      "item_id": 610511014
+    },
+    {
+      "title": "その他の素材",
+      "detail": "補助ページでArtisan's Ultimate Refining Stone 190.0K（24h-22%）、Fine Robust Balaur Horn 113.0K（-91%）。異常値監視に限定。2026-12-19 21:58 UTC https://kinahledger.com/servers/asia-marchutan-asmodian 。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "正本観測は12月20日04:44 JST、2時間以上経過。94行中92行採用、62行出品あり。",
+    "板・数量・成約統計・ワールド価格・製作レシピ未確認。税率はモデル値、登録料2%は仮定。",
+    "同一refのJSONを直接照合、SHA-256未検証。28日枠は12月3日以降の部分観測。",
+    "wakeをCASで追加し読み戻し確認済み。追加収集完了は未確認。",
+    "補助価格は同一版の本文で観測・更新時刻を確認。共通上流のため独立した価格検証ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-19T21:58:00Z",
+    "updated_at": "2026-12-19T21:58:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "950.0K",
+        "change_24h": "+6%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "3.70M",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "2.89M",
+        "change_24h": "-7%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.50M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
