@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "source_commit": "2df7b3b2b1b1d8edc6bb45e1f1e65dd76fc497dc",
+  "analyzed_at": "2026-12-19T01:02:06.258Z",
+  "observed_at": "2026-12-18T22:44:27.056Z",
+  "outcome": "no_update",
+  "summary": "新規観測は未確認。収集起動要求を保存したが、完了確認時点では前回観測のまま。新規売買判断は保留。",
+  "findings": [
+    {
+      "title": "収集起動要求",
+      "detail": "10:01 JSTに適格性と非完了収集runの不存在を確認しwakeを追加。読み戻し成功。収集完了は未確認。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "最新観測は12月19日07:44 JST、約137分経過。価格不変を意味しない。",
+    "94行中92行受理、70行出品あり、販売統計0行。板・数量・ワールド価格・完全なレシピ未確認。",
+    "同一refのJSON時刻照合済み、SHA-256未検証。",
+    "Kinah Ledgerは12月14日23:07 JSTの旧観測。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
