@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "source_commit": "41591728ab46101c17282dfd9788571b7605390e",
+  "analyzed_at": "2026-12-19T05:02:09.543Z",
+  "observed_at": "2026-12-19T01:44:23.544Z",
+  "outcome": "no_update",
+  "summary": "新規観測未確認。怒りの意志の下落は既報で、観測から3時間以上経過しているため即時購入判断は保留。",
+  "findings": [
+    {
+      "title": "重点素材の既存観測",
+      "detail": "12月19日10:44 JST、Marchutan魔族。煌めくオード940000（49件）、怒りの自我3880000（63件）、怒りの思念3119997（44件）、怒りの意志2800000（47件）。前回分析と同じ観測。",
+      "item_id": null
+    },
+    {
+      "title": "怒りの意志の下落と反発条件",
+      "detail": "24時間11標本で23.64%下落。7日58標本の中央値3158999への反発を仮定しても税10%と売価の登録料2%仮定で純益約2万、ROI約0.7%。数量・成約未確認。",
+      "item_id": 610511014
+    },
+    {
+      "title": "収集起動要求",
+      "detail": "時間条件と非完了収集runなしを確認し、05 UTCのwakeを新規保存・読み戻し確認。限定的な再読では新観測未確認。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測から3時間以上経過。価格不変を意味しない。",
+    "94行中92行受理、68行出品あり。数量・板・販売統計・ワールド価格未取得。",
+    "28日窓は12月3日以降のみ。SHA-256未検証、同一refのJSON時刻照合済み。",
+    "補助ページは12月14日23:07 JSTの観測・更新で新規性なし。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-14T14:07:00Z",
+    "updated_at": "2026-12-14T14:07:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "900.0K",
+        "change_24h": "-5%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "4.40M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.87M",
+        "change_24h": "-2%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.16M",
+        "change_24h": ""
+      }
+    ]
+  }
+}
