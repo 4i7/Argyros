@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "source_commit": "8d45c5c5eedf91b2c8b88bcf3946ac9aafdca644",
+  "analyzed_at": "2026-12-20T06:02:09.203Z",
+  "observed_at": "2026-12-20T03:44:23.57Z",
+  "outcome": "no_update",
+  "summary": "新規価格観測は未確認。収集起動要求を追加したが完了未確認。直近観測は参考値に限定する。",
+  "findings": [
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "2900000ギーナ、32出品。7日中央値3633000（66標本）より20.2%低い。24時間中央値2900000と同水準。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "3700000ギーナ、52出品。7日中央値4299999（66標本）より14.0%低い。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "3400000ギーナ、17出品。7日中央値3199990（65標本）より6.3%高い。",
+      "item_id": 610511014
+    },
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "988869ギーナ、68出品。7日中央値941000（66標本）より5.1%高い。",
+      "item_id": 610610016
+    },
+    {
+      "title": "市場範囲",
+      "detail": "Asia Marchutan Asmodianの94行中92行受理、67行出品あり。29件の異常候補は既存観測由来で新規売買機会ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測は12月20日12:44 JSTで分析時点から2時間以上経過。",
+    "販売統計0行、購入可能数量・板・ワールド市場価格未取得。",
+    "28日窓は最大125標本、実際の開始は12月3日UTC。",
+    "同一refのJSONと観測時刻を照合、SHA-256未検証。",
+    "Kinah Ledger本文は12月19日23:03 UTC、検索結果は12月14日14:07 UTCと版が一致せずreference省略。https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "収集起動要求は保存済みだが新規観測の取得完了は未確認。"
+  ]
+}
