@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-21T06:44:25.951Z",
-  "generated_at": "2026-12-21T07:15:25.346700995Z",
+  "observed_at": "2026-12-21T15:44:26.623Z",
+  "generated_at": "2026-12-21T16:02:58.862822546Z",
   "freshness": "fresh",
   "total": 92,
   "coverage": {
@@ -24,29 +24,51 @@
     "derived_listed_rows": 0,
     "unknown_listed_rows": 0
   },
-  "listed": 67,
-  "current_rows": 67,
+  "listed": 66,
+  "current_rows": 66,
   "sales_stats_rows": 0,
   "signals": [
     {
-      "item_key": 610531002,
-      "name": "Fresh Fruit",
-      "ask": 2498,
+      "item_key": 602460003,
+      "name": "Sealed Ancient Aullaeu Wings",
+      "ask": 600000,
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 3130
+      "target_sell_roi10_assuming_2pct_registration": 751709
+    },
+    {
+      "item_key": 610531001,
+      "name": "Fresh Raw Meat",
+      "ask": 1993,
+      "listings": 3,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-21T15:44:26.623Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 2497
+    },
+    {
+      "item_key": 610531002,
+      "name": "Fresh Fruit",
+      "ask": 2497,
+      "listings": 1,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-21T15:44:26.623Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 3129
     },
     {
       "item_key": 610650011,
       "name": "Yggdrasil Log",
       "ask": 100,
-      "listings": 2,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
@@ -57,108 +79,53 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 1225
     },
     {
-      "item_key": 610650016,
-      "name": "Pure Asvata Log",
-      "ask": 190000,
-      "listings": 3,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 238042
-    },
-    {
-      "item_key": 610660031,
-      "name": "Pure Sapphire Gemstone",
-      "ask": 175000,
+      "item_key": 610670044,
+      "name": "Calendula",
+      "ask": 4250,
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 219249
-    },
-    {
-      "item_key": 610670044,
-      "name": "Calendula",
-      "ask": 5200,
-      "listings": 3,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 6515
+      "target_sell_roi10_assuming_2pct_registration": 5325
     },
     {
       "item_key": 610670048,
       "name": "Fresh Calendula",
       "ask": 15500,
-      "listings": 2,
+      "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 19420
     },
     {
-      "item_key": 610680051,
-      "name": "Raydam",
-      "ask": 3500,
-      "listings": 1,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 4385
-    },
-    {
-      "item_key": 610680054,
-      "name": "Pujery",
-      "ask": 5800,
-      "listings": 3,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 7267
-    },
-    {
-      "item_key": 610710007,
-      "name": "Fine Hard Balaur Horn",
-      "ask": 13333,
-      "listings": 1,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 16705
-    },
-    {
       "item_key": 610710009,
       "name": "Tanned Thick Balaur Leather",
-      "ask": 22222,
+      "ask": 100000,
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 27841
+      "target_sell_roi10_assuming_2pct_registration": 125285
     },
     {
-      "item_key": 610730016,
-      "name": "Sapphire Decoration",
-      "ask": 14980,
-      "listings": 3,
+      "item_key": 610710012,
+      "name": "Fine Robust Balaur Horn",
+      "ask": 110000,
+      "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 18768
+      "target_sell_roi10_assuming_2pct_registration": 137814
     },
     {
       "item_key": 610730021,
@@ -167,7 +134,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 10023
     },
@@ -178,20 +145,9 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 137814
-    },
-    {
-      "item_key": 610740001,
-      "name": "Spiritstone Powder",
-      "ask": 500,
-      "listings": 2,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 627
     },
     {
       "item_key": 610740009,
@@ -200,9 +156,31 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-21T06:44:25.951Z",
+      "observed_at": "2026-12-21T15:44:26.623Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 3133
+    },
+    {
+      "item_key": 610740012,
+      "name": "Asvata Paper",
+      "ask": 3000,
+      "listings": 2,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-21T15:44:26.623Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 3759
+    },
+    {
+      "item_key": 610740015,
+      "name": "Magic Crystal",
+      "ask": 5000,
+      "listings": 3,
+      "change_pct": null,
+      "change_basis_seconds": null,
+      "observed_at": "2026-12-21T15:44:26.623Z",
+      "classification": "thin_listing_risk",
+      "target_sell_roi10_assuming_2pct_registration": 6265
     }
   ],
   "limitations": [
