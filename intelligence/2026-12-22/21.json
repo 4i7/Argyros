@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_commit": "87799d9c47517275dfb89c80b0736313b5d43075",
+  "analyzed_at": "2026-12-22T21:01:29Z",
+  "observed_at": "2026-12-22T19:44:23.922Z",
+  "outcome": "market_analysis",
+  "summary": "怒りの自我と煌めくオードは直前観測の安値から反発。観測は約77分前で参考扱い。",
+  "findings": [
+    {
+      "title": "怒りの自我の反発",
+      "detail": "Wrathful Ego、マルクタン魔族、12月23日04:44 JST。3298999ギーナ、51件。直前2999998から約9.97%上昇。7日中央値3857217（66標本）への反発を仮定しても税10%・登録料2%仮定で純益95352、ROI約2.82%。転売保留。",
+      "item_id": 610511015
+    },
+    {
+      "title": "煌めくオードの反発",
+      "detail": "Radiant Odyle、855555ギーナ、55件。直前818000・81件から約4.59%上昇。7日中央値939991（66標本）への反発でも税のみで赤字。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "Wrathful Mind、2800000ギーナ、30件。7日中央値3099499（66標本）への反発でも税のみで赤字。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志",
+      "detail": "Wrathful Will、2999999ギーナ、52件。直前46件から増加、価格はほぼ同じ。7日中央値3199999（65標本）への反発でも税のみで赤字。",
+      "item_id": 610511014
+    }
+  ],
+  "limitations": [
+    "同一refのstatus/latest/report/history-summary/manifestの観測時刻一致。SHA-256未検証。",
+    "95行中93行採用、76行出品あり、2行名称欠損。成約統計0行。板数量・ワールド価格・レシピ未確認。",
+    "1時間窓は1標本、28日窓は最大146標本で全期間を網羅しない。",
+    "次回収集許可21:02:25 UTC前のため起動見送り。",
+    "補助観測は正本より古く、同じ上流のため独立検証ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-22T14:00:00Z",
+    "updated_at": "2026-12-22T14:00:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "820.0K",
+        "change_24h": "-8%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "3.10M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "2.70M",
+        "change_24h": "-10%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "2.98M",
+        "change_24h": "-5%"
+      }
+    ]
+  }
+}
