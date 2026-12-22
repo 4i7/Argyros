@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-22T17:44:24.398Z",
-  "generated_at": "2026-12-22T18:15:25.183943222Z",
+  "observed_at": "2026-12-22T19:44:23.922Z",
+  "generated_at": "2026-12-22T20:02:26.886801761Z",
   "freshness": "fresh",
   "total": 93,
   "coverage": {
@@ -24,8 +24,8 @@
     "derived_listed_rows": 0,
     "unknown_listed_rows": 0
   },
-  "listed": 78,
-  "current_rows": 78,
+  "listed": 76,
+  "current_rows": 76,
   "sales_stats_rows": 0,
   "signals": [
     {
@@ -35,20 +35,9 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 89578588
-    },
-    {
-      "item_key": 610531002,
-      "name": "Fresh Fruit",
-      "ask": 2494,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 3125
     },
     {
       "item_key": 610650011,
@@ -57,7 +46,7 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
@@ -68,20 +57,9 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 1223
-    },
-    {
-      "item_key": 610670043,
-      "name": "Azpha",
-      "ask": 6000,
-      "listings": 4,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 7518
     },
     {
       "item_key": 610670044,
@@ -90,31 +68,20 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 5325
     },
     {
       "item_key": 610670047,
       "name": "Fresh Azpha",
-      "ask": 16000,
-      "listings": 1,
+      "ask": 15999,
+      "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 20046
-    },
-    {
-      "item_key": 610670048,
-      "name": "Fresh Calendula",
-      "ask": 7000,
-      "listings": 1,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 8770
+      "target_sell_roi10_assuming_2pct_registration": 20045
     },
     {
       "item_key": 610680044,
@@ -123,7 +90,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
@@ -134,7 +101,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
@@ -145,7 +112,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 3133
     },
@@ -156,7 +123,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 4385
     },
@@ -167,7 +134,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 125285
     },
@@ -178,7 +145,7 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 125285
     },
@@ -189,7 +156,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 137814
     },
@@ -200,29 +167,18 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 20672
-    },
-    {
-      "item_key": 610730023,
-      "name": "Enhanced Hard Balaur Scale",
-      "ask": 100000,
-      "listings": 1,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 125285
     },
     {
       "item_key": 610730024,
       "name": "Enhanced Durable Balaur Scale",
       "ask": 105000,
-      "listings": 2,
+      "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 131549
     },
@@ -233,7 +189,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 6265
     },
@@ -244,7 +200,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 3133
     },
@@ -255,7 +211,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 1053
     },
@@ -266,7 +222,7 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T17:44:24.398Z",
+      "observed_at": "2026-12-22T19:44:23.922Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 3759
     }
