@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_commit": "bb4bd7dcc42d977005bdf75150ca367acf830a0c",
+  "analyzed_at": "2026-12-22T20:02:14.239Z",
+  "observed_at": "2026-12-22T17:44:24.398Z",
+  "outcome": "no_update",
+  "summary": "前回報告後の新規観測は確認できず。収集起動要求を保存したが、取得完了は未確認。既存観測は約2時間17分前のため参考扱い。",
+  "findings": [
+    {
+      "title": "観測の重複",
+      "detail": "マルクタン魔族の正本観測は12月23日02:44 JST。93品目中78品目に出品あり。前回19 UTC分析と同一観測であり、市場不変を意味しない。",
+      "item_id": null
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の本文では2026-12-22T14:00:00Z観測・更新。正本より古く、新規価格として扱わない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "同一refのstatus/latest/report/history-summaryとmanifestの観測時刻を照合。SHA-256未検証。",
+    "95行中2行は名称欠損で除外。",
+    "板数量、成約統計、ワールド価格は未確認。",
+    "収集起動要求は取得成功ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-22T14:00:00Z",
+    "updated_at": "2026-12-22T14:00:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "820.0K",
+        "change_24h": "-8%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "3.10M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "2.70M",
+        "change_24h": "-10%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "2.98M",
+        "change_24h": "-5%"
+      }
+    ]
+  }
+}
