@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "source_commit": "6a4cdd5d272e3d253b469afe22ebf78d545d73da",
+  "analyzed_at": "2026-12-22T12:01:53.045Z",
+  "observed_at": "2026-12-22T10:44:22.592Z",
+  "outcome": "market_analysis",
+  "summary": "19:44 JSTの新規観測を確認。煌めくオード82万は7日観測最低水準、怒りの思念は2722999へ反発。観測から1時間超のため参考扱い、即時売買は保留。",
+  "findings": [
+    {
+      "title": "煌めくオード",
+      "detail": "820000、89出品。7日65観測の中央値940000、最低820000。中央値への反発を仮定しても税10%・仮登録料2%では純益7200、ROI約0.86%。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "2722999、26出品。6時間3観測の初値2550000から6.78%上昇。7日中央値3119899（65観測）への反発は未保証。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの自我・意志",
+      "detail": "自我3299999、43出品、意志3100000、24出品。24時間7観測の中央値はそれぞれ3288888、3000000。",
+      "item_id": null
+    },
+    {
+      "title": "補助観測",
+      "detail": "https://kinahledger.com/servers/asia-marchutan-asmodian の観測・更新は2026-12-21T14:08:00Z。旧観測であり新規価格ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "同一refのJSON時刻照合、SHA-256未検証。95行中93行受理、75行出品、販売統計0行。",
+    "板数量、ワールド価格、完全レシピ、取引可否未確認。出品件数は数量ではない。",
+    "収集次回許可12:02:37 UTCより前の確認時点ではwake不要。",
+    "補助価格は共通上流で独立検証ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-21T14:08:00Z",
+    "updated_at": "2026-12-21T14:08:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "889.0K",
+        "change_24h": "-9%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "3.30M",
+        "change_24h": "+1%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "3.00M",
+        "change_24h": "+3%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "3.15M",
+        "change_24h": "-2%"
+      }
+    ]
+  }
+}
