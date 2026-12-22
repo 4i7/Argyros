@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://aion2.exchange/api/items?server=12505\u0026section=materials\u0026limit=1000\u0026window=1h",
   "server_id": 12505,
-  "observed_at": "2026-12-22T06:44:25.403Z",
-  "generated_at": "2026-12-22T07:02:28.527795333Z",
+  "observed_at": "2026-12-22T08:44:25.602Z",
+  "generated_at": "2026-12-22T09:02:33.704870526Z",
   "freshness": "fresh",
   "total": 93,
   "coverage": {
@@ -24,8 +24,8 @@
     "derived_listed_rows": 0,
     "unknown_listed_rows": 0
   },
-  "listed": 73,
-  "current_rows": 73,
+  "listed": 74,
+  "current_rows": 74,
   "sales_stats_rows": 0,
   "signals": [
     {
@@ -35,20 +35,20 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 89578588
     },
     {
-      "item_key": 610531002,
-      "name": "Fresh Fruit",
-      "ask": 2496,
-      "listings": 4,
+      "item_key": 610531001,
+      "name": "Fresh Raw Meat",
+      "ask": 1992,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 3128
+      "target_sell_roi10_assuming_2pct_registration": 2496
     },
     {
       "item_key": 610650011,
@@ -57,7 +57,7 @@
       "listings": 4,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
@@ -68,29 +68,29 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 1223
     },
     {
-      "item_key": 610650016,
-      "name": "Pure Asvata Log",
-      "ask": 199980,
-      "listings": 3,
+      "item_key": 610670044,
+      "name": "Calendula",
+      "ask": 4250,
+      "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 250545
+      "target_sell_roi10_assuming_2pct_registration": 5325
     },
     {
       "item_key": 610670047,
       "name": "Fresh Azpha",
       "ask": 16000,
-      "listings": 2,
+      "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 20046
     },
@@ -101,7 +101,7 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 19420
     },
@@ -112,7 +112,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
@@ -123,7 +123,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 126
     },
@@ -134,20 +134,9 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 3133
-    },
-    {
-      "item_key": 610680050,
-      "name": "Ohkra",
-      "ask": 5150,
-      "listings": 3,
-      "change_pct": null,
-      "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
-      "classification": "thin_listing_risk",
-      "target_sell_roi10_assuming_2pct_registration": 6453
     },
     {
       "item_key": 610680051,
@@ -156,7 +145,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 4385
     },
@@ -167,7 +156,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 125285
     },
@@ -178,7 +167,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 137814
     },
@@ -189,7 +178,7 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 22552
     },
@@ -200,7 +189,7 @@
       "listings": 3,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 21299
     },
@@ -211,7 +200,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 10023
     },
@@ -222,7 +211,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 137814
     },
@@ -233,7 +222,7 @@
       "listings": 1,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 3133
     },
@@ -244,7 +233,7 @@
       "listings": 2,
       "change_pct": null,
       "change_basis_seconds": null,
-      "observed_at": "2026-12-22T06:44:25.403Z",
+      "observed_at": "2026-12-22T08:44:25.602Z",
       "classification": "thin_listing_risk",
       "target_sell_roi10_assuming_2pct_registration": 3759
     }
