@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "source_commit": "5a456d5b54c7e1a27526ed8f922631e42fe5f786",
+  "analyzed_at": "2026-12-23T04:02:03.266Z",
+  "observed_at": "2026-12-23T02:44:28.22Z",
+  "outcome": "market_analysis",
+  "summary": "重点素材は中期的な下落傾向。怒りの自我は保存期間内の最安値だが、板・成約不足と観測遅延から即時売買は推奨しない。",
+  "findings": [
+    {
+      "title": "怒りの自我 / Wrathful Ego",
+      "detail": "2998887、62出品。24h -8.82%（9観測）、7d -30.26%（66観測）、14d -45.97%（115観測）。保存148観測の最安。供給増に注意。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの意志 / Wrathful Will",
+      "detail": "2900000、58出品。24h -12.12%、14→58出品。7d中央値3199999への反発でも税10%のみで赤字。",
+      "item_id": 610511014
+    },
+    {
+      "title": "怒りの思念 / Wrathful Mind",
+      "detail": "2840000、26出品。24h +4.30%、7d -27.92%。7d中央値3052777.5への反発では税10%のみでも赤字。",
+      "item_id": 610511013
+    },
+    {
+      "title": "煌めくオード / Radiant Odyle",
+      "detail": "840000、52出品。24h -1.98%、7d -13.39%。7d中央値935000への反発でも税10%のみの利益は1500、登録費込みでは赤字。",
+      "item_id": 610610016
+    },
+    {
+      "title": "市場カバレッジ",
+      "detail": "AS魔族Marchutan、95行中93受理、75出品あり、成約統計0行。18件の派生シグナルは売買確定ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測は2026-12-23 11:44 JST。1時間超のため参考値。",
+    "収集試行12:26 JST、次回許可13:26 JST。今回のwakeは不要。",
+    "同一refのJSON時刻を照合、SHA-256未検証。",
+    "ワールド価格、板、数量、成約、完全なレシピ未確認。28日窓は実際には12月3日以降。",
+    "補助ページは2026-12-22 14:00 UTC観測・更新で古い。税率変更は公式未確認。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-22T14:00:00Z",
+    "updated_at": "2026-12-22T14:00:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "820.0K",
+        "change_24h": "-8%"
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "3.10M",
+        "change_24h": "-6%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "2.70M",
+        "change_24h": "-10%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "2.98M",
+        "change_24h": "-5%"
+      }
+    ]
+  }
+}
