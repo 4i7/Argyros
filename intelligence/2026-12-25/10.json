@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "source_commit": "2c878740d244f072ef750b6028f6019560af00cd",
+  "analyzed_at": "2026-12-25T10:02:12.639Z",
+  "observed_at": "2026-12-25T07:44:21.177Z",
+  "outcome": "no_update",
+  "summary": "新規観測の永続化は未確認。収集起動要求を保存したが、直近の観測は既報の12月25日16:44 JSTであり、新規売買判断は保留。",
+  "findings": [
+    {
+      "title": "収集起動要求",
+      "detail": "10:01 UTCに当時間のwakeをCASで追加し読み戻し済み。確認時点ではstatusの最新観測時刻は進んでいない。",
+      "item_id": null
+    },
+    {
+      "title": "重点素材の既存観測",
+      "detail": "マルクタン魔族の12月25日16:44 JST観測では煌めくオード1100000（17件）、怒りの自我3000000（56件）、怒りの思念2450000（45件）、怒りの意志2777775（39件）。前回報告と同一観測であり新規価格ではない。",
+      "item_id": null
+    }
+  ],
+  "limitations": [
+    "観測から約2時間18分経過。収集完了未確認。",
+    "96行中93行採用、3行除外。販売統計0行、数量・板・ワールド価格・完全な製作費未確認。",
+    "同一refのJSON時刻を照合したがSHA-256未検証。",
+    "補助ページは12月23日12:37 UTCの古い観測で、重点4種の全価格は確認できない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-23T12:37:00Z",
+    "updated_at": "2026-12-23T12:37:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "845.6K",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "2.90M",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "2.90M",
+        "change_24h": "+7%"
+      }
+    ]
+  }
+}
