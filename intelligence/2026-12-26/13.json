@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_commit": "cc323fa25bd5277a9290d459158692e21d7f38f0",
+  "analyzed_at": "2026-12-26T13:02:00.652Z",
+  "observed_at": "2026-12-26T06:44:26.241Z",
+  "outcome": "coverage_issue",
+  "summary": "新規観測は未確認。既存観測は6時間以上経過しており即時購入判断を保留。収集起動要求は保存済み。",
+  "findings": [
+    {
+      "title": "煌めくオード",
+      "detail": "1000000 Kinah、10出品。7日窓50観測で+11.1%、出品54→10。数量・成約は不明。",
+      "item_id": 610610016
+    },
+    {
+      "title": "怒りの自我",
+      "detail": "2666666 Kinah、50出品。7日窓50観測で-31.1%。",
+      "item_id": 610511015
+    },
+    {
+      "title": "怒りの思念",
+      "detail": "2100000 Kinah、57出品。7日窓50観測で-32.3%。",
+      "item_id": 610511013
+    },
+    {
+      "title": "怒りの意志",
+      "detail": "2700000 Kinah、36出品。7日窓50観測で-20.6%。",
+      "item_id": 610511014
+    }
+  ],
+  "limitations": [
+    "正本観測は2026-12-26 15:44 JST。収集要求後の新規観測は未確認。",
+    "1h・6h窓は各1観測。28日窓は12月3日以降の部分期間。",
+    "96行中93行採用、70行出品あり、3行除外。販売統計・数量・板・ワールド価格なし。",
+    "同一refのJSON時刻照合済み、SHA-256未検証。",
+    "補助ページも2026-12-25 22:46 JSTの観測であり現在価格ではない。"
+  ],
+  "reference": {
+    "schema_version": 1,
+    "source": "https://kinahledger.com/servers/asia-marchutan-asmodian",
+    "server_id": 12505,
+    "observed_at": "2026-12-25T13:46:00Z",
+    "updated_at": "2026-12-25T13:46:00Z",
+    "items": [
+      {
+        "item_id": 610610016,
+        "displayed_ask": "940.0K",
+        "change_24h": ""
+      },
+      {
+        "item_id": 610511015,
+        "displayed_ask": "2.50M",
+        "change_24h": "-12%"
+      },
+      {
+        "item_id": 610511013,
+        "displayed_ask": "2.00M",
+        "change_24h": "-9%"
+      },
+      {
+        "item_id": 610511014,
+        "displayed_ask": "2.55M",
+        "change_24h": "-15%"
+      }
+    ]
+  }
+}
