@@ -2,25 +2,25 @@
   "schema_version": 1,
   "okf_version": "0.3",
   "server_id": 12505,
-  "observed_at": "2026-12-31T01:44:25.499Z",
-  "reference_after": "2026-12-31T02:44:25.499Z",
-  "expired_after": "2026-12-31T04:44:25.499Z",
+  "observed_at": "2026-12-31T08:44:24.529Z",
+  "reference_after": "2026-12-31T09:44:24.529Z",
+  "expired_after": "2026-12-31T11:44:24.529Z",
   "inputs": [
     {
       "path": "/data/asia-marchutan-asmodian/status.json",
-      "sha256": "1f5d8bf13c460c37e1ea21dba0f9b7cac2bcac63b9987a6ddafadb40369e31ea"
+      "sha256": "e0b38856c6779ab80dacd924d6157206cf366d5046890c3601be80d75fe9a2ac"
     },
     {
       "path": "/data/asia-marchutan-asmodian/latest.json",
-      "sha256": "2f8b5c16fe255f2de1e844194e4fc7151eb9797dadcfa962a44f8cff240cb90a"
+      "sha256": "13d5f69d84484ba03f21708aede8c888c26f1b79e8cd4ef03b251d2c1bb4d88b"
     },
     {
       "path": "/data/asia-marchutan-asmodian/report.json",
-      "sha256": "203f6389294bc5c2d350970b0cdf909fc0a0662d7c3700e779c92facc7f17174"
+      "sha256": "8d2bc3629e8eda08fcc66e2db0f97ee6071af51d2dbf5df85882b0afcbae915b"
     },
     {
       "path": "/data/asia-marchutan-asmodian/history-summary.json",
-      "sha256": "07a2a30dd5a2527b7c56909df1aa0cf1a06f9caa99a17dc086fdad7858544e87"
+      "sha256": "8e4a2d0a2b380fc0a8802c693dbdf14cb779bd132990483d82561d0f38f4362c"
     }
   ]
 }
