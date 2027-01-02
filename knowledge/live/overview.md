@@ -4,19 +4,19 @@ title: "Current market brief"
 description: "Compact observation and collection state; not a trading recommendation."
 status: stable
 generated: { by: "process:argyros-projection" }
-stale_after: "2027-01-02T06:44:25.995Z"
-x-argyros-observed-at: "2027-01-02T05:44:25.995Z"
-x-argyros-expired-after: "2027-01-02T08:44:25.995Z"
+stale_after: "2027-01-02T13:44:24.112Z"
+x-argyros-observed-at: "2027-01-02T12:44:24.112Z"
+x-argyros-expired-after: "2027-01-02T15:44:24.112Z"
 x-argyros-server-id: 12505
 sources:
   - resource: "/data/asia-marchutan-asmodian/status.json"
-    x-argyros-sha256: "03d3dd0e7e70395068848dee16f99abaadc67878cf5143aeabd2346ffad6f6d8"
+    x-argyros-sha256: "cd20f6c3634cfa9c315dcc5a9519e6055f4c1705a31500adb3b44bca343a3079"
   - resource: "/data/asia-marchutan-asmodian/latest.json"
-    x-argyros-sha256: "5e74825647cd4bbe38cd578cb26ec28f4abd829287f03414086454fc69f10029"
+    x-argyros-sha256: "2bae54e007aec62cb5e7767613356dba8fbcccb3d6403c8de6ae733f01cb0b95"
   - resource: "/data/asia-marchutan-asmodian/report.json"
-    x-argyros-sha256: "6d8b168ee46616b9c4fe8c397532bfb28254c6fc33711a8d49c1aed175a91866"
+    x-argyros-sha256: "13ee88712c576a415619f3180bde1427c50cb101d951a246dbf595acd3dd8834"
   - resource: "/data/asia-marchutan-asmodian/history-summary.json"
-    x-argyros-sha256: "f7c88e105c575fe15a55ea43c5c65ce61de68db58fadbd505e569721eadf51af"
+    x-argyros-sha256: "b022f2b2b9803916dae7b28f6afde87cb12414d55ed6a8ca9b112ae26ce63c88"
   - resource: "/knowledge/source.md"
 ---
 
@@ -26,13 +26,13 @@ Market: Asia / Asmodian / Marchutan (12505), local materials, Kinah. [Read the c
 
 | Collector outcome | Attempt UTC | Next allowed UTC | HTTP status |
 | --- | --- | --- | --- |
-| new\_snapshot | 2027-01-02T05:56:22.442365311Z | 2027-01-02T06:56:22.442365311Z | 200 |
+| new\_snapshot | 2027-01-02T12:55:15.408163604Z | 2027-01-02T13:55:15.408163604Z | 200 |
 
 An unsuccessful collection does not imply unchanged prices. Exact error is in the canonical status file.
 
-Observed UTC: 2027-01-02T05:44:25.995Z. Fetched UTC: 2027-01-02T05:56:24.112353627Z. Reference-only from 2027-01-02T06:44:25.995Z; no immediate purchase advice from 2027-01-02T08:44:25.995Z. Evaluate against the reader's current clock.
+Observed UTC: 2027-01-02T12:44:24.112Z. Fetched UTC: 2027-01-02T12:55:16.237345704Z. Reference-only from 2027-01-02T13:44:24.112Z; no immediate purchase advice from 2027-01-02T15:44:24.112Z. Evaluate against the reader's current clock.
 
-Rows: 93; listed: 67; listed at this observation: 67; rows with timestamped sales aggregate: 0. Listing count is not inventory units.
+Rows: 93; listed: 71; listed at this observation: 71; rows with timestamped sales aggregate: 0. Listing count is not inventory units.
 
 Source rows: 96; accepted: 93; rejected: 3; listing presence derived from captured counts: 0; unknown listing state: 0. Rejected and unknown rows are not evidence of no listings; inspect latest.json coverage.
 
@@ -40,10 +40,10 @@ Source rows: 96; accepted: 93; rejected: 3; listing presence derived from captur
 
 | Item ID | Name | Current ask (Kinah) | Listings | Source change % | Basis seconds | Captured UTC | Row state |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
-| 610610016 | Radiant Odyle | 1179998 | 24 | unknown | unknown | 2027-01-02T05:44:25.995Z | listed |
-| 610511015 | Wrathful Ego | 3100000 | 17 | unknown | unknown | 2027-01-02T05:44:25.995Z | listed |
-| 610511013 | Wrathful Mind | 2100000 | 51 | unknown | unknown | 2027-01-02T05:44:25.995Z | listed |
-| 610511014 | Wrathful Will | 2899999 | 16 | unknown | unknown | 2027-01-02T05:44:25.995Z | listed |
+| 610610016 | Radiant Odyle | 1100000 | 34 | 10.00011000011 | 3597 | 2027-01-02T12:44:24.112Z | listed |
+| 610511015 | Wrathful Ego | 2800000 | 11 | -3.448209274627086 | 3597 | 2027-01-02T12:44:24.112Z | listed |
+| 610511013 | Wrathful Mind | 2044999 | 50 | 0.0488747553816047 | 3597 | 2027-01-02T12:44:24.112Z | listed |
+| 610511014 | Wrathful Will | 3099999 | 42 | 11.510755395683454 | 3597 | 2027-01-02T12:44:24.112Z | listed |
 
 Derived report aligned: true. Historical summary aligned: true.
 
@@ -53,20 +53,20 @@ These are observed ask anomalies, not executable opportunities.
 
 | ID | Item | Classification | Ask | Listings |
 | --- | --- | --- | ---: | ---: |
-| 610530014 | Spiritstone | thin\_listing\_risk | 2700 | 4 |
-| 610531002 | Fresh Fruit | thin\_listing\_risk | 1198 | 2 |
-| 610650018 | Radiant Asvata Log | thin\_listing\_risk | 1100000 | 3 |
-| 610660029 | Fine Diamond Gemstone | thin\_listing\_risk | 5998 | 4 |
-| 610660031 | Pure Sapphire Gemstone | thin\_listing\_risk | 240000 | 4 |
-| 610670044 | Calendula | thin\_listing\_risk | 5090 | 3 |
-| 610680043 | Coriolus | thin\_listing\_risk | 100 | 1 |
-| 610680050 | Ohkra | thin\_listing\_risk | 4111 | 1 |
-| 610710007 | Fine Hard Balaur Horn | thin\_listing\_risk | 177760 | 4 |
-| 610710012 | Fine Robust Balaur Horn | thin\_listing\_risk | 170000 | 4 |
-| 610710013 | Tanned Robust Balaur Leather | thin\_listing\_risk | 200000 | 1 |
-| 610730011 | Asvata Wood | thin\_listing\_risk | 18000 | 2 |
+| 610531001 | Fresh Raw Meat | ask\_rise\_watch | 998 | 10 |
+| 610650016 | Pure Asvata Log | ask\_drop\_watch | 160000 | 5 |
+| 610530008 | Artisan's Refining Stone | ask\_drop\_watch | 700000 | 9 |
+| 610660025 | Sapphire Gemstone | ask\_rise\_watch | 4900 | 5 |
+| 610610015 | Pure Odyle | ask\_drop\_watch | 148000 | 25 |
+| 610511014 | Wrathful Will | ask\_rise\_watch | 3099999 | 42 |
+| 610610016 | Radiant Odyle | ask\_rise\_watch | 1100000 | 34 |
+| 516520001 | Amplify Stone (Heroic) | ask\_drop\_watch | 458888 | 17 |
+| 610710008 | Fine Durable Balaur Horn | thin\_listing\_risk | 177777 | 1 |
+| 610710013 | Tanned Robust Balaur Leather | thin\_listing\_risk | 190000 | 1 |
+| 600590001 | Balaur's Essence | thin\_listing\_risk | 59999 | 4 |
+| 602460003 | Sealed Ancient Aullaeu Wings | thin\_listing\_risk | 466666 | 3 |
 
-Showing up to 12 of 17 signals; full detail in canonical report.json.
+Showing up to 12 of 29 signals; full detail in canonical report.json.
 
 # Limits and navigation
 
